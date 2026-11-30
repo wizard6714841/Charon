@@ -3,7 +3,7 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://britj80j120qr"
+uid="uid://cywaayljw3i3e"
 path="res://.godot/imported/A_Draugr_Walk_01.glb-d0fa32ea04ea22176dfb98bd7a783dcf.scn"
 
 [deps]
@@ -41,7 +41,7 @@ materials/extract_format=0
 materials/extract_path=""
 _subresources={
 "animations": {
-"mixamo_com_001": {
+"mixamo_com": {
 "save_to_file/enabled": true,
 "save_to_file/fallback_path": "res://assets/character/draug/animations/draug_walk_01.res",
 "save_to_file/keep_custom_tracks": "",
