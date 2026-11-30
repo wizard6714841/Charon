@@ -2,24 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c2886h23kkkcn"
-path.s3tc="res://.godot/imported/Charon_Skelett_Model_Charon_Texture_Color.png-0e3d0c45ab3d1c1a0f84b1722e53cdf4.s3tc.ctex"
+uid="uid://bgxp21jit78w3"
+path="res://.godot/imported/Simpler_Gegner_Roughtness.png-111f4db75d49a3a1500f30a47df160fe.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
-}
-generator_parameters={
-"md5": "db90f47ac8a02c2de64a8f80565e288b"
+"vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/character/charon/mesh/Charon_Skelett_Model_Charon_Texture_Color.png"
-dest_files=["res://.godot/imported/Charon_Skelett_Model_Charon_Texture_Color.png-0e3d0c45ab3d1c1a0f84b1722e53cdf4.s3tc.ctex"]
+source_file="res://assets/character/draug/textures/Simpler_Gegner_Roughtness.png"
+dest_files=["res://.godot/imported/Simpler_Gegner_Roughtness.png-111f4db75d49a3a1500f30a47df160fe.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
@@ -27,7 +23,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=true
+mipmaps/generate=false
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""
@@ -41,4 +37,4 @@ process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
-detect_3d/compress_to=0
+detect_3d/compress_to=1

@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bxb72i7ipfc16"
-path.s3tc="res://.godot/imported/Charon_Skelett_Model_Charon_Textur_Metallic-Charon_Textur_Roughtness.png-9ecd6fb8c4451851730fdea12506f67b.s3tc.ctex"
+uid="uid://bb7ldtbtlsmbg"
+path.s3tc="res://.godot/imported/Lampe_Lampe_Metallic-Lampe_Roughtness.png-8411b9c0c37f06bb003ba8583a1d61d5.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "03f3e22c08e1fe19e4b70bd0b66f52d2"
+"md5": "f771dfe80f5ee61aa108a96a1af7b5ad"
 }
 
 [deps]
 
-source_file="res://assets/character/charon/mesh/Charon_Skelett_Model_Charon_Textur_Metallic-Charon_Textur_Roughtness.png"
-dest_files=["res://.godot/imported/Charon_Skelett_Model_Charon_Textur_Metallic-Charon_Textur_Roughtness.png-9ecd6fb8c4451851730fdea12506f67b.s3tc.ctex"]
+source_file="res://assets/character/charon/lamp/mesh/Lampe_Lampe_Metallic-Lampe_Roughtness.png"
+dest_files=["res://.godot/imported/Lampe_Lampe_Metallic-Lampe_Roughtness.png-8411b9c0c37f06bb003ba8583a1d61d5.s3tc.ctex"]
 
 [params]
 
