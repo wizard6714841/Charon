@@ -366,3 +366,12 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 97.2
 entity = Array[PackedScene]([ExtResource("6_16nmg")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
+
+[node name="brunnen" type="Node" parent="." unique_id=945489386]
+
+[node name="floor" type="Node" parent="brunnen" unique_id=521696792]
+
+[node name="Node" type="Node" parent="brunnen" unique_id=1603546195]
+
+[node name="Floor_5x5" parent="brunnen" unique_id=147339166 instance=ExtResource("1_tc51l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117.5, 0, -23.5)
