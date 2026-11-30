@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://dje88icjpxm76" path="res://assets/character/draug/textures/Simpler_Gegner_Metallic.png" id="4_pm413"]
 [ext_resource type="Texture2D" uid="uid://du040lnpg640y" path="res://assets/character/draug/textures/Simpler_Gegner_Normals.png" id="5_wcdtn"]
 [ext_resource type="Texture2D" uid="uid://bgxp21jit78w3" path="res://assets/character/draug/textures/Simpler_Gegner_Roughtness.png" id="6_ldq5q"]
+[ext_resource type="PackedScene" uid="uid://dpccqhk22ps1g" path="res://assets/character/draug/draug_schwert/mesh/Gegner Schwert.glb" id="7_1fbqk"]
 [ext_resource type="Script" uid="uid://couw105c3bde4" path="res://addons/godot_state_charts/state_chart.gd" id="7_wgd76"]
 [ext_resource type="Script" uid="uid://jk2jm1g6q853" path="res://addons/godot_state_charts/compound_state.gd" id="8_d0onr"]
 [ext_resource type="Script" uid="uid://cytafq8i1y8qm" path="res://addons/godot_state_charts/atomic_state.gd" id="9_ei22g"]
@@ -512,6 +513,9 @@ transform = Transform3D(0.59543586, 0.36218116, 0.7171338, -0.41600406, 0.902629
 bone_name = "Waffe"
 bone_idx = 22
 
+[node name="Gegner Schwert" parent="Armature2/Skeleton3D/weapon_slot" unique_id=2097328587 instance=ExtResource("7_1fbqk")]
+transform = Transform3D(-0.15000002, 3.7252903e-09, -8.381903e-09, 3.7252903e-09, 0.15, 3.7252903e-09, 1.1175871e-08, -3.7252903e-09, -0.15, 0.036727894, -0.079690754, 0.009751916)
+
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=811865509]
 libraries/ = SubResource("AnimationLibrary_d0onr")
 
@@ -525,13 +529,6 @@ disabled = true
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="sight_range" unique_id=950379009]
 shape = SubResource("SphereShape3D_fv00s")
-
-[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=965640148]
-target_desired_distance = 1.1
-avoidance_enabled = true
-radius = 0.3
-debug_enabled = true
-debug_path_custom_point_size = 6.0
 
 [node name="StateChart" type="Node" parent="." unique_id=179409003]
 script = ExtResource("7_wgd76")
@@ -594,6 +591,13 @@ shape = SubResource("CapsuleShape3D_fv00s")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="HealthComponent/HurtBox" unique_id=328851265 groups=["weapon"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2132568, 0.67089844)
 shape = SubResource("SphereShape3D_w51dc")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="HealthComponent" unique_id=965640148]
+target_desired_distance = 1.1
+avoidance_enabled = true
+radius = 0.3
+debug_enabled = true
+debug_path_custom_point_size = 6.0
 
 [connection signal="body_entered" from="attack_range" to="." method="_on_attack_range_body_entered"]
 [connection signal="body_entered" from="sight_range" to="." method="_on_sight_range_body_entered"]
