@@ -91,7 +91,7 @@ func _physics_process(delta):
 func _on_idle_state_state_entered() -> void:
 	if is_dodgeing:
 		return
-	if animations.current_animation == "charon_schwert_angriff_01" or animations.current_animation == "charon_schwert_angriff_02":
+	if (animations.current_animation == "chraon_schwert_angriff_01" or animations.current_animation == "charon_schwert_angriff_02"):
 		return
 	animations.play("charon_stehen_idle_01")
 
@@ -129,12 +129,10 @@ func _on_attack_state_state_entered() -> void:
 		if animations.current_animation_position >= 1.0:
 			animations.play("charon_schwert_angriff_02")
 			second_attack = false
-	elif animations.current_animation == "charon_schwert_angriff_01":
+	elif animations.current_animation == "chraon_schwert_angriff_01":
 		if animations.current_animation_position >= 0.1 and animations.current_animation_position <= 0.95:
 			second_attack = true
 	else:
 		if animations.current_animation == "charon_schwert_angriff_02":
 			await animations.animation_finished
-		animations.play("charon_schwert_angriff_01")
-	
-	
+		animations.play("chraon_schwert_angriff_01")
