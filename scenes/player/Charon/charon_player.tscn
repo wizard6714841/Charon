@@ -213,7 +213,7 @@ dodge_speed = 7.0
 dodge_cooldown = 0.3
 
 [node name="Armature" type="Node3D" parent="." unique_id=1176892744]
-transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
+transform = Transform3D(0.7, 0, 0, 0, -3.059797e-08, -0.7, 0, 0.7, -3.059797e-08, 0, 0, 0)
 
 [node name="Skeleton3D" type="Skeleton3D" parent="Armature" unique_id=964300595]
 bones/0/name = "mixamorig_Hips"
@@ -256,7 +256,7 @@ bones/5/parent = 4
 bones/5/rest = Transform3D(0.99570864, -0.05909688, -0.07121673, -7.748604e-07, 0.769545, -0.63859254, 0.09254331, 0.6358522, 0.76624256, -5.5879354e-09, 0.23351546, -7.450581e-09)
 bones/5/enabled = true
 bones/5/position = Vector3(-5.5879354e-09, 0.23351546, -7.450581e-09)
-bones/5/rotation = Quaternion(0.33908743, -0.043571107, 0.01572351, 0.9396139)
+bones/5/rotation = Quaternion(0.3531164, -0.044597358, 0.016642088, 0.9343677)
 bones/5/scale = Vector3(1, 1, 0.99999994)
 bones/6/name = "mixamorig_RightUpLeg"
 bones/6/parent = 0
@@ -340,7 +340,7 @@ bones/17/parent = 12
 bones/17/rest = Transform3D(1, 0, 0, 0, 0.9994748, -0.032404326, 0, 0.032404326, 0.9994748, 0, 0.20466816, 7.450581e-09)
 bones/17/enabled = true
 bones/17/position = Vector3(0, 0.20466816, 7.450581e-09)
-bones/17/rotation = Quaternion(0.016204288, -7.472336e-09, -1.2109978e-10, 0.9998687)
+bones/17/rotation = Quaternion(-0.010996885, 0.01290682, 0.032549534, 0.99932635)
 bones/17/scale = Vector3(1, 1, 1)
 bones/18/name = "mixamorig_Head"
 bones/18/parent = 17
