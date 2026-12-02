@@ -202,26 +202,28 @@ _data = {
 }
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_vcchk"]
-radius = 1.0
+radius = 1.25
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_fv00s"]
 radius = 5.0
 
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_fv00s"]
-radius = 0.35
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1bl6i"]
+radius = 0.2
+height = 1.7
 
-[sub_resource type="SphereShape3D" id="SphereShape3D_w51dc"]
-radius = 0.3
+[sub_resource type="BoxShape3D" id="BoxShape3D_1bl6i"]
+size = Vector3(1.5, 1.5, 1)
 
-[node name="simple_enemy" type="CharacterBody3D" unique_id=1319063277 groups=["enemy"]]
+[node name="simple_enemy" type="CharacterBody3D" unique_id=1319063277 node_paths=PackedStringArray("hurt_box") groups=["enemy"]]
 script = ExtResource("1_apnxd")
+hurt_box = NodePath("HealthComponent/HurtBox/CollisionShape3D")
 
 [node name="base_character_collision_shape" type="CollisionShape3D" parent="." unique_id=1257595711]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
 shape = SubResource("CapsuleShape3D_vcchk")
 
 [node name="Root" type="Node3D" parent="." unique_id=1495946114]
-transform = Transform3D(0.9941016, 0.058805194, -0.09112626, -0.052968837, 0.9964656, 0.065194786, 0.094638, -0.059983388, 0.9937029, -0.048523113, -0.00016693115, 0.072985195)
+transform = Transform3D(0.9941016, 0.05880519, -0.09112626, -0.052968837, 0.99646556, 0.065194786, 0.094638, -0.059983384, 0.9937028, -0.048523113, -0.00016693115, 0.072985195)
 
 [node name="Skeleton3D" type="Skeleton3D" parent="Root" unique_id=1928265503]
 bones/0/name = "Pelvis"
@@ -629,7 +631,6 @@ autoplay = &"enemy_animations/idle"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="attack_range" unique_id=549088873]
 shape = SubResource("SphereShape3D_vcchk")
-disabled = true
 
 [node name="sight_range" type="Area3D" parent="." unique_id=12738891]
 
@@ -695,15 +696,20 @@ metadata/_custom_type_script = "uid://dd6t1q0cns7dj"
 
 [node name="HitBox" type="Area3D" parent="HealthComponent" unique_id=2016869837]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="HealthComponent/HitBox" unique_id=740323097 groups=["hitbox"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
-shape = SubResource("CapsuleShape3D_fv00s")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HealthComponent/HitBox" unique_id=786175002 groups=["hitbox"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 0)
+shape = SubResource("CapsuleShape3D_1bl6i")
+debug_color = Color(0.071518905, 0.6497939, 1.92523e-07, 0.41960785)
 
 [node name="HurtBox" type="Area3D" parent="HealthComponent" unique_id=539730466]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="HealthComponent/HurtBox" unique_id=328851265 groups=["weapon"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2132568, 0.67089844)
-shape = SubResource("SphereShape3D_w51dc")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HealthComponent/HurtBox" unique_id=1689558282 groups=["weapon"]]
+transform = Transform3D(1, -1.6861512e-15, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0.75)
+shape = SubResource("BoxShape3D_1bl6i")
+debug_color = Color(0.98693067, 0, 0.32332838, 0.41960785)
+
+[node name="attack_timer" type="Timer" parent="." unique_id=1299671967]
+one_shot = true
 
 [connection signal="current_animation_changed" from="animation_player" to="." method="_on_animation_player_current_animation_changed"]
 [connection signal="body_entered" from="attack_range" to="." method="_on_attack_range_body_entered"]
@@ -718,3 +724,4 @@ shape = SubResource("SphereShape3D_w51dc")
 [connection signal="state_physics_processing" from="StateChart/Root/BackToSpawn" to="." method="_on_back_to_spawn_state_physics_processing"]
 [connection signal="body_entered" from="HealthComponent/HitBox" to="HealthComponent" method="_on_hit_box_body_entered"]
 [connection signal="body_entered" from="HealthComponent/HurtBox" to="HealthComponent" method="_on_hurt_box_body_entered"]
+[connection signal="timeout" from="attack_timer" to="." method="_on_attack_timer_timeout"]

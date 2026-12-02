@@ -4,8 +4,9 @@ extends CharacterBody3D
 @export var dodge_speed : float = 10.0
 @export var dodge_imortal : float = 0.5
 @export var dodge_cooldown : float = 0.5
-@export var camera: Camera3D
 @export var rotation_to_mouse : bool = false
+@export var camera: Camera3D
+@export var hurt_box : CollisionShape3D
 
 var is_dodgeing : bool = false
 var can_dodge : bool = true
@@ -24,6 +25,9 @@ const smooth := 10.0
 
 ###Ob ein zweiter Angriff ausgeführt werden soll
 var second_attack : bool = false
+
+func _ready() -> void:
+	hurt_box.disabled = true
 
 func _physics_process(delta):
 	if not is_imortal:
@@ -127,6 +131,8 @@ func _on_run_state_state_physics_processing(_delta: float) -> void:
 func _on_attack_state_state_entered() -> void:
 	if second_attack == true:
 		if animations.current_animation_position >= 1.0:
+			attack_timer.start()
+			hurt_box.disabled = false
 			animations.play("charon_schwert_angriff_02")
 			second_attack = false
 	elif animations.current_animation == "chraon_schwert_angriff_01":
@@ -135,4 +141,14 @@ func _on_attack_state_state_entered() -> void:
 	else:
 		if animations.current_animation == "charon_schwert_angriff_02":
 			await animations.animation_finished
+		attack_timer.start()
+		hurt_box.disabled = false
 		animations.play("chraon_schwert_angriff_01")
+
+func _on_attack_timer_timeout() -> void:
+	hurt_box.disabled = true
+
+
+func _on_hit_state_state_entered() -> void:
+	animations.play("charon_hit_01")
+	await animations.animation_finished

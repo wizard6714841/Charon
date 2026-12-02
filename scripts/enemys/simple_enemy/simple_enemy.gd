@@ -4,10 +4,12 @@ extends BaseEnemy
 @export var follow_speed : float = 3.0
 @export var search_range_size : float = 2.5
 @export var search_amount : int = 5
+@export var hurt_box : CollisionShape3D
 
 @onready var nav_agent : NavigationAgent3D = $NavigationAgent3D
 @onready var state_chart : StateChart = $StateChart
 @onready var animations : AnimationPlayer = $animation_player
+@onready var attack_timer : Timer = $attack_timer
 
 var search_range : Vector3
 var searched : int = 0
@@ -28,6 +30,8 @@ func _ready() -> void:
 	nav_agent.velocity_computed.connect(_on_velocity_computed)
 	
 	spawn_position = global_position
+	
+	hurt_box.disabled = true
 
 func _physics_process(delta: float) -> void:
 	#Apply gravity
@@ -167,3 +171,14 @@ func _on_back_to_spawn_state_physics_processing(delta: float) -> void:
 func _on_animation_player_current_animation_changed(anim_name: StringName) -> void:
 	if anim_name == "enemy_animations/searching":
 		searched += 1
+
+
+func _on_attack_timer_timeout() -> void:
+	hurt_box.disabled = true
+
+
+func _on_attack_range_body_entered(body: Node3D) -> void:
+	if body.is_in_group("player"):
+		hurt_box.disabled = false
+		if attack_timer.is_stopped():
+			attack_timer.start()

@@ -24,6 +24,8 @@ class_name HealthComponent
 		damage = value
 		update_configuration_warnings()
 
+@onready var state_chart : StateChart = $"../StateChart"
+
 ## Warnung ausgeben falls @export nicht gesetzt wird oder falsch gesetzt wird
 func _get_configuration_warnings() -> PackedStringArray:
 	## Warnung das die Area3D Fehlen
@@ -66,8 +68,9 @@ func _set_max_health(value : float) -> void:
 		max_health = value
 ## Setzte Leben
 func _set_health(value : float) -> void:
-	if value < 1:
-		print("ERROR, health muss größer 0 sein!")
+	if value < 0:
+		print("ERROR, health muss größer -1 sein!")
+		_death()
 	else:
 		health = value
 ## Setzte Schaden
@@ -79,24 +82,33 @@ func _set_damage(value : float) -> void:
 
 # Getter
 ## Hole Maximales Leben
-func _get_max_health() -> float:
+func get_max_health() -> float:
 	return max_health
 ## Hole Leben
-func _get_health() -> float:
+func get_health() -> float:
 	return health
 ## Hole Schaden
-func _get_damage() -> float:
+func get_damage() -> float:
 	return damage
 
 ## Schaden machen
 func _deal_damage() -> float:
-	print("Deal Damage")
-	print(get_parent())
-	return _get_damage()
+	return get_damage()
 
 ## Schaden bekommen
 func _receive_damage(value : float) -> void:
-	_set_health(_get_health() - value)
+	_set_health(get_health() - value)
+	state_chart.send_event("toHit")
+
+func _death() -> void:
+	if get_parent().is_in_group("player"):
+		get_parent().find_child("AnimationPlayer").play("charon_death_01")
+		await get_parent().find_child("AnimationPlayer").animation_finished
+		print("Charon Death")
+		return
+	
+	if is_instance_valid(self):
+		get_parent().queue_free()
 
 func _on_hit_box_body_entered(body: Node3D) -> void:
 	if not (body.is_in_group("player") or body.is_in_group("enemy")):
@@ -105,13 +117,9 @@ func _on_hit_box_body_entered(body: Node3D) -> void:
 		if not body.find_child("HurtBox").get_child(0).is_in_group("weapon"):
 			return
 		else:
-			print("Test")
-			if (_get_health() - _get_damage()) > 0:
-				_receive_damage(_get_damage())
-				print(_get_health())
-				print(get_parent())
-			else:
-				print("Dead")
+			var health_component = body.find_child("HealthComponent")
+			if (get_health() - health_component.get_damage()) > 0:
+				_receive_damage(health_component.get_damage())
 
 func _on_hurt_box_body_entered(body: Node3D) -> void:
 	if not (body.is_in_group("player") or body.is_in_group("enemy")):
@@ -120,4 +128,4 @@ func _on_hurt_box_body_entered(body: Node3D) -> void:
 		if not body.find_child("HitBox").get_child(0).is_in_group("hitbox"):
 			return
 		else:
-			_deal_damage()
+			body.find_child("HealthComponent")._receive_damage(_deal_damage())
