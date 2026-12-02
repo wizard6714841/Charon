@@ -3,7 +3,7 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://dnobap5rpkcnw"
+uid="uid://7uf4504j0mo3"
 path="res://.godot/imported/A_Draugr_Angriff_02.glb-d4663955b75e714e569f600522eb5e00.scn"
 
 [deps]
@@ -45,7 +45,7 @@ _subresources={
 "save_to_file/enabled": true,
 "save_to_file/fallback_path": "res://assets/character/draug/animations/draug_angriff_02.res",
 "save_to_file/keep_custom_tracks": "",
-"save_to_file/path": "uid://dk8ccubs2y2mx",
+"save_to_file/path": "uid://cbolccnt7g35e",
 "settings/loop_mode": 0,
 "slice_1/end_frame": 0,
 "slice_1/loop_mode": 0,
