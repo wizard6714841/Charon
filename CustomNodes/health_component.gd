@@ -25,6 +25,7 @@ class_name HealthComponent
 		update_configuration_warnings()
 
 @onready var state_chart : StateChart = $"../StateChart"
+@onready var death_screen : PackedScene = preload("uid://d4gfhiwj4u1vq")
 
 ## Warnung ausgeben falls @export nicht gesetzt wird oder falsch gesetzt wird
 func _get_configuration_warnings() -> PackedStringArray:
@@ -100,11 +101,22 @@ func _receive_damage(value : float) -> void:
 	_set_health(get_health() - value)
 	state_chart.send_event("toHit")
 
+
+#---------------------------------------------
+#Debug
+func _process(_delta: float) -> void:
+	if Input.is_action_just_pressed("debugg"):
+		_death()
+#----------------------------------
+
+
 func _death() -> void:
 	if get_parent().is_in_group("player"):
 		get_parent().find_child("AnimationPlayer").play("charon_death_01")
 		await get_parent().find_child("AnimationPlayer").animation_finished
 		print("Charon Death")
+		print(get_parent().get_parent().find_child("Camera3D"))
+		get_parent().get_parent().find_child("Camera3D").add_child(death_screen.instantiate())
 		return
 	
 	if is_instance_valid(self):
