@@ -8,7 +8,7 @@ extends BaseEnemy
 
 @onready var nav_agent : NavigationAgent3D = $NavigationAgent3D
 @onready var state_chart : StateChart = $StateChart
-#@onready var animations : AnimationPlayer = $animation_player
+@onready var animations : AnimationPlayer = $animation_player
 @onready var attack_timer : Timer = $attack_timer
 
 var search_range : Vector3
@@ -56,13 +56,13 @@ func _on_follow_state_state_physics_processing(delta: float) -> void:
 	move_to_target(target.global_position, delta)
 
 func _on_idle_state_state_entered() -> void:
-	AnimationManager.current_Anim = AnimationManager.IDLE
-	#animations.play("enemy_animations/idle")
+	#AnimationManager.current_Anim = AnimationManager.IDLE
+	animations.play("enemy_animations/idle")
 	searched = 0
 
 func _on_follow_state_state_entered() -> void:
-	AnimationManager.current_Anim = AnimationManager.WALK
-	#animations.play("enemy_animations/slow_run")
+	#AnimationManager.current_Anim = AnimationManager.WALK
+	animations.play("enemy_animations/slow_run")
 	searched = 0
 
 func _on_sight_range_body_entered(body: Node3D) -> void:
@@ -74,16 +74,16 @@ func _on_sight_range_body_exited(body: Node3D) -> void:
 		state_chart.send_event("toSearching")
 
 func _on_search_state_state_entered() -> void:
-	AnimationManager.current_Anim = AnimationManager.WALK
-	#animations.play("enemy_animations/walking")
+	#AnimationManager.current_Anim = AnimationManager.WALK
+	animations.play("enemy_animations/walking")
 
 func _on_search_state_state_physics_processing(delta: float) -> void:
 	if nav_agent.velocity != Vector3.ZERO:
-		AnimationManager.current_Anim = AnimationManager.WALK
-		#animations.play("enemy_animations/walking")
+		#AnimationManager.current_Anim = AnimationManager.WALK
+		animations.play("enemy_animations/walking")
 	else:
-		AnimationManager.current_Anim = AnimationManager.SEARCH
-		#animations.play("enemy_animations/searching")
+		#AnimationManager.current_Anim = AnimationManager.SEARCH
+		animations.play("enemy_animations/searching")
 	
 	if nav_agent.target_position != Vector3.INF:
 		if last_known_position != nav_agent.get_final_position():
@@ -104,9 +104,9 @@ func _on_search_state_state_physics_processing(delta: float) -> void:
 			nav_agent.velocity = Vector3.ZERO
 			nav_agent.target_position = Vector3.INF
 	else:
-		AnimationManager.current_Anim = AnimationManager.SEARCH
-		#animations.play("enemy_animations/searching")
-		#await animations.animation_finished
+		#AnimationManager.current_Anim = AnimationManager.SEARCH
+		animations.play("enemy_animations/searching")
+		await animations.animation_finished
 		
 		if searched >= search_amount:
 			state_chart.send_event("toBackToSpawn")
@@ -155,8 +155,8 @@ func move_to_target(target_pos : Vector3, delta : float) -> void:
 		rotation.y = lerp_angle(rotation.y, target_rotation, smooth * delta)
 
 func _on_back_to_spawn_state_entered() -> void:
-	AnimationManager.current_Anim = AnimationManager.WALK
-	#animations.play("enemy_animations/slow_run")
+	#AnimationManager.current_Anim = AnimationManager.WALK
+	animations.play("enemy_animations/slow_run")
 
 func _on_back_to_spawn_state_physics_processing(delta: float) -> void:
 	nav_agent.target_position = spawn_position
