@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dgrqvebqnlb7e"
-path="res://.godot/imported/Draug_Walk.glb-80957493829270e287c94ddad23db755.scn"
+path="res://.godot/imported/Draugr_Walk.glb-ea35514a1f829db69f375690f7eb33a5.scn"
 
 [deps]
 
-source_file="res://assets/character/draug/animations/Draug_Walk.glb"
-dest_files=["res://.godot/imported/Draug_Walk.glb-80957493829270e287c94ddad23db755.scn"]
+source_file="res://assets/character/draug/animations/Draugr_Walk.glb"
+dest_files=["res://.godot/imported/Draugr_Walk.glb-ea35514a1f829db69f375690f7eb33a5.scn"]
 
 [params]
 
