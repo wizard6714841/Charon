@@ -8,7 +8,7 @@ extends BaseEnemy
 
 @onready var nav_agent : NavigationAgent3D = $NavigationAgent3D
 @onready var state_chart : StateChart = $StateChart
-@onready var animations : AnimationPlayer = $animation_player
+#@onready var animations : AnimationPlayer = $animation_player
 @onready var attack_timer : Timer = $attack_timer
 
 var search_range : Vector3
@@ -32,9 +32,12 @@ func _ready() -> void:
 	spawn_position = global_position
 	
 	hurt_box.disabled = true
+	
+	AnimationManager.anim_tree = $AnimationTree
 
 func _physics_process(delta: float) -> void:
 	AnimationManager.hadle_animations(delta)
+	AnimationManager.update_tree()
 	
 	#Apply gravity
 	if not is_on_floor():
@@ -106,7 +109,7 @@ func _on_search_state_state_physics_processing(delta: float) -> void:
 	else:
 		AnimationManager.current_Anim = AnimationManager.SEARCH
 		#animations.play("enemy_animations/searching")
-		await animations.animation_finished
+		#await animations.animation_finished
 		
 		if searched >= search_amount:
 			state_chart.send_event("toBackToSpawn")
@@ -181,13 +184,12 @@ func _on_animation_player_current_animation_changed(_anim_name: StringName) -> v
 	if AnimationManager.current_Anim == AnimationManager.SEARCH:
 		searched += 1
 
-
 func _on_attack_timer_timeout() -> void:
 	hurt_box.disabled = true
-
 
 func _on_attack_range_body_entered(body: Node3D) -> void:
 	if body.is_in_group("player"):
 		hurt_box.disabled = false
+		AnimationManager.current_Anim = AnimationManager.ATTACK
 		if attack_timer.is_stopped():
 			attack_timer.start()
