@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://dmfdx78mwa130"
-path="res://.godot/imported/Draug_Attack_01.glb-6053f10e213e1ae2b184e938a9fc75da.scn"
+uid="uid://q7udr4sl4obp"
+path="res://.godot/imported/Draugr_Attack.glb-74cf1a06979672b2714a5279d919e250.scn"
 
 [deps]
 
-source_file="res://assets/character/draug/animations/Draug_Attack_01.glb"
-dest_files=["res://.godot/imported/Draug_Attack_01.glb-6053f10e213e1ae2b184e938a9fc75da.scn"]
+source_file="res://assets/character/draug/animations/Draugr_Attack.glb"
+dest_files=["res://.godot/imported/Draugr_Attack.glb-74cf1a06979672b2714a5279d919e250.scn"]
 
 [params]
 
@@ -43,9 +43,9 @@ _subresources={
 "animations": {
 "mixamo_com": {
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://assets/character/draug/animations/draug_attack.res",
+"save_to_file/fallback_path": "res://assets/character/draug/animations/draugr_attack.res",
 "save_to_file/keep_custom_tracks": "",
-"save_to_file/path": "uid://cdw6syeorkm2e",
+"save_to_file/path": "uid://dsf805f4giuxr",
 "settings/loop_mode": 0,
 "slice_1/end_frame": 0,
 "slice_1/loop_mode": 0,

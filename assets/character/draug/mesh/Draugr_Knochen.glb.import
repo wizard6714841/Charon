@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://cfolnmiu4p2f8"
-path="res://.godot/imported/Draug_Knochen.glb-c584607bb76746567cb49d97721bab59.scn"
+uid="uid://43oxm5mycgu"
+path="res://.godot/imported/Draugr_Knochen.glb-5d0303f0f547ce75d6ce70def11ac717.scn"
 
 [deps]
 
-source_file="res://assets/character/draug/mesh/Draug_Knochen.glb"
-dest_files=["res://.godot/imported/Draug_Knochen.glb-c584607bb76746567cb49d97721bab59.scn"]
+source_file="res://assets/character/draug/mesh/Draugr_Knochen.glb"
+dest_files=["res://.godot/imported/Draugr_Knochen.glb-5d0303f0f547ce75d6ce70def11ac717.scn"]
 
 [params]
 

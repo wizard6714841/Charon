@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://bdck3yxoa6m2b"
-path="res://.godot/imported/Draug_Walk_01.glb-d0af41552933e2086b23a5a99b20574c.scn"
+uid="uid://dmd06exqk0xe4"
+path="res://.godot/imported/Draugr_Idle.glb-5ccf724ff7adfe0b369efcb8fe17380f.scn"
 
 [deps]
 
-source_file="res://assets/character/draug/animations/Draug_Walk_01.glb"
-dest_files=["res://.godot/imported/Draug_Walk_01.glb-d0af41552933e2086b23a5a99b20574c.scn"]
+source_file="res://assets/character/draug/animations/Draugr_Idle.glb"
+dest_files=["res://.godot/imported/Draugr_Idle.glb-5ccf724ff7adfe0b369efcb8fe17380f.scn"]
 
 [params]
 
@@ -43,9 +43,9 @@ _subresources={
 "animations": {
 "mixamo_com": {
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://assets/character/draug/animations/draug_walk.res",
+"save_to_file/fallback_path": "res://assets/character/draug/animations/draugr_idle.res",
 "save_to_file/keep_custom_tracks": "",
-"save_to_file/path": "uid://eit4qxnrak5j",
+"save_to_file/path": "uid://criph0id27gs8",
 "settings/loop_mode": 0,
 "slice_1/end_frame": 0,
 "slice_1/loop_mode": 0,

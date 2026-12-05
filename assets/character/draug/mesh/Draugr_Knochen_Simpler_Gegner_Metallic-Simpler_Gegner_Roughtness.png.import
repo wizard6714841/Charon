@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dmnm4j8qbbvlx"
-path.s3tc="res://.godot/imported/Draug_Knochen_Simpler_Gegner_Emission.png-d13e600b7bb29c2cc8abf44f3787a913.s3tc.ctex"
+uid="uid://nvewws34cm5i"
+path.s3tc="res://.godot/imported/Draugr_Knochen_Simpler_Gegner_Metallic-Simpler_Gegner_Roughtness.png-f74cc881ffceea0707ee5f14d0294e82.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "73b89868d280ee58a788ea3d516298d5"
+"md5": "93e3567bba6b90bcff5887747bfb562d"
 }
 
 [deps]
 
-source_file="res://assets/character/draug/mesh/Draug_Knochen_Simpler_Gegner_Emission.png"
-dest_files=["res://.godot/imported/Draug_Knochen_Simpler_Gegner_Emission.png-d13e600b7bb29c2cc8abf44f3787a913.s3tc.ctex"]
+source_file="res://assets/character/draug/mesh/Draugr_Knochen_Simpler_Gegner_Metallic-Simpler_Gegner_Roughtness.png"
+dest_files=["res://.godot/imported/Draugr_Knochen_Simpler_Gegner_Metallic-Simpler_Gegner_Roughtness.png-f74cc881ffceea0707ee5f14d0294e82.s3tc.ctex"]
 
 [params]
 
