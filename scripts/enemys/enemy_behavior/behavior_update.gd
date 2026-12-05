@@ -9,6 +9,7 @@ extends BaseEnemy
 @onready var nav_agent : NavigationAgent3D = $NavigationAgent3D
 @onready var state_chart : StateChart = $StateChart
 @onready var attack_timer : Timer = $attack_timer
+@onready var anim_player: AnimationPlayer = $AnimationPlayer
 
 var search_range : Vector3
 var searched : int = 0
@@ -33,10 +34,11 @@ func _ready() -> void:
 	hurt_box.disabled = true
 	
 	AnimationManager.anim_tree = $AnimationTree
+	AnimationManager.armature = $Armature
 
 func _physics_process(delta: float) -> void:
-	AnimationManager.hadle_animations(delta)
-	AnimationManager.update_tree()
+	AnimationManager.update_animation_parameters()
+	print(anim_player.current_animation)
 	
 	if velocity != Vector3.ZERO:
 		AnimationManager.current_Anim = AnimationManager.WALK
@@ -163,10 +165,10 @@ func _on_back_to_spawn_state_physics_processing(delta: float) -> void:
 	nav_agent.target_position = spawn_position
 	
 	if nav_agent.is_navigation_finished() or global_position.distance_to(spawn_position) == 0.0:
-				nav_agent.velocity = Vector3.ZERO
-				nav_agent.target_position = Vector3.INF
-				state_chart.send_event("toIdle")
-				return
+		nav_agent.velocity = Vector3.ZERO
+		nav_agent.target_position = Vector3.INF
+		state_chart.send_event("toIdle")
+		return
 	
 	var next_pos = nav_agent.get_next_path_position()
 	var direction = (next_pos - global_position).normalized()
@@ -179,8 +181,9 @@ func _on_back_to_spawn_state_physics_processing(delta: float) -> void:
 		rotation.y = lerp_angle(rotation.y, target_rotation, smooth * delta)
 
 func _on_animation_player_current_animation_changed(_anim_name: StringName) -> void:
-	if AnimationManager.current_Anim == AnimationManager.SEARCH:
+	if anim_player.current_animation == "draugr_search":
 		searched += 1
+		print(searched)
 
 func _on_attack_timer_timeout() -> void:
 	hurt_box.disabled = true
