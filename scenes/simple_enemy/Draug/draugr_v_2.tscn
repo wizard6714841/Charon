@@ -12,6 +12,7 @@
 [ext_resource type="Animation" uid="uid://criph0id27gs8" path="res://assets/character/draug/animations/draugr_idle.res" id="10_dwiwc"]
 [ext_resource type="Animation" uid="uid://ddxnsk6lk7cah" path="res://assets/character/draug/animations/draugr_search.res" id="11_0ewaq"]
 [ext_resource type="Animation" uid="uid://d2snajliy0nd2" path="res://assets/character/draug/animations/draugr_walk.res" id="12_d0wvf"]
+[ext_resource type="Animation" uid="uid://b4ii0ydmhkii4" path="res://draugr_search_test.res" id="12_fnwge"]
 [ext_resource type="Script" uid="uid://couw105c3bde4" path="res://addons/godot_state_charts/state_chart.gd" id="13_xcequ"]
 [ext_resource type="Script" uid="uid://jk2jm1g6q853" path="res://addons/godot_state_charts/compound_state.gd" id="14_25goi"]
 [ext_resource type="Script" uid="uid://cytafq8i1y8qm" path="res://addons/godot_state_charts/atomic_state.gd" id="15_v0gl1"]
@@ -136,6 +137,7 @@ _data = {
 &"draugr_hit": ExtResource("9_oya27"),
 &"draugr_idle": ExtResource("10_dwiwc"),
 &"draugr_search": ExtResource("11_0ewaq"),
+&"draugr_search_test": ExtResource("12_fnwge"),
 &"draugr_walk": ExtResource("12_d0wvf")
 }
 
@@ -167,18 +169,22 @@ node_connections = [&"output", 0, &"Hit"]
 animation = &"draugr_idle"
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_yikao"]
-graph_offset = Vector2(-185.5396, 32.633705)
 nodes/Idle/node = SubResource("AnimationNodeAnimation_3puv8")
 nodes/Idle/position = Vector2(32, 144)
 node_connections = [&"output", 0, &"Idle"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_tns8h"]
+animation = &"draugr_search_test"
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_nkvb1"]
 animation = &"draugr_search"
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_fnwge"]
-graph_offset = Vector2(-86.4, 20)
+graph_offset = Vector2(-70.4, 28.8)
 nodes/Search/node = SubResource("AnimationNodeAnimation_nkvb1")
 nodes/Search/position = Vector2(105.55434, 114.91199)
+nodes/Animation/node = SubResource("AnimationNodeAnimation_tns8h")
+nodes/Animation/position = Vector2(116, 320.4)
 node_connections = [&"output", 0, &"Search"]
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_t4mup"]
@@ -300,6 +306,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
 shape = SubResource("CapsuleShape3D_vcchk")
 
 [node name="Armature" type="Node3D" parent="." unique_id=423011793]
+transform = Transform3D(1, 0, 0, 0, 0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0)
 
 [node name="Skeleton3D" type="Skeleton3D" parent="Armature" unique_id=1158438244]
 bones/0/name = "mixamorig_Hips"
