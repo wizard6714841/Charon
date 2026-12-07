@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://4w1wwrg6rye7"]
+
+[ext_resource type="PackedScene" uid="uid://cg7xcfck2io54" path="res://assets/level/natur/mesh/Bodenplatte Test.glb" id="1_m1sxa"]
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_g4v7s"]
+
+[node name="Bodenplatte Test" unique_id=1671304034 instance=ExtResource("1_m1sxa")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=1718891173]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=813081500]
+transform = Transform3D(0.835, 0, 0, 0, 1, 0, 0, 0, 0.835, 0, 0.16958523, 0)
+shape = SubResource("WorldBoundaryShape3D_g4v7s")
