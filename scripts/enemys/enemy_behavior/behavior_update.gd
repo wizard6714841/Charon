@@ -86,7 +86,7 @@ func _on_sight_range_body_exited(body: Node3D) -> void:
 
 func _on_search_state_state_physics_processing(delta: float) -> void:
 	if nav_agent.velocity == Vector3.ZERO:
-		AnimationManager.skelett.rotation_degrees = Vector3(90.0,0.0,0.0)
+		AnimationManager.skelett.rotation_degrees = Vector3(180.0,0.0,0.0)
 		AnimationManager.current_Anim = AnimationManager.SEARCH
 	
 	if nav_agent.target_position != Vector3.INF:
@@ -108,7 +108,7 @@ func _on_search_state_state_physics_processing(delta: float) -> void:
 			nav_agent.velocity = Vector3.ZERO
 			nav_agent.target_position = Vector3.INF
 	else:
-		AnimationManager.skelett.rotation_degrees = Vector3(90.0,0.0,0.0)
+		AnimationManager.skelett.rotation_degrees = Vector3(180.0,0.0,0.0)
 		AnimationManager.current_Anim = AnimationManager.SEARCH
 		
 		if searched >= search_amount:
