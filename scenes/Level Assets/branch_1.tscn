@@ -1,16 +1,14 @@
 [gd_scene format=3 uid="uid://b5er36hdlwenl"]
 
-[ext_resource type="PackedScene" uid="uid://cmw58d3usjj7" path="res://assets/level/natur/mesh/Branch 1.glb" id="1_6unye"]
+[ext_resource type="PackedScene" uid="uid://djy8w1805fusw" path="res://assets/level/natur/mesh/Branch 1.glb" id="1_6unye"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_yf5fn"]
-size = Vector3(2.5827942, 1.3563232, 1)
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(7.649246, 4.9765015, 3.920166)
 
-[node name="Branch 1" type="Node3D" unique_id=1084459594]
+[node name="Branch 1" unique_id=549078180 instance=ExtResource("1_6unye")]
 
-[node name="Branch 1" parent="." unique_id=364059394 instance=ExtResource("1_6unye")]
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=279515565]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=167730388]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=666702347]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.05885315, 0.75393486, 0)
-shape = SubResource("BoxShape3D_yf5fn")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=266672761]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.089081764, 1.9882507, -0.74863124)
+shape = SubResource("BoxShape3D_g4v7s")
