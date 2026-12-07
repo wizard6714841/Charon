@@ -102,12 +102,14 @@ func _receive_damage(value : float) -> void:
 
 func _death() -> void:
 	if get_parent().is_in_group("player"):
-		AnimationManager.current_Anim = AnimationManager.DEATH
 		print("Charon Death")
 		return
 	
 	if is_instance_valid(self):
-		get_parent().queue_free()
+		AnimationManager.skelett.rotation_degrees = Vector3(-90.0,0.0,0.0)
+		AnimationManager.current_Anim = AnimationManager.DEATH
+		print("Death")
+		#get_parent().queue_free()
 
 func _on_hit_box_body_entered(body: Node3D) -> void:
 	if not (body.is_in_group("player") or body.is_in_group("enemy")):

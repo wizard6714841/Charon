@@ -1,0 +1,144 @@
+[gd_resource type="AnimationNodeStateMachine" format=3 uid="uid://b2mroyt6hw6ku"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_fnwge"]
+animation = &"draugr_attack"
+
+[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_3puv8"]
+nodes/Attack/node = SubResource("AnimationNodeAnimation_fnwge")
+nodes/Attack/position = Vector2(80, 128)
+node_connections = [&"output", 0, &"Attack"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_aps7u"]
+animation = &"draugr_death"
+
+[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_tns8h"]
+nodes/Death/node = SubResource("AnimationNodeAnimation_aps7u")
+nodes/Death/position = Vector2(110.046005, 148.59955)
+node_connections = [&"output", 0, &"Death"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_yikao"]
+animation = &"draugr_hit"
+
+[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_t4mup"]
+nodes/Hit/node = SubResource("AnimationNodeAnimation_yikao")
+nodes/Hit/position = Vector2(130.25854, 148.59955)
+node_connections = [&"output", 0, &"Hit"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_3puv8"]
+animation = &"draugr_idle"
+
+[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_yikao"]
+nodes/Idle/node = SubResource("AnimationNodeAnimation_3puv8")
+nodes/Idle/position = Vector2(32, 144)
+node_connections = [&"output", 0, &"Idle"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_nkvb1"]
+animation = &"draugr_search"
+
+[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_fnwge"]
+graph_offset = Vector2(-148, 10.4)
+nodes/Search/node = SubResource("AnimationNodeAnimation_nkvb1")
+nodes/Search/position = Vector2(105.55434, 114.91199)
+node_connections = [&"output", 0, &"Search"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_t4mup"]
+animation = &"draugr_walk"
+
+[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_aps7u"]
+nodes/Walk/node = SubResource("AnimationNodeAnimation_t4mup")
+nodes/Walk/position = Vector2(112, 144)
+node_connections = [&"output", 0, &"Walk"]
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_o4eay"]
+advance_mode = 2
+advance_condition = &"idle"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_fwu7w"]
+advance_mode = 2
+advance_condition = &"walking"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_qu8wr"]
+advance_mode = 2
+advance_condition = &"idle"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_yikao"]
+advance_mode = 2
+advance_condition = &"searching"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_t4mup"]
+switch_mode = 2
+advance_mode = 2
+advance_condition = &"walking"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_nkvb1"]
+switch_mode = 2
+advance_mode = 2
+advance_condition = &"death"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_fnwge"]
+advance_mode = 2
+advance_condition = &"hit"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_3puv8"]
+switch_mode = 2
+advance_mode = 2
+advance_condition = &"searching"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_aps7u"]
+advance_mode = 2
+advance_condition = &"hit"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_tns8h"]
+switch_mode = 2
+advance_mode = 2
+advance_condition = &"attack"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_npgsp"]
+switch_mode = 2
+advance_mode = 2
+advance_condition = &"walking"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_oya27"]
+advance_mode = 2
+advance_condition = &"hit"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_dwiwc"]
+switch_mode = 2
+advance_mode = 2
+advance_condition = &"idle"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_0ewaq"]
+advance_mode = 2
+advance_condition = &"hit"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_d0wvf"]
+switch_mode = 2
+advance_mode = 2
+advance_condition = &"walking"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_xcequ"]
+advance_mode = 2
+advance_condition = &"attack"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_fp0bk"]
+switch_mode = 2
+advance_mode = 2
+advance_condition = &"death"
+
+[resource]
+states/Attack/node = SubResource("AnimationNodeBlendTree_3puv8")
+states/Attack/position = Vector2(269.55566, 173.71526)
+states/Death/node = SubResource("AnimationNodeBlendTree_tns8h")
+states/Death/position = Vector2(720.64, 179.24696)
+states/End/position = Vector2(719.1515, 254.51595)
+states/Hit/node = SubResource("AnimationNodeBlendTree_t4mup")
+states/Hit/position = Vector2(563.74133, 179.2234)
+states/Idle/node = SubResource("AnimationNodeBlendTree_yikao")
+states/Idle/position = Vector2(117.82425, 52.329086)
+states/Search/node = SubResource("AnimationNodeBlendTree_fnwge")
+states/Search/position = Vector2(721, 52.34327)
+states/Start/position = Vector2(117.95203, -42.114563)
+states/Walk/node = SubResource("AnimationNodeBlendTree_aps7u")
+states/Walk/position = Vector2(415.68024, 52.6)
+transitions = ["Start", "Idle", SubResource("AnimationNodeStateMachineTransition_o4eay"), "Idle", "Walk", SubResource("AnimationNodeStateMachineTransition_fwu7w"), "Walk", "Idle", SubResource("AnimationNodeStateMachineTransition_qu8wr"), "Walk", "Search", SubResource("AnimationNodeStateMachineTransition_yikao"), "Search", "Walk", SubResource("AnimationNodeStateMachineTransition_t4mup"), "Hit", "Death", SubResource("AnimationNodeStateMachineTransition_nkvb1"), "Search", "Hit", SubResource("AnimationNodeStateMachineTransition_fnwge"), "Hit", "Search", SubResource("AnimationNodeStateMachineTransition_3puv8"), "Attack", "Hit", SubResource("AnimationNodeStateMachineTransition_aps7u"), "Hit", "Attack", SubResource("AnimationNodeStateMachineTransition_tns8h"), "Hit", "Walk", SubResource("AnimationNodeStateMachineTransition_npgsp"), "Walk", "Hit", SubResource("AnimationNodeStateMachineTransition_oya27"), "Hit", "Idle", SubResource("AnimationNodeStateMachineTransition_dwiwc"), "Idle", "Hit", SubResource("AnimationNodeStateMachineTransition_0ewaq"), "Attack", "Walk", SubResource("AnimationNodeStateMachineTransition_d0wvf"), "Walk", "Attack", SubResource("AnimationNodeStateMachineTransition_xcequ"), "Death", "End", SubResource("AnimationNodeStateMachineTransition_fp0bk")]
+graph_offset = Vector2(46, -15.150009)
