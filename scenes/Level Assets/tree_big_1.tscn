@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://b1vpbq5e7nbxu"]
+
+[ext_resource type="PackedScene" uid="uid://crsf7vxrn6tcp" path="res://assets/level/natur/mesh/Trees/Tree Big 1.glb" id="1_prbyb"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_g4v7s"]
+height = 11.18023
+radius = 2.385254
+
+[node name="Tree Big 1" unique_id=258803389 instance=ExtResource("1_prbyb")]
+
+[node name="Tree Big1" parent="." index="0" unique_id=648329688]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.267313, 0, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=1217805083]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=721121655]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18526793, 4.2037206, 0)
+shape = SubResource("CylinderShape3D_g4v7s")
