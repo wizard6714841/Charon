@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ch58sj7o54ttx"
-path.s3tc="res://.godot/imported/Draugr_Skelett_Simpler_Gegner_Color.png-fd2ea9bd3bc8f887c07d88150a3740a2.s3tc.ctex"
+uid="uid://dydiogekm7hs1"
+path.s3tc="res://.godot/imported/Draugr_Knochen_Simpler_Gegner_Emission.png-b53b86e63dcfafdd39f76752827733a8.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "161d96d5743b1f3a5fbb6aac9257069b"
+"md5": "73b89868d280ee58a788ea3d516298d5"
 }
 
 [deps]
 
-source_file="res://assets/character/draug/mesh/Draugr_Skelett_Simpler_Gegner_Color.png"
-dest_files=["res://.godot/imported/Draugr_Skelett_Simpler_Gegner_Color.png-fd2ea9bd3bc8f887c07d88150a3740a2.s3tc.ctex"]
+source_file="res://assets/character/draug/mesh/Draugr_Knochen_Simpler_Gegner_Emission.png"
+dest_files=["res://.godot/imported/Draugr_Knochen_Simpler_Gegner_Emission.png-b53b86e63dcfafdd39f76752827733a8.s3tc.ctex"]
 
 [params]
 

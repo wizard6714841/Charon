@@ -98,7 +98,6 @@ func _deal_damage() -> float:
 ## Schaden bekommen
 func _receive_damage(value : float) -> void:
 	_set_health(get_health() - value)
-	state_chart.send_event("toHit")
 
 func _death() -> void:
 	if get_parent().is_in_group("player"):

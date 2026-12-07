@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://dnobap5rpkcnw"
-path="res://.godot/imported/A_Draugr_Angriff_02.glb-d4663955b75e714e569f600522eb5e00.scn"
+uid="uid://43oxm5mycgu"
+path="res://.godot/imported/Draugr_Knochen.glb-5d0303f0f547ce75d6ce70def11ac717.scn"
 
 [deps]
 
-source_file="res://assets/character/draug/animations/A_Draugr_Angriff_02.glb"
-dest_files=["res://.godot/imported/A_Draugr_Angriff_02.glb-d4663955b75e714e569f600522eb5e00.scn"]
+source_file="res://assets/character/draug/mesh/Draugr_Knochen.glb"
+dest_files=["res://.godot/imported/Draugr_Knochen.glb-5d0303f0f547ce75d6ce70def11ac717.scn"]
 
 [params]
 
