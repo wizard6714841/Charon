@@ -34,11 +34,14 @@ func _ready() -> void:
 	hurt_box.disabled = true
 	
 	AnimationManager.anim_tree = $AnimationTree
-	AnimationManager.armature = $Armature
+	AnimationManager.skelett = $Armature/Skeleton3D
 
 func _physics_process(delta: float) -> void:
 	AnimationManager.update_animation_parameters()
-	print(anim_player.current_animation)
+	print(AnimationManager.current_Anim)
+	if anim_player.current_animation == "res://assets/character/draug/animations/draugr_hit":
+		print("Hit")
+		velocity = Vector3.ZERO
 	
 	if velocity != Vector3.ZERO:
 		AnimationManager.current_Anim = AnimationManager.WALK
@@ -46,7 +49,7 @@ func _physics_process(delta: float) -> void:
 		AnimationManager.current_Anim = AnimationManager.IDLE
 	elif hurt_box.disabled == false:
 		AnimationManager.current_Anim = AnimationManager.ATTACK
-	
+
 	#Apply gravity
 	if not is_on_floor():
 		velocity.y -= 20.0 * delta
