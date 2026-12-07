@@ -10,8 +10,7 @@ static var current_Anim = IDLE
 static func update_animation_parameters() -> void:
 	match current_Anim:
 		ATTACK:
-			armature.rotation_degrees = Vector3(90.0,0.0,0.0)
-			#armature.rotation = Vector3(90.0,0.0,0.0)
+			armature.rotation_degrees = Vector3(90.0,0.0,0.0).normalized()
 			anim_tree["parameters/conditions/attack"] = true
 			anim_tree["parameters/conditions/death"] = false
 			anim_tree["parameters/conditions/hit"] = false
@@ -19,8 +18,7 @@ static func update_animation_parameters() -> void:
 			anim_tree["parameters/conditions/searching"] = false
 			anim_tree["parameters/conditions/walking"] = false
 		DEATH:
-			armature.rotation_degrees = Vector3(-90.0,0.0,0.0)
-			#armature.rotation = Vector3(-90.0,0.0,0.0)
+			armature.rotation_degrees = Vector3(-90.0,0.0,0.0).normalized()
 			anim_tree["parameters/conditions/attack"] = false
 			anim_tree["parameters/conditions/death"] = true
 			anim_tree["parameters/conditions/hit"] = false
@@ -28,8 +26,7 @@ static func update_animation_parameters() -> void:
 			anim_tree["parameters/conditions/searching"] = false
 			anim_tree["parameters/conditions/walking"] = false
 		HIT:
-			armature.rotation_degrees = Vector3(-90.0,0.0,0.0)
-			#armature.rotation = Vector3(-90.0,0.0,0.0)
+			armature.rotation_degrees = Vector3(-90.0,0.0,0.0).normalized()
 			anim_tree["parameters/conditions/attack"] = false
 			anim_tree["parameters/conditions/death"] = false
 			anim_tree["parameters/conditions/hit"] = true
@@ -37,8 +34,7 @@ static func update_animation_parameters() -> void:
 			anim_tree["parameters/conditions/searching"] = false
 			anim_tree["parameters/conditions/walking"] = false
 		IDLE:
-			armature.rotation_degrees = Vector3(-90.0,0.0,0.0)
-			#armature.rotation = Vector3(-90.0,0.0,0.0)
+			armature.rotation_degrees = Vector3(-90.0,0.0,0.0).normalized()
 			anim_tree["parameters/conditions/attack"] = false
 			anim_tree["parameters/conditions/death"] = false
 			anim_tree["parameters/conditions/hit"] = false
@@ -47,7 +43,6 @@ static func update_animation_parameters() -> void:
 			anim_tree["parameters/conditions/walking"] = false
 		SEARCH:
 			armature.rotation_degrees = Vector3(-90.0,0.0,0.0)
-			#armature.rotation = Vector3(-90.0,0.0,0.0)
 			anim_tree["parameters/conditions/attack"] = false
 			anim_tree["parameters/conditions/death"] = false
 			anim_tree["parameters/conditions/hit"] = false
@@ -56,7 +51,6 @@ static func update_animation_parameters() -> void:
 			anim_tree["parameters/conditions/walking"] = false
 		WALK:
 			armature.rotation_degrees = Vector3(90.0,0.0,0.0)
-			#armature.rotation = Vector3(90.0,0.0,0.0)
 			anim_tree["parameters/conditions/attack"] = false
 			anim_tree["parameters/conditions/death"] = false
 			anim_tree["parameters/conditions/hit"] = false
