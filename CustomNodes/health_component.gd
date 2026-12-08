@@ -98,11 +98,8 @@ func _deal_damage() -> float:
 ## Schaden bekommen
 func _receive_damage(value : float) -> void:
 	_set_health(get_health() - value)
-<<<<<<< Updated upstream
-=======
 	if get_parent().is_in_group("enemy"):
 		AnimationManager.current_Anim = AnimationManager.HIT
->>>>>>> Stashed changes
 
 func _death() -> void:
 	if get_parent().is_in_group("player"):
@@ -112,11 +109,8 @@ func _death() -> void:
 		return
 	
 	if is_instance_valid(self):
-<<<<<<< Updated upstream
-=======
 		AnimationManager.current_Anim = AnimationManager.DEATH
-		print("Death")
->>>>>>> Stashed changes
+		print("Enemy Dead")
 		get_parent().queue_free()
 
 func _on_hit_box_body_entered(_body: Node3D) -> void:
