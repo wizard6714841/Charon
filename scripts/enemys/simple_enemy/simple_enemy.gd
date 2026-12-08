@@ -32,10 +32,10 @@ func _ready() -> void:
 	spawn_position = global_position
 	
 	hurt_box.disabled = true
+	
+	AnimationManager.anim_tree = $AnimationTree
 
 func _physics_process(delta: float) -> void:
-	AnimationManager.hadle_animations(delta)
-	
 	#Apply gravity
 	if not is_on_floor():
 		velocity.y -= 20.0 * delta
@@ -181,13 +181,12 @@ func _on_animation_player_current_animation_changed(_anim_name: StringName) -> v
 	if AnimationManager.current_Anim == AnimationManager.SEARCH:
 		searched += 1
 
-
 func _on_attack_timer_timeout() -> void:
 	hurt_box.disabled = true
-
 
 func _on_attack_range_body_entered(body: Node3D) -> void:
 	if body.is_in_group("player"):
 		hurt_box.disabled = false
+		AnimationManager.current_Anim = AnimationManager.ATTACK
 		if attack_timer.is_stopped():
 			attack_timer.start()
