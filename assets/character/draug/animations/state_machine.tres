@@ -25,7 +25,7 @@ nodes/Animation/position = Vector2(48, 144)
 node_connections = [&"output", 0, &"Animation"]
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_go5qe"]
-animation = &"draugr_idle"
+animation = &"draugr_death"
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_yikao"]
 nodes/Animation/node = SubResource("AnimationNodeAnimation_go5qe")

@@ -3,7 +3,7 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://dmd06exqk0xe4"
+uid="uid://bdnrsbf16jft2"
 path="res://.godot/imported/Draugr_Idle.glb-5ccf724ff7adfe0b369efcb8fe17380f.scn"
 
 [deps]
@@ -45,7 +45,7 @@ _subresources={
 "save_to_file/enabled": true,
 "save_to_file/fallback_path": "res://assets/character/draug/animations/draugr_idle.res",
 "save_to_file/keep_custom_tracks": "",
-"save_to_file/path": "uid://criph0id27gs8",
+"save_to_file/path": "uid://2wa40ichianp",
 "settings/loop_mode": 0,
 "slice_1/end_frame": 0,
 "slice_1/loop_mode": 0,
