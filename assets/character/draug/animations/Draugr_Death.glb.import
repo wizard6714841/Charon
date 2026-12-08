@@ -3,7 +3,7 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://bheoy2ev7gr0h"
+uid="uid://c8rsjh31k52l2"
 path="res://.godot/imported/Draugr_Death.glb-65afcc4933b082c03fe2f1813fa1006e.scn"
 
 [deps]
@@ -45,7 +45,7 @@ _subresources={
 "save_to_file/enabled": true,
 "save_to_file/fallback_path": "res://assets/character/draug/animations/draugr_death.res",
 "save_to_file/keep_custom_tracks": "",
-"save_to_file/path": "uid://chho1m0kgpl52",
+"save_to_file/path": "uid://wb1fn48kvr72",
 "settings/loop_mode": 0,
 "slice_1/end_frame": 0,
 "slice_1/loop_mode": 0,
