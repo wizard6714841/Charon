@@ -106,7 +106,6 @@ func _death() -> void:
 		return
 	
 	if is_instance_valid(self):
-		AnimationManager.skelett.rotation_degrees = Vector3(-90.0,0.0,0.0)
 		AnimationManager.current_Anim = AnimationManager.DEATH
 		print("Death")
 		#get_parent().queue_free()

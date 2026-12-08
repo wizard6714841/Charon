@@ -66,7 +66,6 @@ advance_mode = 2
 advance_condition = &"searching"
 
 [sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_t4mup"]
-switch_mode = 2
 advance_mode = 2
 advance_condition = &"walking"
 
@@ -141,4 +140,4 @@ states/Start/position = Vector2(117.95203, -42.114563)
 states/Walk/node = SubResource("AnimationNodeBlendTree_aps7u")
 states/Walk/position = Vector2(415.68024, 52.6)
 transitions = ["Start", "Idle", SubResource("AnimationNodeStateMachineTransition_o4eay"), "Idle", "Walk", SubResource("AnimationNodeStateMachineTransition_fwu7w"), "Walk", "Idle", SubResource("AnimationNodeStateMachineTransition_qu8wr"), "Walk", "Search", SubResource("AnimationNodeStateMachineTransition_yikao"), "Search", "Walk", SubResource("AnimationNodeStateMachineTransition_t4mup"), "Hit", "Death", SubResource("AnimationNodeStateMachineTransition_nkvb1"), "Search", "Hit", SubResource("AnimationNodeStateMachineTransition_fnwge"), "Hit", "Search", SubResource("AnimationNodeStateMachineTransition_3puv8"), "Attack", "Hit", SubResource("AnimationNodeStateMachineTransition_aps7u"), "Hit", "Attack", SubResource("AnimationNodeStateMachineTransition_tns8h"), "Hit", "Walk", SubResource("AnimationNodeStateMachineTransition_npgsp"), "Walk", "Hit", SubResource("AnimationNodeStateMachineTransition_oya27"), "Hit", "Idle", SubResource("AnimationNodeStateMachineTransition_dwiwc"), "Idle", "Hit", SubResource("AnimationNodeStateMachineTransition_0ewaq"), "Attack", "Walk", SubResource("AnimationNodeStateMachineTransition_d0wvf"), "Walk", "Attack", SubResource("AnimationNodeStateMachineTransition_xcequ"), "Death", "End", SubResource("AnimationNodeStateMachineTransition_fp0bk")]
-graph_offset = Vector2(46, -15.150009)
+graph_offset = Vector2(7, -84.15001)

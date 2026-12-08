@@ -10,6 +10,7 @@ extends BaseEnemy
 @onready var state_chart : StateChart = $StateChart
 @onready var attack_timer : Timer = $attack_timer
 @onready var anim_player: AnimationPlayer = $AnimationPlayer
+@onready var search_timer : Timer = $AnimationTree/Timer
 
 var search_range : Vector3
 var searched : int = 0
@@ -34,28 +35,32 @@ func _ready() -> void:
 	hurt_box.disabled = true
 	
 	AnimationManager.anim_tree = $AnimationTree
-	AnimationManager.skelett = $Armature/Skeleton3D
-	AnimationManager.state_machine = "res://assets/character/draug/animations/state_machine.tres"
 
 func _physics_process(delta: float) -> void:
 	AnimationManager.update_animation_parameters()
 	print(AnimationManager.current_Anim)
 	
-	if velocity != Vector3.ZERO:
-		AnimationManager.skelett.rotation_degrees = Vector3(90.0,0.0,0.0)
-		AnimationManager.current_Anim = AnimationManager.WALK
-	elif velocity == Vector3.ZERO:
-		AnimationManager.skelett.rotation_degrees = Vector3(-90.0,0.0,0.0)
-		AnimationManager.current_Anim = AnimationManager.IDLE
-	elif hurt_box.disabled == false:
-		AnimationManager.skelett.rotation_degrees = Vector3(90.0,0.0,0.0)
+	if AnimationManager.current_Anim == 5:
+		if search_timer.is_stopped():
+			search_timer.start()
+		return
+	
+	if hurt_box.disabled == false:
 		AnimationManager.current_Anim = AnimationManager.ATTACK
+	elif velocity != Vector3.ZERO:
+		AnimationManager.current_Anim = AnimationManager.WALK
+	else:
+		AnimationManager.current_Anim = AnimationManager.IDLE
 
 	#Apply gravity
 	if not is_on_floor():
 		velocity.y -= 20.0 * delta
 	
 	move_and_slide()
+
+func _on_timer_timeout() -> void:
+	AnimationManager.current_Anim = AnimationManager.WALK
+
 
 func on_trigger() -> void:
 	state_chart.send_event("toFollow")
@@ -86,7 +91,6 @@ func _on_sight_range_body_exited(body: Node3D) -> void:
 
 func _on_search_state_state_physics_processing(delta: float) -> void:
 	if nav_agent.velocity == Vector3.ZERO:
-		AnimationManager.skelett.rotation_degrees = Vector3(180.0,0.0,0.0)
 		AnimationManager.current_Anim = AnimationManager.SEARCH
 	
 	if nav_agent.target_position != Vector3.INF:
@@ -108,7 +112,6 @@ func _on_search_state_state_physics_processing(delta: float) -> void:
 			nav_agent.velocity = Vector3.ZERO
 			nav_agent.target_position = Vector3.INF
 	else:
-		AnimationManager.skelett.rotation_degrees = Vector3(180.0,0.0,0.0)
 		AnimationManager.current_Anim = AnimationManager.SEARCH
 		
 		if searched >= search_amount:
