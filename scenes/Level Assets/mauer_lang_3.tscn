@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bvvgqto273mi8"]
 
-[ext_resource type="PackedScene" uid="uid://nvouyjup2vj0" path="res://assets/level/natur/mesh/Mauer/Mauer Lang 3.glb" id="1_7k0qp"]
+[ext_resource type="PackedScene" uid="uid://dsk3lsnga1a81" path="res://assets/level/natur/mesh/Mauer/Mauer Lang 3.glb" id="1_7k0qp"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
 size = Vector3(39.413513, 5.493042, 2.939148)

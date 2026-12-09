@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://02ht57cp06rl" path="res://assets/level/natur/mesh/Trees/Tree Small 1.glb" id="1_iqdat"]
 
+
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_g4v7s"]
 height = 7.095703
 radius = 2.006836

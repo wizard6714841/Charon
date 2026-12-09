@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://b5206r5ul4vyw" path="res://assets/level/natur/mesh/Trees/Tree Big 1.glb" id="1_prbyb"]
 
+
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_402d2"]
 height = 7.5
 radius = 3.0

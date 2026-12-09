@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://djy8w1805fusw" path="res://assets/level/natur/mesh/Branch 1.glb" id="1_6unye"]
 
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
 size = Vector3(7.649246, 4.9765015, 3.920166)
 

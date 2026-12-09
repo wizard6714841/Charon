@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://ixyau51m07wt"]
+
+[ext_resource type="PackedScene" uid="uid://bkm5ce5j5lum2" path="res://assets/level/natur/mesh/Pflanzen/Pflanze Blume.glb" id="1_r6cqe"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_g4v7s"]
+height = 0.340271
+radius = 1.0444336
+
+[node name="Pflanze Blume" unique_id=139285009 instance=ExtResource("1_r6cqe")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Pflanze Blume" parent_id_path=PackedInt32Array(1475203898) index="0" unique_id=2046393102]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pflanze Blume/StaticBody3D" index="0" unique_id=1107747595]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18110311, 0.4234314, 0)
+shape = SubResource("CylinderShape3D_g4v7s")
