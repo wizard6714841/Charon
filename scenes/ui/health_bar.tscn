@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://ij2mfvkthse8"]
+
+[ext_resource type="Script" uid="uid://gf2joef6xmds" path="res://scripts/ui/health_bar.gd" id="1_1vcc2"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_wsxx7"]
+viewport_path = NodePath("SubViewport")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w51dc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vcchk"]
+bg_color = Color(1, 0, 0, 0.5019608)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.3, 0, 0, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+expand_margin_left = 3.0
+expand_margin_top = 3.0
+expand_margin_right = 3.0
+expand_margin_bottom = 3.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fv00s"]
+bg_color = Color(0, 1, 0, 1)
+
+[node name="health_bar" type="Sprite3D" unique_id=1772255889]
+billboard = 1
+texture = SubResource("ViewportTexture_wsxx7")
+script = ExtResource("1_1vcc2")
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=1829252710]
+transparent_bg = true
+size = Vector2i(204, 48)
+
+[node name="Panel" type="Panel" parent="SubViewport" unique_id=1160886761]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_w51dc")
+
+[node name="ProgressBar" type="ProgressBar" parent="SubViewport/Panel" unique_id=119573535]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.029000001
+anchor_top = 0.5
+anchor_right = 0.9710001
+anchor_bottom = 0.5
+offset_left = 0.11199951
+offset_top = -14.5
+offset_right = -0.11203003
+offset_bottom = 14.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_vcchk")
+theme_override_styles/fill = SubResource("StyleBoxFlat_fv00s")
