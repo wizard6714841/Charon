@@ -1,0 +1,56 @@
+[gd_resource type="AnimationNodeBlendTree" format=3 uid="uid://bbnqe0gcao48v"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_wgd76"]
+animation = &"draugr_attack"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_d0onr"]
+animation = &"draugr_death"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ei22g"]
+animation = &"draugr_hit"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_yg7gj"]
+animation = &"draugr_idle"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_hepsi"]
+animation = &"draugr_search"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ug8xa"]
+animation = &"draugr_walk"
+
+[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_wuuef"]
+
+[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_8licn"]
+
+[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_kb3a7"]
+
+[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_men1k"]
+
+[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_jtwmn"]
+
+[resource]
+graph_offset = Vector2(-248.05014, 367.51337)
+nodes/output/position = Vector2(736, 832)
+"nodes/Anim Idle/node" = SubResource("AnimationNodeAnimation_yg7gj")
+"nodes/Anim Idle/position" = Vector2(-304, 832)
+"nodes/Anim Attack/node" = SubResource("AnimationNodeAnimation_wgd76")
+"nodes/Anim Attack/position" = Vector2(32, 1088)
+nodes/Search/node = SubResource("AnimationNodeBlend2_men1k")
+nodes/Search/position = Vector2(560, 832)
+"nodes/Anim Hit/node" = SubResource("AnimationNodeAnimation_ei22g")
+"nodes/Anim Hit/position" = Vector2(384, 1088)
+"nodes/Anim Search/node" = SubResource("AnimationNodeAnimation_hepsi")
+"nodes/Anim Search/position" = Vector2(560, 1088)
+"nodes/Anim Walk/node" = SubResource("AnimationNodeAnimation_ug8xa")
+"nodes/Anim Walk/position" = Vector2(-144, 1088)
+nodes/Walk/node = SubResource("AnimationNodeBlend2_jtwmn")
+nodes/Walk/position = Vector2(-144, 832)
+nodes/Attack/node = SubResource("AnimationNodeBlend2_wuuef")
+nodes/Attack/position = Vector2(32, 832)
+nodes/Death/node = SubResource("AnimationNodeBlend2_8licn")
+nodes/Death/position = Vector2(208, 832)
+nodes/Hit/node = SubResource("AnimationNodeBlend2_kb3a7")
+nodes/Hit/position = Vector2(384, 832)
+"nodes/Anim Death/node" = SubResource("AnimationNodeAnimation_d0onr")
+"nodes/Anim Death/position" = Vector2(208, 1088)
+node_connections = [&"output", 0, &"Search", &"Search", 0, &"Hit", &"Search", 1, &"Anim Search", &"Walk", 0, &"Anim Idle", &"Walk", 1, &"Anim Walk", &"Attack", 0, &"Walk", &"Attack", 1, &"Anim Attack", &"Death", 0, &"Attack", &"Death", 1, &"Anim Death", &"Hit", 0, &"Death", &"Hit", 1, &"Anim Hit"]

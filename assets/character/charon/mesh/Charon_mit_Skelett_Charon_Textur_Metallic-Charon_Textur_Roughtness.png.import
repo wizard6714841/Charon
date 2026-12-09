@@ -1,0 +1,44 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://bdtf4gdfpi4ks"
+path.s3tc="res://.godot/imported/Charon_mit_Skelett_Charon_Textur_Metallic-Charon_Textur_Roughtness.png-354e526bd69f6abe0354f9ab306ba8f1.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "03f3e22c08e1fe19e4b70bd0b66f52d2"
+}
+
+[deps]
+
+source_file="res://assets/character/charon/mesh/Charon_mit_Skelett_Charon_Textur_Metallic-Charon_Textur_Roughtness.png"
+dest_files=["res://.godot/imported/Charon_mit_Skelett_Charon_Textur_Metallic-Charon_Textur_Roughtness.png-354e526bd69f6abe0354f9ab306ba8f1.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0

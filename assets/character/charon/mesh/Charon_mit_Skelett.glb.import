@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://bqkjahhjxfnax"
-path="res://.godot/imported/Charon_Skelett_Model.glb-6a32888c1e275c77b350aba8a2f6bcd6.scn"
+uid="uid://tpq8absnmigd"
+path="res://.godot/imported/Charon_mit_Skelett.glb-5299bbb7a4064cd40e34cf64778c4600.scn"
 
 [deps]
 
-source_file="res://assets/character/charon/mesh/Charon_Skelett_Model.glb"
-dest_files=["res://.godot/imported/Charon_Skelett_Model.glb-6a32888c1e275c77b350aba8a2f6bcd6.scn"]
+source_file="res://assets/character/charon/mesh/Charon_mit_Skelett.glb"
+dest_files=["res://.godot/imported/Charon_mit_Skelett.glb-5299bbb7a4064cd40e34cf64778c4600.scn"]
 
 [params]
 

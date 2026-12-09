@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c2886h23kkkcn"
-path.s3tc="res://.godot/imported/Charon_Skelett_Model_Charon_Texture_Color.png-0e3d0c45ab3d1c1a0f84b1722e53cdf4.s3tc.ctex"
+uid="uid://bumxt4eoka08r"
+path.s3tc="res://.godot/imported/Charon_mit_Skelett_Charon_Textur.png-1e15f2a37ef99abdda4f38820460a4c8.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "db90f47ac8a02c2de64a8f80565e288b"
+"md5": "83e614dee4d6884a5c93bd3d415a11f1"
 }
 
 [deps]
 
-source_file="res://assets/character/charon/mesh/Charon_Skelett_Model_Charon_Texture_Color.png"
-dest_files=["res://.godot/imported/Charon_Skelett_Model_Charon_Texture_Color.png-0e3d0c45ab3d1c1a0f84b1722e53cdf4.s3tc.ctex"]
+source_file="res://assets/character/charon/mesh/Charon_mit_Skelett_Charon_Textur.png"
+dest_files=["res://.godot/imported/Charon_mit_Skelett_Charon_Textur.png-1e15f2a37ef99abdda4f38820460a4c8.s3tc.ctex"]
 
 [params]
 
@@ -25,12 +25,12 @@ compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
-compress/normal_map=0
+compress/normal_map=1
 compress/channel_pack=0
 mipmaps/generate=true
 mipmaps/limit=-1
-roughness/mode=0
-roughness/src_normal=""
+roughness/mode=1
+roughness/src_normal="res://assets/character/charon/mesh/Charon_mit_Skelett_Charon_Textur.png"
 process/channel_remap/red=0
 process/channel_remap/green=1
 process/channel_remap/blue=2

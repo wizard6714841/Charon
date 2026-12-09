@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bxb72i7ipfc16"
-path.s3tc="res://.godot/imported/Charon_Skelett_Model_Charon_Textur_Metallic-Charon_Textur_Roughtness.png-9ecd6fb8c4451851730fdea12506f67b.s3tc.ctex"
+uid="uid://vo1budbjq30t"
+path.s3tc="res://.godot/imported/Gegner Schwert_Gegner_Schwert_Color.png-82a7469a0bf9650aa70f5584329a2f8e.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "03f3e22c08e1fe19e4b70bd0b66f52d2"
+"md5": "b6c8aec3e7775800e8c79f481b9861ee"
 }
 
 [deps]
 
-source_file="res://assets/character/charon/mesh/Charon_Skelett_Model_Charon_Textur_Metallic-Charon_Textur_Roughtness.png"
-dest_files=["res://.godot/imported/Charon_Skelett_Model_Charon_Textur_Metallic-Charon_Textur_Roughtness.png-9ecd6fb8c4451851730fdea12506f67b.s3tc.ctex"]
+source_file="res://assets/character/draug/draug_schwert/mesh/Gegner Schwert_Gegner_Schwert_Color.png"
+dest_files=["res://.godot/imported/Gegner Schwert_Gegner_Schwert_Color.png-82a7469a0bf9650aa70f5584329a2f8e.s3tc.ctex"]
 
 [params]
 
