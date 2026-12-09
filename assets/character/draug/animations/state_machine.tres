@@ -1,36 +1,36 @@
 [gd_resource type="AnimationNodeStateMachine" format=3 uid="uid://b2mroyt6hw6ku"]
 
-[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_fnwge"]
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_fp0bk"]
 animation = &"draugr_attack"
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_3puv8"]
-nodes/Attack/node = SubResource("AnimationNodeAnimation_fnwge")
-nodes/Attack/position = Vector2(80, 128)
-node_connections = [&"output", 0, &"Attack"]
+nodes/Animation/node = SubResource("AnimationNodeAnimation_fp0bk")
+nodes/Animation/position = Vector2(64, 96)
+node_connections = [&"output", 0, &"Animation"]
 
-[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_aps7u"]
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ucye2"]
 animation = &"draugr_death"
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_tns8h"]
-nodes/Death/node = SubResource("AnimationNodeAnimation_aps7u")
-nodes/Death/position = Vector2(110.046005, 148.59955)
-node_connections = [&"output", 0, &"Death"]
+nodes/Animation/node = SubResource("AnimationNodeAnimation_ucye2")
+nodes/Animation/position = Vector2(32, 96)
+node_connections = [&"output", 0, &"Animation"]
 
-[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_yikao"]
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_bqr6w"]
 animation = &"draugr_hit"
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_t4mup"]
-nodes/Hit/node = SubResource("AnimationNodeAnimation_yikao")
-nodes/Hit/position = Vector2(130.25854, 148.59955)
-node_connections = [&"output", 0, &"Hit"]
+nodes/Animation/node = SubResource("AnimationNodeAnimation_bqr6w")
+nodes/Animation/position = Vector2(48, 144)
+node_connections = [&"output", 0, &"Animation"]
 
-[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_3puv8"]
-animation = &"draugr_idle"
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_go5qe"]
+animation = &"draugr_death"
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_yikao"]
-nodes/Idle/node = SubResource("AnimationNodeAnimation_3puv8")
-nodes/Idle/position = Vector2(32, 144)
-node_connections = [&"output", 0, &"Idle"]
+nodes/Animation/node = SubResource("AnimationNodeAnimation_go5qe")
+nodes/Animation/position = Vector2(80, 128)
+node_connections = [&"output", 0, &"Animation"]
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_nkvb1"]
 animation = &"draugr_search"
@@ -66,7 +66,6 @@ advance_mode = 2
 advance_condition = &"searching"
 
 [sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_t4mup"]
-switch_mode = 2
 advance_mode = 2
 advance_condition = &"walking"
 
@@ -141,4 +140,4 @@ states/Start/position = Vector2(117.95203, -42.114563)
 states/Walk/node = SubResource("AnimationNodeBlendTree_aps7u")
 states/Walk/position = Vector2(415.68024, 52.6)
 transitions = ["Start", "Idle", SubResource("AnimationNodeStateMachineTransition_o4eay"), "Idle", "Walk", SubResource("AnimationNodeStateMachineTransition_fwu7w"), "Walk", "Idle", SubResource("AnimationNodeStateMachineTransition_qu8wr"), "Walk", "Search", SubResource("AnimationNodeStateMachineTransition_yikao"), "Search", "Walk", SubResource("AnimationNodeStateMachineTransition_t4mup"), "Hit", "Death", SubResource("AnimationNodeStateMachineTransition_nkvb1"), "Search", "Hit", SubResource("AnimationNodeStateMachineTransition_fnwge"), "Hit", "Search", SubResource("AnimationNodeStateMachineTransition_3puv8"), "Attack", "Hit", SubResource("AnimationNodeStateMachineTransition_aps7u"), "Hit", "Attack", SubResource("AnimationNodeStateMachineTransition_tns8h"), "Hit", "Walk", SubResource("AnimationNodeStateMachineTransition_npgsp"), "Walk", "Hit", SubResource("AnimationNodeStateMachineTransition_oya27"), "Hit", "Idle", SubResource("AnimationNodeStateMachineTransition_dwiwc"), "Idle", "Hit", SubResource("AnimationNodeStateMachineTransition_0ewaq"), "Attack", "Walk", SubResource("AnimationNodeStateMachineTransition_d0wvf"), "Walk", "Attack", SubResource("AnimationNodeStateMachineTransition_xcequ"), "Death", "End", SubResource("AnimationNodeStateMachineTransition_fp0bk")]
-graph_offset = Vector2(46, -15.150009)
+graph_offset = Vector2(7, -84.15001)

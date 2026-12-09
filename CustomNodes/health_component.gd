@@ -98,29 +98,32 @@ func _deal_damage() -> float:
 ## Schaden bekommen
 func _receive_damage(value : float) -> void:
 	_set_health(get_health() - value)
-	AnimationManager.current_Anim = AnimationManager.HIT
+	if get_parent().is_in_group("enemy"):
+		AnimationManager.current_Anim = AnimationManager.HIT
 
 func _death() -> void:
 	if get_parent().is_in_group("player"):
+		get_parent().find_child("AnimationPlayer").play("charon_death_01")
+		await get_parent().find_child("AnimationPlayer").animation_finished
 		print("Charon Death")
 		return
 	
 	if is_instance_valid(self):
-		AnimationManager.skelett.rotation_degrees = Vector3(-90.0,0.0,0.0)
 		AnimationManager.current_Anim = AnimationManager.DEATH
-		print("Death")
-		#get_parent().queue_free()
+		print("Enemy Dead")
+		get_parent().queue_free()
 
-func _on_hit_box_body_entered(body: Node3D) -> void:
-	if not (body.is_in_group("player") or body.is_in_group("enemy")):
-		return
-	else:
-		if not body.find_child("HurtBox").get_child(0).is_in_group("weapon"):
-			return
-		else:
-			var health_component = body.find_child("HealthComponent")
-			if (get_health() - health_component.get_damage()) > 0:
-				_receive_damage(health_component.get_damage())
+func _on_hit_box_body_entered(_body: Node3D) -> void:
+	pass
+	#if (body.is_in_group("player") or body.is_in_group("enemy")):
+	#	return
+	#else:
+	#	if not body.find_child("HurtBox").find_child().is_in_group("weapon"):
+	#		return
+	#	else:
+	#		var health_component = body.find_child("HealthComponent")
+	#		if (get_health() - health_component.get_damage()) > 0:
+	#			_receive_damage(health_component.get_damage())
 
 func _on_hurt_box_body_entered(body: Node3D) -> void:
 	if not (body.is_in_group("player") or body.is_in_group("enemy")):
@@ -129,4 +132,5 @@ func _on_hurt_box_body_entered(body: Node3D) -> void:
 		if not body.find_child("HitBox").get_child(0).is_in_group("hitbox"):
 			return
 		else:
-			body.find_child("HealthComponent")._receive_damage(_deal_damage())
+			print(body.find_child("HealthComponent"))
+			body.find_child("HealthComponent")._receive_damage(self._deal_damage())

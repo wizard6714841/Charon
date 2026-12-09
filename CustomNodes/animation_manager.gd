@@ -4,8 +4,6 @@ class_name AnimationManager
 enum {IDLE, WALK, ATTACK, DEATH, HIT, SEARCH}
 
 static var anim_tree : AnimationTree
-static var skelett : Skeleton3D
-static var state_machine : String
 static var current_Anim : int
 
 static func update_animation_parameters() -> void:
