@@ -34,19 +34,23 @@ func _ready() -> void:
 	hurt_box.disabled = true
 	
 	AnimationManager.anim_tree = $AnimationTree
-	AnimationManager.armature = $Armature
+	AnimationManager.skelett = $Armature/Skeleton3D
+	AnimationManager.state_machine = "res://assets/character/draug/animations/state_machine.tres"
 
 func _physics_process(delta: float) -> void:
 	AnimationManager.update_animation_parameters()
-	print(anim_player.current_animation)
+	print(AnimationManager.current_Anim)
 	
 	if velocity != Vector3.ZERO:
+		AnimationManager.skelett.rotation_degrees = Vector3(90.0,0.0,0.0)
 		AnimationManager.current_Anim = AnimationManager.WALK
 	elif velocity == Vector3.ZERO:
+		AnimationManager.skelett.rotation_degrees = Vector3(-90.0,0.0,0.0)
 		AnimationManager.current_Anim = AnimationManager.IDLE
 	elif hurt_box.disabled == false:
+		AnimationManager.skelett.rotation_degrees = Vector3(90.0,0.0,0.0)
 		AnimationManager.current_Anim = AnimationManager.ATTACK
-	
+
 	#Apply gravity
 	if not is_on_floor():
 		velocity.y -= 20.0 * delta
@@ -67,11 +71,9 @@ func _on_follow_state_state_physics_processing(delta: float) -> void:
 	move_to_target(target.global_position, delta)
 
 func _on_idle_state_state_entered() -> void:
-	#AnimationManager.current_Anim = AnimationManager.IDLE
 	searched = 0
 
 func _on_follow_state_state_entered() -> void:
-	#AnimationManager.current_Anim = AnimationManager.WALK
 	searched = 0
 
 func _on_sight_range_body_entered(body: Node3D) -> void:
@@ -82,12 +84,9 @@ func _on_sight_range_body_exited(body: Node3D) -> void:
 	if body.is_in_group("player"):
 		state_chart.send_event("toSearching")
 
-func _on_search_state_state_entered() -> void:
-	pass
-	#AnimationManager.current_Anim = AnimationManager.WALK
-
 func _on_search_state_state_physics_processing(delta: float) -> void:
 	if nav_agent.velocity == Vector3.ZERO:
+		AnimationManager.skelett.rotation_degrees = Vector3(180.0,0.0,0.0)
 		AnimationManager.current_Anim = AnimationManager.SEARCH
 	
 	if nav_agent.target_position != Vector3.INF:
@@ -109,6 +108,7 @@ func _on_search_state_state_physics_processing(delta: float) -> void:
 			nav_agent.velocity = Vector3.ZERO
 			nav_agent.target_position = Vector3.INF
 	else:
+		AnimationManager.skelett.rotation_degrees = Vector3(180.0,0.0,0.0)
 		AnimationManager.current_Anim = AnimationManager.SEARCH
 		
 		if searched >= search_amount:
@@ -157,10 +157,6 @@ func move_to_target(target_pos : Vector3, delta : float) -> void:
 		var target_rotation = atan2(direction.x, direction.z)
 		rotation.y = lerp_angle(rotation.y, target_rotation, smooth * delta)
 
-func _on_back_to_spawn_state_entered() -> void:
-	pass
-	#AnimationManager.current_Anim = AnimationManager.WALK
-
 func _on_back_to_spawn_state_physics_processing(delta: float) -> void:
 	nav_agent.target_position = spawn_position
 	
@@ -191,6 +187,5 @@ func _on_attack_timer_timeout() -> void:
 func _on_attack_range_body_entered(body: Node3D) -> void:
 	if body.is_in_group("player"):
 		hurt_box.disabled = false
-		AnimationManager.current_Anim = AnimationManager.ATTACK
 		if attack_timer.is_stopped():
 			attack_timer.start()

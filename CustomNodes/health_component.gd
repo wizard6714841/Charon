@@ -98,16 +98,18 @@ func _deal_damage() -> float:
 ## Schaden bekommen
 func _receive_damage(value : float) -> void:
 	_set_health(get_health() - value)
+	AnimationManager.current_Anim = AnimationManager.HIT
 
 func _death() -> void:
 	if get_parent().is_in_group("player"):
-		get_parent().find_child("AnimationPlayer").play("charon_death_01")
-		await get_parent().find_child("AnimationPlayer").animation_finished
 		print("Charon Death")
 		return
 	
 	if is_instance_valid(self):
-		get_parent().queue_free()
+		AnimationManager.skelett.rotation_degrees = Vector3(-90.0,0.0,0.0)
+		AnimationManager.current_Anim = AnimationManager.DEATH
+		print("Death")
+		#get_parent().queue_free()
 
 func _on_hit_box_body_entered(body: Node3D) -> void:
 	if not (body.is_in_group("player") or body.is_in_group("enemy")):

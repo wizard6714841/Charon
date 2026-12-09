@@ -2,14 +2,11 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://nvewws34cm5i"
+uid="uid://01vbqm82jdg1"
 path.s3tc="res://.godot/imported/Draugr_Knochen_Simpler_Gegner_Metallic-Simpler_Gegner_Roughtness.png-f74cc881ffceea0707ee5f14d0294e82.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
-}
-generator_parameters={
-"md5": "93e3567bba6b90bcff5887747bfb562d"
 }
 
 [deps]
