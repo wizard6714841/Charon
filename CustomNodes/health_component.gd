@@ -26,6 +26,11 @@ class_name HealthComponent
 
 @onready var state_chart : StateChart = $"../StateChart"
 
+@onready var health_bar: Sprite3D = $"../health_bar"
+
+func _ready() -> void:
+	health_bar.set_max_value(get_max_health())
+
 ## Warnung ausgeben falls @export nicht gesetzt wird oder falsch gesetzt wird
 func _get_configuration_warnings() -> PackedStringArray:
 	## Warnung das die Area3D Fehlen
@@ -68,11 +73,13 @@ func _set_max_health(value : float) -> void:
 		max_health = value
 ## Setzte Leben
 func _set_health(value : float) -> void:
-	if value < 0:
-		print("ERROR, health muss größer -1 sein!")
+	if value <= 0:
+		print("ERROR, health muss größer 0 sein!")
+		health_bar.update_value(0.0)
 		_death()
 	else:
 		health = value
+		health_bar.update_value(get_health())
 ## Setzte Schaden
 func _set_damage(value : float) -> void:
 	if value < 0:

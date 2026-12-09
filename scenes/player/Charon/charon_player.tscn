@@ -22,6 +22,7 @@
 [ext_resource type="Texture2D" uid="uid://bb7ldtbtlsmbg" path="res://assets/character/charon/lamp/mesh/Lampe_Lampe_Metallic-Lampe_Roughtness.png" id="9_o3rxn"]
 [ext_resource type="Script" uid="uid://dd6t1q0cns7dj" path="res://CustomNodes/health_component.gd" id="10_1s31w"]
 [ext_resource type="Texture2D" uid="uid://mv5ydnntdpuo" path="res://assets/character/charon/lamp/mesh/Lampe_Lampe_Normals.png" id="10_gmflc"]
+[ext_resource type="PackedScene" uid="uid://ij2mfvkthse8" path="res://scenes/ui/health_bar.tscn" id="22_k3pfa"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iiiyr"]
 resource_name = "Charon Komplett"
@@ -199,6 +200,9 @@ _data = {
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vcchk"]
 radius = 0.225
 height = 1.8
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_o3rxn"]
+viewport_path = NodePath("SubViewport")
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_h17s1"]
 radius = 0.2
@@ -467,6 +471,10 @@ to = NodePath("../HitState")
 event = &"toHit"
 delay_in_seconds = "0.0"
 
+[node name="health_bar" parent="." unique_id=1772255889 instance=ExtResource("22_k3pfa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+texture = SubResource("ViewportTexture_o3rxn")
+
 [node name="HealthComponent" type="Node3D" parent="." unique_id=758095458 node_paths=PackedStringArray("hit_box", "hurt_box")]
 script = ExtResource("10_1s31w")
 hit_box = NodePath("HitBox")
@@ -490,6 +498,7 @@ shape = SubResource("BoxShape3D_1s31w")
 debug_color = Color(0.98693067, 0, 0.32332838, 0.41960785)
 
 [node name="attack_timer" type="Timer" parent="." unique_id=1470155138]
+wait_time = 0.5
 one_shot = true
 
 [node name="attack_speed_timer" type="Timer" parent="." unique_id=1762178548]
