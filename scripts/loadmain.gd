@@ -12,5 +12,5 @@ func _ready() -> void:
 #läd ab heute test_level
 func _on_button_pressed() -> void:
 	
-	Sceneloading.LoadScene("uid://eg1oj6iyamid")
+	Sceneloading.LoadScene("uid://ce5wu25pvcrcb")
 	pass # Replace with function body.
