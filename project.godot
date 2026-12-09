@@ -33,6 +33,7 @@ window/vsync/vsync_mode=2
 [file_customization]
 
 folder_colors={
+"res://Partikel/": "pink",
 "res://Shader/": "purple",
 "res://addons/": "teal",
 "res://assets/": "yellow",
