@@ -11,6 +11,11 @@ extends BaseEnemy
 @onready var attack_timer : Timer = $attack_timer
 @onready var anim_player: AnimationPlayer = $AnimationPlayer
 @onready var search_timer : Timer = $AnimationTree/Timer
+@onready var animation_tree: AnimationTree = $AnimationTree
+
+enum {IDLE, WALK, ATTACK, DEATH, HIT, SEARCH}
+
+var current_Anim : int
 
 var search_range : Vector3
 var searched : int = 0
@@ -35,15 +40,58 @@ func _ready() -> void:
 	spawn_position = global_position
 	
 	hurt_box.disabled = true
-	
-	AnimationManager.anim_tree = $AnimationTree
+
+func update_animation_parameters() -> void:
+	match current_Anim:
+		ATTACK:
+			animation_tree["parameters/conditions/attack"] = true
+			animation_tree["parameters/conditions/death"] = false
+			animation_tree["parameters/conditions/hit"] = false
+			animation_tree["parameters/conditions/idle"] = false
+			animation_tree["parameters/conditions/searching"] = false
+			animation_tree["parameters/conditions/walking"] = false
+		DEATH:
+			animation_tree["parameters/conditions/attack"] = false
+			animation_tree["parameters/conditions/death"] = true
+			animation_tree["parameters/conditions/hit"] = false
+			animation_tree["parameters/conditions/idle"] = false
+			animation_tree["parameters/conditions/searching"] = false
+			animation_tree["parameters/conditions/walking"] = false
+		HIT:
+			animation_tree["parameters/conditions/attack"] = false
+			animation_tree["parameters/conditions/death"] = false
+			animation_tree["parameters/conditions/hit"] = true
+			animation_tree["parameters/conditions/idle"] = false
+			animation_tree["parameters/conditions/searching"] = false
+			animation_tree["parameters/conditions/walking"] = false
+		IDLE:
+			animation_tree["parameters/conditions/attack"] = false
+			animation_tree["parameters/conditions/death"] = false
+			animation_tree["parameters/conditions/hit"] = false
+			animation_tree["parameters/conditions/idle"] = true
+			animation_tree["parameters/conditions/searching"] = false
+			animation_tree["parameters/conditions/walking"] = false
+		SEARCH:
+			animation_tree["parameters/conditions/attack"] = false
+			animation_tree["parameters/conditions/death"] = false
+			animation_tree["parameters/conditions/hit"] = false
+			animation_tree["parameters/conditions/idle"] = false
+			animation_tree["parameters/conditions/searching"] = true
+			animation_tree["parameters/conditions/walking"] = false
+		WALK:
+			animation_tree["parameters/conditions/attack"] = false
+			animation_tree["parameters/conditions/death"] = false
+			animation_tree["parameters/conditions/hit"] = false
+			animation_tree["parameters/conditions/idle"] = false
+			animation_tree["parameters/conditions/searching"] = false
+			animation_tree["parameters/conditions/walking"] = true
 
 func _physics_process(delta: float) -> void:
-	AnimationManager.update_animation_parameters()
-	print(AnimationManager.current_Anim)
+	update_animation_parameters()
+	print(current_Anim)
 	
 	if not player_in_sight:
-		if AnimationManager.current_Anim == 5:
+		if current_Anim == 5:
 			if search_timer.is_stopped():
 				search_timer.start()
 				if searched > search_amount:
@@ -53,11 +101,11 @@ func _physics_process(delta: float) -> void:
 			return
 	
 	if hurt_box.disabled == false:
-		AnimationManager.current_Anim = AnimationManager.ATTACK
+		current_Anim = ATTACK
 	elif velocity != Vector3.ZERO:
-		AnimationManager.current_Anim = AnimationManager.WALK
+		current_Anim = WALK
 	else:
-		AnimationManager.current_Anim = AnimationManager.IDLE
+		current_Anim = IDLE
 
 	#Apply gravity
 	if not is_on_floor():
@@ -66,7 +114,7 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 
 func _on_timer_timeout() -> void:
-	AnimationManager.current_Anim = AnimationManager.WALK
+	current_Anim = WALK
 
 func on_trigger() -> void:
 	state_chart.send_event("toFollow")
@@ -93,7 +141,7 @@ func _on_sight_range_body_exited(body: Node3D) -> void:
 
 func _on_search_state_state_physics_processing(delta: float) -> void:
 	if nav_agent.velocity == Vector3.ZERO:
-		AnimationManager.current_Anim = AnimationManager.SEARCH
+		current_Anim = SEARCH
 	
 	if nav_agent.target_position != Vector3.INF:
 		if last_known_position != nav_agent.get_final_position():
@@ -114,7 +162,7 @@ func _on_search_state_state_physics_processing(delta: float) -> void:
 			nav_agent.velocity = Vector3.ZERO
 			nav_agent.target_position = Vector3.INF
 	else:
-		AnimationManager.current_Anim = AnimationManager.SEARCH
+		current_Anim = SEARCH
 		
 		if searched >= search_amount:
 			state_chart.send_event("toBackToSpawn")
