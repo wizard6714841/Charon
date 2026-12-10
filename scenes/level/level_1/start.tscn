@@ -137,7 +137,7 @@ transform = Transform3D(1, 0, -0.00022399426, 0, 1, 0, 0.00022399426, 0, 1, -2.1
 [node name="enemy_1" type="Node" parent="room_1" unique_id=362482855]
 
 [node name="spawner" parent="room_1/enemy_1" unique_id=967877890 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 13.579577, 0.099998094, -0.09649801)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.579577, 0.099998094, -0.09649801)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
@@ -223,25 +223,25 @@ transform = Transform3D(-0.00022403797, 0, -1, 0, 1, 0, 1, 0, -0.00022403797, 37
 [node name="enemy_2" type="Node" parent="room_2" unique_id=1291604839]
 
 [node name="spawner" parent="room_2/enemy_2" unique_id=1730127802 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(0.17310861, 0, -0.9849026, 0, 1, 0, 0.9849026, 0, 0.17310861, 35.194504, 0.099998094, 1.0424175)
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 35.194504, 0.099998094, 1.0424175)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
 
 [node name="spawner2" parent="room_2/enemy_2" unique_id=171099356 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(-0.44916388, 0, -0.8934494, 0, 1, 0, 0.8934494, 0, -0.44916388, 57.977707, 0.099998094, -1.9354877)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 57.977707, 0.099998094, -1.9354877)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
 
 [node name="spawner3" parent="room_2/enemy_2" unique_id=1390480523 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(0.048011404, 0, -0.99884677, 0, 1, 0, 0.99884677, 0, 0.048011404, 57.977707, 0.099998094, -6.928652)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 57.977707, 0.099998094, -6.928652)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
 
 [node name="spawner4" parent="room_2/enemy_2" unique_id=1656665295 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(0.24926972, 0, -0.9684341, 0, 1, 0, 0.9684341, 0, 0.24926972, 57.977707, 0.099998094, -10.692934)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 57.977707, 0.099998094, -10.692934)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
@@ -350,31 +350,31 @@ transform = Transform3D(-0.00022403797, 0, -1, 0, 1, 0, 1, 0, -0.00022403797, 11
 [node name="enemy_3" type="Node" parent="room_3" unique_id=353732431]
 
 [node name="spawner" parent="room_3/enemy_3" unique_id=1399854879 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(-0.2927265, 0, -0.95619625, 0, 1, 0, 0.95619625, 0, -0.2927265, 85.04857, 0.099998094, 1.4929795)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85.04857, 0.099998094, 1.4929795)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
 
 [node name="spawner2" parent="room_3/enemy_3" unique_id=1934459714 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(0.07971582, 0, -0.99681765, 0, 1, 0, 0.99681765, 0, 0.07971582, 85.04857, 0.099998094, -9.810122)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85.04857, 0.099998094, -9.810122)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
 
 [node name="spawner3" parent="room_3/enemy_3" unique_id=236055482 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(0.5522083, 0, -0.83370614, 0, 1, 0, 0.83370614, 0, 0.5522083, 83.738266, 0.099998094, -17.157534)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 83.738266, 0.099998094, -17.157534)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
 
 [node name="spawner4" parent="room_3/enemy_3" unique_id=389402076 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(-0.10169443, 0, -0.9948157, 0, 1, 0, 0.9948157, 0, -0.10169443, 97.210556, 0.099998094, -15.31769)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 97.210556, 0.099998094, -15.31769)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
 
 [node name="spawner5" parent="room_3/enemy_3" unique_id=1531415576 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(0.46364594, 0, -0.88602054, 0, 1, 0, 0.88602054, 0, 0.46364594, 97.210556, 0.099998094, -22.280092)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 97.210556, 0.099998094, -22.280092)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
@@ -514,43 +514,43 @@ transform = Transform3D(-0.00022403797, 0, -1, 0, 1, 0, 1, 0, -0.00022403797, 18
 [node name="enemy_4" type="Node" parent="room_4" unique_id=1827325260]
 
 [node name="spawner6" parent="room_4/enemy_4" unique_id=770538383 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(-0.08862048, 0, -0.9960655, 0, 1, 0, 0.9960655, 0, -0.08862048, 169.5808, 0.099998094, -12.814516)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 169.5808, 0.099998094, -12.814516)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
 
 [node name="spawner10" parent="room_4/enemy_4" unique_id=1081305773 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(0.29149216, 0, -0.9565732, 0, 1, 0, 0.9565732, 0, 0.29149216, 169.42946, 0.099998094, -16.679506)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 169.42946, 0.099998094, -16.679506)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
 
 [node name="spawner11" parent="room_4/enemy_4" unique_id=1726497302 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(0.91742325, 0, -0.39791286, 0, 1, 0, 0.39791286, 0, 0.91742325, 167.32066, 0.099998094, -19.523867)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 167.32066, 0.099998094, -19.523867)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
 
 [node name="spawner12" parent="room_4/enemy_4" unique_id=1816940486 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(0.99480003, 0, -0.101847194, 0, 1, 0, 0.101847194, 0, 0.99480003, 164.27797, 0.099998094, -20.153627)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 164.27797, 0.099998094, -20.153627)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
 
 [node name="spawner7" parent="room_4/enemy_4" unique_id=851923410 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 153.97368, 0.099998094, -15.633608)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 153.97368, 0.099998094, -15.633608)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
 
 [node name="spawner8" parent="room_4/enemy_4" unique_id=638619693 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(-0.21029091, 0, -0.97763884, 0, 1, 0, 0.97763884, 0, -0.21029091, 153.97368, 0.099998094, -13.227968)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 153.97368, 0.099998094, -13.227968)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
 
 [node name="spawner9" parent="room_4/enemy_4" unique_id=179292682 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(-0.34544417, 0, -0.9384393, 0, 1, 0, 0.9384393, 0, -0.34544417, 153.97368, 0.099998094, -11.049501)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 153.97368, 0.099998094, -11.049501)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
@@ -634,43 +634,43 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.7, 195.92628, 0, -28.69397)
 [node name="enemy_5" type="Node" parent="room_5" unique_id=1707348607]
 
 [node name="spawner13" parent="room_5/enemy_5" unique_id=1690765791 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(0.5535807, 0, -0.8327955, 0, 1, 0, 0.8327955, 0, 0.5535807, 194.52422, 0.099998094, -29.13849)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 194.52422, 0.099998094, -29.13849)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
 
 [node name="spawner14" parent="room_5/enemy_5" unique_id=1873091981 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(-0.6631348, 0, -0.74849993, 0, 1, 0, 0.74849993, 0, -0.6631348, 194.52422, 0.099998094, -24.398378)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 194.52422, 0.099998094, -24.398378)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
 
 [node name="spawner15" parent="room_5/enemy_5" unique_id=834059916 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(-0.95872223, 0, 0.28434435, 0, 1, 0, -0.28434435, 0, -0.95872223, 190.42308, 0.099998094, -24.398378)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 190.42308, 0.099998094, -24.398378)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
 
 [node name="spawner16" parent="room_5/enemy_5" unique_id=672549290 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(-0.015472919, 0, 0.9998803, 0, 1, 0, -0.9998803, 0, -0.015472919, 190.42308, 0.099998094, -27.755556)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 190.42308, 0.099998094, -27.755556)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
 
 [node name="spawner17" parent="room_5/enemy_5" unique_id=1395171807 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(0.99641746, 0, -0.08457154, 0, 1, 0, 0.08457154, 0, 0.99641746, 192.278, 0.099998094, -31.22162)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 192.278, 0.099998094, -31.22162)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
 
 [node name="spawner18" parent="room_5/enemy_5" unique_id=915905640 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(0.7622281, 0, -0.64730847, 0, 1, 0, 0.64730847, 0, 0.7622281, 199.90477, 0.099998094, -31.22162)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 199.90477, 0.099998094, -31.22162)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
 
 [node name="spawner19" parent="room_5/enemy_5" unique_id=298032473 instance=ExtResource("4_e4mgn")]
-transform = Transform3D(-0.08422202, 0, -0.99644697, 0, 1, 0, 0.99644697, 0, -0.08422202, 199.90477, 0.099998094, -23.670717)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 199.90477, 0.099998094, -23.670717)
 entity = Array[PackedScene]([ExtResource("5_o1dja")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
