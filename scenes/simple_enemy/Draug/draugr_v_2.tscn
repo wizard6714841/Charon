@@ -8,7 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://dpccqhk22ps1g" path="res://assets/character/draug/draug_schwert/mesh/Gegner Schwert.glb" id="6_aps7u"]
 [ext_resource type="Animation" uid="uid://dsf805f4giuxr" path="res://assets/character/draug/animations/draugr_attack.res" id="7_tns8h"]
 [ext_resource type="Animation" uid="uid://wb1fn48kvr72" path="res://assets/character/draug/animations/draugr_death.res" id="8_npgsp"]
-[ext_resource type="Animation" uid="uid://bxd5e0go6s5gw" path="res://assets/character/draug/animations/draugr_idle.res" id="10_dwiwc"]
+[ext_resource type="Animation" uid="uid://2wa40ichianp" path="res://assets/character/draug/animations/draugr_idle.res" id="10_dwiwc"]
 [ext_resource type="Animation" uid="uid://ddxnsk6lk7cah" path="res://assets/character/draug/animations/draugr_search.res" id="11_0ewaq"]
 [ext_resource type="Animation" uid="uid://d2snajliy0nd2" path="res://assets/character/draug/animations/draugr_walk.res" id="12_d0wvf"]
 [ext_resource type="AnimationNodeStateMachine" uid="uid://b2mroyt6hw6ku" path="res://assets/character/draug/animations/state_machine.tres" id="13_fnwge"]
