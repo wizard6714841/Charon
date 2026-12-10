@@ -88,8 +88,8 @@ fill_to = Vector2(0, 0)
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_lm0sb"]
 render_priority = 0
 shader = ExtResource("1_j1vi5")
-shader_parameter/displacement_Speed2 = Vector2(0.5, 0.5)
-shader_parameter/Vector2Parameter = Vector2(0, 0)
+shader_parameter/displacement_Speed2 = Vector2(-1, -1)
+shader_parameter/dISPLACEMNT_SCALE = Vector2(0, 0)
 shader_parameter/FeuerTextur_Displacement = SubResource("GradientTexture2D_2am7t")
 shader_parameter/Displacement_Intensiti = 0.4
 shader_parameter/Speed = Vector2(0.1, -1.5)

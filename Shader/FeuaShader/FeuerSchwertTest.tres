@@ -103,7 +103,7 @@ default_value_enabled = true
 default_value = 0.2
 
 [sub_resource type="VisualShaderNodeVec2Parameter" id="VisualShaderNodeVec2Parameter_cjen4"]
-parameter_name = "Vector2Parameter"
+parameter_name = "dISPLACEMNT_SCALE"
 
 [sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_2nxvf"]
 input_name = "vertex"
