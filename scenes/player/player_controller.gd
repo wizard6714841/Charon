@@ -40,48 +40,39 @@ func _ready() -> void:
 	attack_speed_timer.wait_time = attack_speed
 
 func update_animation_parameters() -> void:
+	_set_all_anims_false()
 	match current_Anim:
 		ATTACK_01:
-			_set_all_anims_false()
 			animation_tree["parameters/conditions/attack_animations"] = true
 			animation_tree["parameters/Attack_Animations/conditions/attack_01"] = true
+			
 		ATTACK_02:
-			_set_all_anims_false()
 			animation_tree["parameters/conditions/attack_animations"] = true
 			animation_tree["parameters/Attack_Animations/conditions/attack_01"] = true
 			animation_tree["parameters/Attack_Animations/conditions/attack_02"] = true
 		BOOMERANG:
-			_set_all_anims_false()
 			animation_tree["parameters/conditions/attack_animations"] = true
 			animation_tree["parameters/Attack_Animations/conditions/boomerang"] = true
 		DRUCKWELLE:
-			_set_all_anims_false()
 			animation_tree["parameters/conditions/attack_animations"] = true
 			animation_tree["parameters/Attack_Animations/conditions/druckwelle"] = true
 		SEELENBOMBE:
-			_set_all_anims_false()
 			animation_tree["parameters/conditions/attack_animations"] = true
 			animation_tree["parameters/Attack_Animations/conditions/seelenbombe"] = true
 		DODGE:
-			_set_all_anims_false()
 			animation_tree["parameters/conditions/dodge"] = true
 		DEATH:
-			_set_all_anims_false()
 			animation_tree["parameters/conditions/health_animations"] = true
 			animation_tree["parameters/Health_Animations/conditions/death"] = true
 		HEAL:
-			_set_all_anims_false()
 			animation_tree["parameters/conditions/health_animations"] = true
 			animation_tree["parameters/Health_Animations/conditions/heal"] = true
 		HIT:
-			_set_all_anims_false()
 			animation_tree["parameters/conditions/health_animations"] = true
 			animation_tree["parameters/Health_Animations/conditions/hit"] = true
 		IDLE:
-			_set_all_anims_false()
 			animation_tree["parameters/conditions/idle"] = true
 		WALK:
-			_set_all_anims_false()
 			animation_tree["parameters/conditions/walk"] = true
 
 func _set_all_anims_false() -> void:
@@ -101,7 +92,6 @@ func _set_all_anims_false() -> void:
 
 func _physics_process(delta):
 	update_animation_parameters()
-	
 	if not is_imortal:
 		#print("Not Imortal")
 		pass
