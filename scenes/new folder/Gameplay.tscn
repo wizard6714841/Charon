@@ -1,0 +1,596 @@
+[gd_scene format=3 uid="uid://ctk10itjt0uog"]
+
+[ext_resource type="Script" uid="uid://c86uqcb5fsyw4" path="res://gameplay.gd" id="1_pskrv"]
+[ext_resource type="VideoStream" uid="uid://ddbwahtltb5k" path="res://Options Video.ogv" id="2_83vju"]
+[ext_resource type="Shader" uid="uid://ccp4ikypjmyxb" path="res://main_menuBlock.gdshader" id="2_k2aq1"]
+[ext_resource type="FontFile" uid="uid://dsvgvdkwlaqs4" path="res://Roman SD.ttf" id="3_pskrv"]
+[ext_resource type="AudioStream" uid="uid://cpywo3mud4evr" path="res://backgroundmusicmaster-gamer-menu-431351.mp3" id="3_yqu6c"]
+[ext_resource type="Shader" uid="uid://buysefx425rep" path="res://nebel_rand.gdshader" id="5_gqb3i"]
+[ext_resource type="Script" uid="uid://3b06anpodfqr" path="res://fullscreen_control.gd" id="6_yqu6c"]
+[ext_resource type="Script" uid="uid://dmjnt6ki1lfag" path="res://audio_control.gd" id="7_wnni2"]
+[ext_resource type="Shader" uid="uid://c5pgo73eyuepe" path="res://skill-icons.gdshader" id="9_83vju"]
+[ext_resource type="Texture2D" uid="uid://cuxe5m1wkd8qt" path="res://VKSGyjixGvmNh0uOBPmedlGf_Kdt3JJtEH--A8YjCD-X8X5mr282pP4-yiwJtVOd22fgxcLY88gfypGGRwkrow.webp" id="9_vhwld"]
+[ext_resource type="Texture2D" uid="uid://cylxsw4ifwp5f" path="res://Flash_HD.webp" id="10_83vju"]
+[ext_resource type="Texture2D" uid="uid://bxbehi23p456p" path="res://54870551-0d87e400-4d76-11e9-83a9-9ea503ae742b.png" id="11_824mg"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_824mg"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_c8c3f"]
+shader = ExtResource("5_gqb3i")
+shader_parameter/fog_color = Color(0, 0, 0, 1)
+shader_parameter/intensity = 1.50000007125
+shader_parameter/falloff = 0.2290000108775
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vhwld"]
+shader = ExtResource("2_k2aq1")
+shader_parameter/smoothness = 0.1590000075525
+shader_parameter/fog_color = Color(0.119617246, 0.11961632, 0.108054854, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_83vju"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_824mg"]
+bg_color = Color(0.5177802, 0.69636565, 0.39222893, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+shadow_color = Color(0.5370501, 0.75221545, 0.5398703, 0.6)
+shadow_size = 2
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ies6u"]
+
+[sub_resource type="ButtonGroup" id="ButtonGroup_py807"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h1x3f"]
+bg_color = Color(0.17461628, 0.37396425, 0.0891624, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_58igv"]
+shader = ExtResource("2_k2aq1")
+shader_parameter/smoothness = 0.1590000075525
+shader_parameter/fog_color = Color(0.119617246, 0.11961632, 0.108054854, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_awu28"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d3jyl"]
+bg_color = Color(0.5177802, 0.69636565, 0.39222893, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+shadow_color = Color(0.5370501, 0.75221545, 0.5398703, 0.6)
+shadow_size = 2
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pytr5"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4vsrk"]
+bg_color = Color(0.17461628, 0.37396425, 0.0891624, 1)
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_4roy0"]
+color = Color(0.21176471, 0.57254905, 0.24705882, 1)
+thickness = 6
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_ujjad"]
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_ufw8d"]
+color = Color(0.15020934, 0.5181133, 0.7057607, 1)
+thickness = 6
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_c0ju7"]
+shader = ExtResource("9_83vju")
+shader_parameter/radius = 0.5
+shader_parameter/smoothness = 0.01
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_dk7y7"]
+shader = ExtResource("9_83vju")
+shader_parameter/radius = 0.5
+shader_parameter/smoothness = 0.01
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_dltle"]
+shader = ExtResource("9_83vju")
+shader_parameter/radius = 0.5
+shader_parameter/smoothness = 0.01
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_38it6"]
+shader = ExtResource("9_83vju")
+shader_parameter/radius = 0.5
+shader_parameter/smoothness = 0.01
+
+[node name="Gameplay" type="Control" unique_id=53900150]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_pskrv")
+
+[node name="Control" type="Control" parent="." unique_id=1717653604]
+anchors_preset = 0
+offset_right = 1918.0
+offset_bottom = 1079.0
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="Control" unique_id=1025763044]
+layout_mode = 0
+offset_right = 1949.0
+offset_bottom = 1098.0
+stream = ExtResource("2_83vju")
+autoplay = true
+loop = true
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control" unique_id=1747359862]
+position = Vector2(294, 228)
+stream = ExtResource("3_yqu6c")
+autoplay = true
+bus = &"Music"
+parameters/looping = true
+
+[node name="Options" type="Panel" parent="Control" unique_id=846921738]
+layout_mode = 0
+offset_left = -19.0
+offset_top = -2.0
+offset_right = 1949.0
+offset_bottom = 1093.0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_824mg")
+
+[node name="Nebelrand" type="ColorRect" parent="Control/Options" unique_id=1315335352]
+material = SubResource("ShaderMaterial_c8c3f")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_right = -23.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Nebelblock" type="ColorRect" parent="Control/Options" unique_id=1822061572]
+material = SubResource("ShaderMaterial_vhwld")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 679.0
+offset_top = 149.0
+offset_right = -728.0
+offset_bottom = -214.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Video" type="Button" parent="Control/Options" unique_id=632593499]
+layout_mode = 0
+offset_left = 809.0
+offset_top = 98.0
+offset_right = 976.0
+offset_bottom = 149.0
+theme_override_colors/font_color = Color(0.37254903, 0.4509804, 0.20392157, 1)
+theme_override_colors/font_focus_color = Color(0.19076231, 0.19076234, 0.19076231, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_pskrv")
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxEmpty_83vju")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_824mg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_824mg")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ies6u")
+toggle_mode = true
+button_group = SubResource("ButtonGroup_py807")
+text = "Video"
+
+[node name="Audio" type="Button" parent="Control/Options" unique_id=2006414037]
+layout_mode = 0
+offset_left = 313.0
+offset_top = 91.0
+offset_right = 490.0
+offset_bottom = 162.0
+theme_override_colors/font_color = Color(0.37254903, 0.4509804, 0.20392157, 1)
+theme_override_colors/font_focus_color = Color(0.19076231, 0.19076234, 0.19076231, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_pskrv")
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxEmpty_83vju")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_824mg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_824mg")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ies6u")
+toggle_mode = true
+button_group = SubResource("ButtonGroup_py807")
+text = "Audio"
+
+[node name="back" type="Button" parent="Control/Options" unique_id=1498134820]
+layout_mode = 0
+offset_left = 842.0
+offset_top = 729.0
+offset_right = 1082.0
+offset_bottom = 773.0
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.37254903, 0.4509804, 0.20392157, 1)
+theme_override_colors/font_focus_color = Color(0.19076231, 0.19076234, 0.19076231, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_pskrv")
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxEmpty_83vju")
+theme_override_styles/hover = SubResource("StyleBoxFlat_824mg")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ies6u")
+text = "Back"
+
+[node name="Panel" type="Panel" parent="Control/Options" unique_id=1978807698]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -753.5
+offset_top = 174.0
+offset_right = 753.5
+offset_bottom = 181.0
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_h1x3f")
+
+[node name="Menü Kasten" type="Control" parent="Control" unique_id=320872248]
+anchors_preset = 0
+offset_right = 24.0
+offset_bottom = 21.0
+
+[node name="Nebelblock" type="ColorRect" parent="Control/Menü Kasten" unique_id=346813440]
+material = SubResource("ShaderMaterial_58igv")
+layout_mode = 0
+offset_left = 660.00006
+offset_top = 147.0
+offset_right = 1230.0
+offset_bottom = 870.0
+rotation = 0.0005142813
+mouse_filter = 2
+
+[node name="Continue" type="Button" parent="Control/Menü Kasten" unique_id=418756394]
+layout_mode = 0
+offset_left = 792.0
+offset_top = 315.0
+offset_right = 1119.0
+offset_bottom = 358.0
+theme_override_colors/font_color = Color(0.37254903, 0.4509804, 0.20392157, 1)
+theme_override_colors/font_focus_color = Color(0.19076231, 0.19076234, 0.19076231, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_pskrv")
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxEmpty_awu28")
+theme_override_styles/hover = SubResource("StyleBoxFlat_d3jyl")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_pytr5")
+text = "Continue"
+
+[node name="Options" type="Button" parent="Control/Menü Kasten" unique_id=2032476556]
+layout_mode = 0
+offset_left = 823.0
+offset_top = 473.0
+offset_right = 1094.0
+offset_bottom = 516.0
+theme_override_colors/font_color = Color(0.37254903, 0.4509804, 0.20392157, 1)
+theme_override_colors/font_focus_color = Color(0.19076231, 0.19076234, 0.19076231, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_pskrv")
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxEmpty_awu28")
+theme_override_styles/hover = SubResource("StyleBoxFlat_d3jyl")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_pytr5")
+text = "Options"
+
+[node name="load" type="Button" parent="Control/Menü Kasten" unique_id=506484472]
+layout_mode = 0
+offset_left = 792.0
+offset_top = 394.0
+offset_right = 1127.0
+offset_bottom = 437.0
+theme_override_colors/font_color = Color(0.37254903, 0.4509804, 0.20392157, 1)
+theme_override_colors/font_focus_color = Color(0.19076231, 0.19076234, 0.19076231, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_pskrv")
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxEmpty_awu28")
+theme_override_styles/hover = SubResource("StyleBoxFlat_d3jyl")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_pytr5")
+text = "load"
+
+[node name="Main Menu" type="Button" parent="Control/Menü Kasten" unique_id=116860145]
+layout_mode = 0
+offset_left = 792.0
+offset_top = 564.0
+offset_right = 1126.0
+offset_bottom = 607.0
+theme_override_colors/font_color = Color(0.37254903, 0.4509804, 0.20392157, 1)
+theme_override_colors/font_focus_color = Color(0.19076231, 0.19076234, 0.19076231, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_pskrv")
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxEmpty_awu28")
+theme_override_styles/hover = SubResource("StyleBoxFlat_d3jyl")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_pytr5")
+text = "Main Menu
+"
+
+[node name="Exit" type="Button" parent="Control/Menü Kasten" unique_id=933011890]
+layout_mode = 0
+offset_left = 896.99994
+offset_top = 645.0
+offset_right = 1032.0596
+offset_bottom = 688.0
+scale = Vector2(0.9403261, 1.0234289)
+theme_override_colors/font_color = Color(0.37254903, 0.4509804, 0.20392157, 1)
+theme_override_colors/font_focus_color = Color(0.19076231, 0.19076234, 0.19076231, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_pskrv")
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxEmpty_awu28")
+theme_override_styles/hover = SubResource("StyleBoxFlat_d3jyl")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_pytr5")
+text = "Exit"
+
+[node name="Panel" type="Panel" parent="Control/Menü Kasten" unique_id=186911046]
+layout_mode = 0
+offset_left = 734.0
+offset_top = 228.0
+offset_right = 1024.0
+offset_bottom = 232.0
+scale = Vector2(1, 1.004085)
+theme_override_styles/panel = SubResource("StyleBoxFlat_4vsrk")
+
+[node name="Panel2" type="Panel" parent="Control/Menü Kasten" unique_id=71971634]
+layout_mode = 0
+offset_left = 734.0
+offset_top = 232.00002
+offset_right = 787.4651
+offset_bottom = 236.00002
+scale = Vector2(0.09622253, 52.047344)
+theme_override_styles/panel = SubResource("StyleBoxFlat_4vsrk")
+
+[node name="Panel3" type="Panel" parent="Control/Menü Kasten" unique_id=1323331616]
+layout_mode = 0
+offset_left = 1157.0001
+offset_top = 582.0
+offset_right = 1210.4652
+offset_bottom = 586.0
+scale = Vector2(0.09622253, 52.047344)
+theme_override_styles/panel = SubResource("StyleBoxFlat_4vsrk")
+
+[node name="Panel4" type="Panel" parent="Control/Menü Kasten" unique_id=1032814384]
+layout_mode = 0
+offset_left = 1162.0
+offset_top = 790.0
+offset_right = 1215.4651
+offset_bottom = 794.0
+rotation = 1.5707964
+scale = Vector2(0.09622253, 52.047344)
+theme_override_styles/panel = SubResource("StyleBoxFlat_4vsrk")
+
+[node name="Video" type="Panel" parent="Control" unique_id=294180721]
+visible = false
+layout_mode = 0
+offset_left = -19.0
+offset_top = -2.0
+offset_right = -19.0
+offset_bottom = 12.0
+
+[node name="Label" type="Label" parent="Control/Video" unique_id=1787747896]
+layout_mode = 0
+offset_left = 893.0
+offset_top = 254.0
+offset_right = 1052.0
+offset_bottom = 297.0
+theme_override_colors/font_color = Color(0.37254903, 0.4509804, 0.20392157, 1)
+theme_override_fonts/font = ExtResource("3_pskrv")
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxEmpty_83vju")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ies6u")
+text = "Video"
+
+[node name="FullscreenControl" type="CheckButton" parent="Control/Video" unique_id=1775370206]
+layout_mode = 0
+offset_left = 811.0
+offset_top = 339.0
+offset_right = 1150.0
+offset_bottom = 382.0
+theme_override_colors/font_color = Color(0.37254903, 0.4509804, 0.20392157, 1)
+theme_override_colors/font_focus_color = Color(0.19076231, 0.19076234, 0.19076231, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_pskrv")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxEmpty_83vju")
+theme_override_styles/hover = SubResource("StyleBoxFlat_824mg")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ies6u")
+text = "Fullscreen"
+script = ExtResource("6_yqu6c")
+
+[node name="back" type="Button" parent="Control/Video" unique_id=254303951]
+layout_mode = 0
+offset_left = 842.0
+offset_top = 729.0
+offset_right = 1082.0
+offset_bottom = 773.0
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.37254903, 0.4509804, 0.20392157, 1)
+theme_override_colors/font_focus_color = Color(0.19076231, 0.19076234, 0.19076231, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_pskrv")
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxEmpty_83vju")
+theme_override_styles/hover = SubResource("StyleBoxFlat_824mg")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ies6u")
+text = "Back"
+
+[node name="Audio" type="Panel" parent="Control" unique_id=1245369156]
+visible = false
+layout_mode = 0
+offset_left = -19.0
+offset_top = -2.0
+offset_right = -9.0
+offset_bottom = 8.0
+
+[node name="Label" type="Label" parent="Control/Audio" unique_id=423282419]
+layout_mode = 0
+offset_left = 883.0
+offset_top = 254.0
+offset_right = 1052.0
+offset_bottom = 317.0
+theme_override_colors/font_color = Color(0.37254903, 0.4509804, 0.20392157, 1)
+theme_override_fonts/font = ExtResource("3_pskrv")
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxEmpty_83vju")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ies6u")
+text = "Audio"
+
+[node name="AudioControl" type="HSlider" parent="Control/Audio" unique_id=990142871]
+layout_mode = 0
+offset_left = 808.0
+offset_top = 372.0
+offset_right = 1095.0
+offset_bottom = 406.0
+theme_override_styles/slider = SubResource("StyleBoxLine_4roy0")
+theme_override_styles/grabber_area = SubResource("StyleBoxLine_ujjad")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxLine_ufw8d")
+max_value = 1.0
+step = 0.05
+value = 1.0
+script = ExtResource("7_wnni2")
+audio_bus_name = "Music"
+
+[node name="Label2" type="Label" parent="Control/Audio" unique_id=51572458]
+layout_mode = 0
+offset_left = 807.0
+offset_top = 345.0
+offset_right = 973.0
+offset_bottom = 408.0
+theme_override_colors/font_color = Color(0.37254903, 0.4509804, 0.20392157, 1)
+theme_override_fonts/font = ExtResource("3_pskrv")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxEmpty_83vju")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ies6u")
+text = "Volume"
+
+[node name="back" type="Button" parent="Control/Audio" unique_id=314185115]
+layout_mode = 0
+offset_left = 842.0
+offset_top = 729.0
+offset_right = 1082.0
+offset_bottom = 773.0
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.37254903, 0.4509804, 0.20392157, 1)
+theme_override_colors/font_focus_color = Color(0.19076231, 0.19076234, 0.19076231, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_pskrv")
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxEmpty_83vju")
+theme_override_styles/hover = SubResource("StyleBoxFlat_824mg")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ies6u")
+text = "Back"
+
+[node name="Skill-Fenster" type="Panel" parent="Control" unique_id=1309877407]
+layout_mode = 0
+offset_right = 1926.0
+offset_bottom = 1093.0
+
+[node name="Nebelblock" type="ColorRect" parent="Control/Skill-Fenster" unique_id=1297875689]
+material = SubResource("ShaderMaterial_58igv")
+layout_mode = 0
+offset_left = 167.0
+offset_top = 11.0
+offset_right = 1747.0
+offset_bottom = 1079.0
+mouse_filter = 2
+
+[node name="TextureRect" type="TextureRect" parent="Control/Skill-Fenster" unique_id=1900972696]
+material = SubResource("ShaderMaterial_c0ju7")
+layout_mode = 0
+offset_left = 615.0
+offset_top = 394.0
+offset_right = 761.0
+offset_bottom = 542.0
+expand_mode = 1
+
+[node name="Skill 1" type="TextureButton" parent="Control/Skill-Fenster" unique_id=361932293]
+material = SubResource("ShaderMaterial_dk7y7")
+layout_mode = 0
+offset_left = 588.0
+offset_top = 771.0
+offset_right = 734.0
+offset_bottom = 919.0
+disabled = true
+toggle_mode = true
+button_pressed = true
+texture_normal = ExtResource("10_83vju")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Skill 2" type="TextureButton" parent="Control/Skill-Fenster" unique_id=542045229]
+material = SubResource("ShaderMaterial_dltle")
+layout_mode = 0
+offset_left = 920.0
+offset_top = 771.0
+offset_right = 1066.0
+offset_bottom = 919.0
+disabled = true
+toggle_mode = true
+button_pressed = true
+texture_normal = ExtResource("9_vhwld")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Skill 3" type="TextureButton" parent="Control/Skill-Fenster" unique_id=1787007992]
+material = SubResource("ShaderMaterial_38it6")
+layout_mode = 0
+offset_left = 1259.0
+offset_top = 771.0
+offset_right = 1405.0
+offset_bottom = 919.0
+disabled = true
+toggle_mode = true
+button_pressed = true
+texture_normal = ExtResource("11_824mg")
+texture_pressed = ExtResource("9_vhwld")
+texture_hover = ExtResource("9_vhwld")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="Control/Skill-Fenster" unique_id=299801576]
+layout_mode = 0
+offset_left = 1063.0
+offset_top = 316.0
+offset_right = 1501.0
+offset_bottom = 700.0
+theme_override_colors/font_color = Color(0.37254903, 0.4509804, 0.20392157, 1)
+theme_override_fonts/font = ExtResource("3_pskrv")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxEmpty_83vju")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ies6u")
+text = "dsdadad"
+autowrap_mode = 3
+
+[node name="Label2" type="Label" parent="Control/Skill-Fenster" unique_id=540487758]
+layout_mode = 0
+offset_left = 441.0
+offset_top = 228.0
+offset_right = 933.0
+offset_bottom = 316.0
+theme_override_colors/font_color = Color(0.37254903, 0.4509804, 0.20392157, 1)
+theme_override_fonts/font = ExtResource("3_pskrv")
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxEmpty_83vju")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ies6u")
+text = "Obolus Münzen "
+
+[connection signal="pressed" from="Control/Options/Video" to="." method="_on_video_pressed"]
+[connection signal="pressed" from="Control/Options/Audio" to="." method="_on_audio_pressed"]
+[connection signal="pressed" from="Control/Options/back" to="." method="_on_back_pressed"]
+[connection signal="pressed" from="Control/Menü Kasten/Continue" to="." method="_on_continue_pressed"]
+[connection signal="pressed" from="Control/Menü Kasten/Options" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="Control/Menü Kasten/Main Menu" to="." method="_on_main_menu_pressed"]
+[connection signal="pressed" from="Control/Menü Kasten/Exit" to="." method="_on_exit_pressed"]
+[connection signal="toggled" from="Control/Video/FullscreenControl" to="Control/Video/FullscreenControl" method="_on_toggled"]
+[connection signal="pressed" from="Control/Video/back" to="." method="_on_back_pressed"]
+[connection signal="value_changed" from="Control/Audio/AudioControl" to="Control/Audio/AudioControl" method="_on_value_changed"]
+[connection signal="pressed" from="Control/Audio/back" to="." method="_on_back_pressed"]
+[connection signal="mouse_entered" from="Control/Skill-Fenster/Skill 1" to="." method="_on_skill_1_mouse_entered"]

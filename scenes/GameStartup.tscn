@@ -2,7 +2,6 @@
 
 [ext_resource type="Script" uid="uid://cw2i2tkwd15r0" path="res://scripts/loadmain.gd" id="1_lt04d"]
 [ext_resource type="PackedScene" uid="uid://bcf0b3fu47d1g" path="res://scenes/simple_enemy/simple_enemy.tscn" id="2_1wwcb"]
-[ext_resource type="PackedScene" uid="uid://ctk10itjt0uog" path="res://scenes/Fabi import_datei/Gameplay.tscn" id="3_1kp4w"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_adwej"]
 font_size = 90
@@ -26,8 +25,8 @@ offset_bottom = 666.0
 
 [node name="simple_enemy" parent="." unique_id=1319063277 instance=ExtResource("2_1wwcb")]
 
-[node name="Gameplay" parent="." unique_id=53900150 instance=ExtResource("3_1kp4w")]
+[node name="Gameplay" parent="." unique_id=53900150]
 
-[node name="Gameplay2" parent="." unique_id=1920691167 instance=ExtResource("3_1kp4w")]
+[node name="Gameplay2" parent="." unique_id=1920691167]
 
 [connection signal="pressed" from="Button" to="Label" method="_on_button_pressed"]
