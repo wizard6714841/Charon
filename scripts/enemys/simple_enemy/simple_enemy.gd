@@ -36,9 +36,6 @@ func _ready() -> void:
 	AnimationManager.anim_tree = $AnimationTree
 
 func _physics_process(delta: float) -> void:
-	AnimationManager.hadle_animations(delta)
-	AnimationManager.update_tree()
-	
 	#Apply gravity
 	if not is_on_floor():
 		velocity.y -= 20.0 * delta
