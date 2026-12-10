@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://dt6to6cwihhpb"]
+[gd_scene format=3 uid="uid://brmgwfwaijmp0"]
 
 [ext_resource type="PackedScene" uid="uid://d1tpuyppdl7q7" path="res://scenes/building_blocks/floor_5x_5.tscn" id="1_tc51l"]
 [ext_resource type="PackedScene" uid="uid://ddfxci5b6m7fj" path="res://scenes/building_blocks/wall_door_double_5x_3.tscn" id="2_hyp3t"]
