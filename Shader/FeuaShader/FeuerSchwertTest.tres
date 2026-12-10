@@ -89,15 +89,8 @@ default_value_enabled = true
 default_value = Vector2(1, 1)
 
 [sub_resource type="VisualShaderNodeUVFunc" id="VisualShaderNodeUVFunc_cjen4"]
-default_input_values = [1, Vector2(2, 1), 2, Vector2(0, 0)]
 linked_parent_graph_frame = 13
 function = 1
-
-[sub_resource type="VisualShaderNodeVec2Parameter" id="VisualShaderNodeVec2Parameter_3sn6u"]
-linked_parent_graph_frame = 13
-parameter_name = "Displacement_Scale2"
-default_value_enabled = true
-default_value = Vector2(1, 1)
 
 [sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_sel1s"]
 
@@ -108,6 +101,9 @@ operator = 2
 parameter_name = "Displacement_Intensiti"
 default_value_enabled = true
 default_value = 0.2
+
+[sub_resource type="VisualShaderNodeVec2Parameter" id="VisualShaderNodeVec2Parameter_cjen4"]
+parameter_name = "Vector2Parameter"
 
 [sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_2nxvf"]
 input_name = "vertex"
@@ -178,15 +174,15 @@ nodes/vertex/9/node = SubResource("VisualShaderNodeVectorOp_vchfl")
 nodes/vertex/9/position = Vector2(-2060, 260)
 nodes/vertex/10/node = SubResource("VisualShaderNodeUVFunc_cjen4")
 nodes/vertex/10/position = Vector2(-1540, 260)
-nodes/vertex/11/node = SubResource("VisualShaderNodeVec2Parameter_3sn6u")
-nodes/vertex/11/position = Vector2(-1900, 480)
 nodes/vertex/15/node = SubResource("VisualShaderNodeVectorOp_sel1s")
 nodes/vertex/15/position = Vector2(-260, 300)
 nodes/vertex/16/node = SubResource("VisualShaderNodeFloatOp_iskqe")
 nodes/vertex/16/position = Vector2(-720, 260)
 nodes/vertex/17/node = SubResource("VisualShaderNodeFloatParameter_yetn1")
 nodes/vertex/17/position = Vector2(-1040, 480)
-nodes/vertex/connections = PackedInt32Array(2, 0, 3, 0, 4, 0, 5, 2, 9, 0, 6, 2, 6, 0, 10, 0, 10, 0, 5, 0, 11, 0, 10, 1, 8, 0, 9, 1, 7, 0, 9, 0, 15, 0, 3, 1, 5, 0, 16, 0, 17, 0, 16, 1, 3, 0, 0, 0, 16, 0, 15, 1)
+nodes/vertex/18/node = SubResource("VisualShaderNodeVec2Parameter_cjen4")
+nodes/vertex/18/position = Vector2(-2060, 620)
+nodes/vertex/connections = PackedInt32Array(2, 0, 3, 0, 4, 0, 5, 2, 9, 0, 6, 2, 6, 0, 10, 0, 10, 0, 5, 0, 8, 0, 9, 1, 7, 0, 9, 0, 15, 0, 3, 1, 5, 0, 16, 0, 17, 0, 16, 1, 3, 0, 0, 0, 16, 0, 15, 1, 18, 0, 10, 1)
 nodes/fragment/0/position = Vector2(660, 480)
 nodes/fragment/2/node = SubResource("VisualShaderNodeTexture2DParameter_lkwx1")
 nodes/fragment/2/position = Vector2(-1920, 500)
