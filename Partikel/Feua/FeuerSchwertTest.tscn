@@ -70,8 +70,8 @@ gradient = SubResource("Gradient_pmrv6")
 fill_to = Vector2(0, 1)
 
 [sub_resource type="Gradient" id="Gradient_lcxfd"]
-offsets = PackedFloat32Array(0, 0.052256532, 0.16627078, 0.4750594, 1)
-colors = PackedColorArray(1, 1, 1, 1, 0.245098, 0.245098, 0.245098, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, 1, 1)
+offsets = PackedFloat32Array(0, 0.052256532, 0.16627078, 0.4750594, 0.8376437, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.245098, 0.245098, 0.245098, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2153558, 0.2153558, 0.2153558, 1, 1, 1, 1, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_eapnc"]
 gradient = SubResource("Gradient_lcxfd")
@@ -91,7 +91,7 @@ shader = ExtResource("1_j1vi5")
 shader_parameter/displacement_Speed2 = Vector2(0.5, 1)
 shader_parameter/Displacement_Scale2 = Vector2(0.5, 0.5)
 shader_parameter/FeuerTextur_Displacement = SubResource("GradientTexture2D_2am7t")
-shader_parameter/Displacement_Intensiti = 0.3
+shader_parameter/Displacement_Intensiti = 0.4
 shader_parameter/Speed = Vector2(0.1, -1.5)
 shader_parameter/Scale = Vector2(2, 1)
 shader_parameter/FeuerTextur_Base = ExtResource("2_yt8ly")
@@ -100,13 +100,10 @@ shader_parameter/FeuerTextur_Substract = SubResource("GradientTexture2D_eapnc")
 shader_parameter/FeuerTextur_ColorPalette = SubResource("GradientTexture1D_tw3cw")
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_6mdf2"]
-load_path = "res://.godot/imported/Charakter_Schwert_Feuer_Charon_Schwert_Color.png-21fdd877e9771e97c9e3bbb1603965e0.s3tc.ctex"
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_eamj6"]
-load_path = "res://.godot/imported/Charakter_Schwert_Feuer_Charon_Schwert-Charon_Schwert_Roughtness.png-ecb708b3a64ae38a416f1fd7bc095161.s3tc.ctex"
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_bblnw"]
-load_path = "res://.godot/imported/Charakter_Schwert_Feuer_Charon_Schwert.png-c9ad71f5e86a1de5b96f5b0f36aa1600.s3tc.ctex"
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_udn8i"]
 resource_name = "komplett"
@@ -254,7 +251,7 @@ transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0, 0, 0)
 mesh = SubResource("ArrayMesh_sjwre")
 
 [node name="Parrierstange_003" type="MeshInstance3D" parent="." unique_id=1257200652]
-transform = Transform3D(0.09, 0, 0, 0, 0.09, 0, 0, 0, 0.09, 0, -0.078489065, 0)
+transform = Transform3D(0.09, 0, 0, 0, 0.09, 0, 0, 0, 0.09, 0, 0, 0)
 material_override = SubResource("ShaderMaterial_lm0sb")
 mesh = SubResource("ArrayMesh_qj4sn")
 
