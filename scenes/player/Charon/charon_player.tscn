@@ -201,7 +201,7 @@ _data = {
 radius = 0.225
 height = 1.8
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_o3rxn"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_k3pfa"]
 viewport_path = NodePath("SubViewport")
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_h17s1"]
@@ -473,7 +473,7 @@ delay_in_seconds = "0.0"
 
 [node name="health_bar" parent="." unique_id=1772255889 instance=ExtResource("22_k3pfa")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
-texture = SubResource("ViewportTexture_o3rxn")
+texture = SubResource("ViewportTexture_k3pfa")
 
 [node name="HealthComponent" type="Node3D" parent="." unique_id=758095458 node_paths=PackedStringArray("hit_box", "hurt_box")]
 script = ExtResource("10_1s31w")

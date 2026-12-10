@@ -106,7 +106,7 @@ func _deal_damage() -> float:
 func _receive_damage(value : float) -> void:
 	_set_health(get_health() - value)
 	if get_parent().is_in_group("enemy"):
-		AnimationManager.current_Anim = AnimationManager.HIT
+		get_parent().current_Anim = get_parent().HIT
 
 func _death() -> void:
 	if get_parent().is_in_group("player"):
@@ -116,7 +116,7 @@ func _death() -> void:
 		return
 	
 	if is_instance_valid(self):
-		AnimationManager.current_Anim = AnimationManager.DEATH
+		get_parent().current_Anim = get_parent().DEATH
 		print("Enemy Dead")
 		get_parent().queue_free()
 
