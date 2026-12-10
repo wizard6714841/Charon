@@ -248,7 +248,6 @@ node_connections = [&"output", 0, &"Animation"]
 [sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_3a77x"]
 
 [sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_gfsua"]
-switch_mode = 2
 
 [sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_jwsps"]
 switch_mode = 2
@@ -715,10 +714,6 @@ transform = Transform3D(1, -1.6861512e-15, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0.75)
 shape = SubResource("BoxShape3D_1s31w")
 debug_color = Color(0.98693067, 0, 0.32332838, 0.41960785)
 
-[node name="attack_timer" type="Timer" parent="." unique_id=1470155138]
-wait_time = 0.5
-one_shot = true
-
 [node name="attack_speed_timer" type="Timer" parent="." unique_id=1762178548]
 one_shot = true
 
@@ -731,4 +726,3 @@ one_shot = true
 [connection signal="state_entered" from="StateChart/Root/HitState" to="." method="_on_hit_state_state_entered"]
 [connection signal="body_entered" from="HealthComponent/HitBox" to="HealthComponent" method="_on_hit_box_body_entered"]
 [connection signal="body_entered" from="HealthComponent/HurtBox" to="HealthComponent" method="_on_hurt_box_body_entered"]
-[connection signal="timeout" from="attack_timer" to="." method="_on_attack_timer_timeout"]

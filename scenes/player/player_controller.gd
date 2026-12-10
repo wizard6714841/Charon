@@ -22,7 +22,6 @@ const smooth := 10.0
 
 #@onready var animations_player : AnimationPlayer = $AnimationPlayer
 @onready var state_chart : StateChart = $StateChart
-@onready var attack_timer : Timer = $attack_timer
 @onready var attack_speed_timer: Timer = $attack_speed_timer
 @onready var animation_tree: AnimationTree = $AnimationTree
 
@@ -135,11 +134,15 @@ func _physics_process(delta):
 	if second_attack == true:
 		state_chart.send_event("toAttack")
 	
-	if not hurt_box.disabled:
+	
+	if current_Anim == ATTACK_01 or current_Anim == ATTACK_02:
 		if playback_attack.get_current_play_position() >= 0.1 and playback_attack.get_current_play_position() <= 0.6:
-			var attack_direction = transform.basis.z.normalized()
-			velocity = attack_direction * 0.7
-			move_and_slide()
+			hurt_box.disabled = false
+		else:
+			hurt_box.disabled = true
+		var attack_direction = transform.basis.z.normalized()
+		velocity = attack_direction * 0.7
+		move_and_slide()
 		return
 	
 	if Input.is_action_just_pressed("dodge_roll") and can_dodge:
@@ -230,9 +233,7 @@ func _on_run_state_state_physics_processing(_delta: float) -> void:
 func _on_attack_state_state_entered() -> void:
 	if second_attack == true:
 		if playback_attack.get_current_play_position() >= 0.5:
-			attack_timer.start()
 			current_Anim = ATTACK_02
-			hurt_box.disabled = false
 			second_attack = false
 	elif current_Anim == ATTACK_01:
 		if playback_attack.get_current_play_position() >= 0.1 and playback_attack.get_current_play_position() <= 0.95:
@@ -241,13 +242,8 @@ func _on_attack_state_state_entered() -> void:
 		if current_Anim == ATTACK_02:
 			await playback_attack.state_finished
 		current_Anim = ATTACK_01
-		attack_timer.start()
-		hurt_box.disabled = false
 	if attack_speed_timer.is_stopped():
 		attack_speed_timer.start()
-
-func _on_attack_timer_timeout() -> void:
-	hurt_box.disabled = true
 
 func _on_hit_state_state_entered() -> void:
 	current_Anim = HIT
