@@ -110,8 +110,9 @@ func _receive_damage(value : float) -> void:
 
 func _death() -> void:
 	if get_parent().is_in_group("player"):
-		get_parent().find_child("AnimationPlayer").play("charon_death_01")
-		await get_parent().find_child("AnimationPlayer").animation_finished
+		get_parent().current_anim = get_parent().DEATH
+		#get_parent().find_child("AnimationPlayer").play("charon_death_01")
+		await get_parent().animations_player.animation_finished
 		print("Charon Death")
 		return
 	
