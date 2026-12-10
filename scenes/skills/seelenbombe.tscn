@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://02cv2ru28njq"]
+
+[ext_resource type="Script" uid="uid://dd6t1q0cns7dj" path="res://CustomNodes/health_component.gd" id="1_4j5r0"]
+[ext_resource type="Script" uid="uid://cngede8qekogq" path="res://scenes/skills/seelenbombe.gd" id="1_nojmi"]
+[ext_resource type="PackedScene" uid="uid://ij2mfvkthse8" path="res://scenes/ui/health_bar.tscn" id="3_5itin"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nojmi"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_5itin"]
+height = 0.25
+radius = 4.0
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_adwej"]
+top_radius = 4.0
+bottom_radius = 4.0
+height = 0.25
+
+[sub_resource type="SphereMesh" id="SphereMesh_adwej"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_48g4p"]
+viewport_path = NodePath("SubViewport")
+
+[node name="Seelenbombe" type="Node3D" unique_id=2021182281]
+script = ExtResource("1_nojmi")
+
+[node name="HealthComponent" type="Node3D" parent="." unique_id=1520284828 node_paths=PackedStringArray("hit_box", "hurt_box")]
+script = ExtResource("1_4j5r0")
+hit_box = NodePath("HitBox")
+hurt_box = NodePath("HurtBox")
+damage = 50.0
+metadata/_custom_type_script = "uid://dd6t1q0cns7dj"
+
+[node name="HitBox" type="Area3D" parent="HealthComponent" unique_id=138983555]
+visible = false
+monitoring = false
+monitorable = false
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="HealthComponent/HitBox" unique_id=205536891 groups=["weapon"]]
+transform = Transform3D(0.9999999, -1.686151e-15, 0, 0, 0.99999976, 0, 0, 0, 0.9999999, 0, 0, 0)
+visible = false
+shape = SubResource("BoxShape3D_nojmi")
+disabled = true
+debug_color = Color(0.98693067, 0, 0.32332838, 0.41960785)
+
+[node name="HurtBox" type="Area3D" parent="HealthComponent" unique_id=1218242863]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.99999976, 0, 0, 0, 0.9999999, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HealthComponent/HurtBox" unique_id=722818553 groups=["weapon"]]
+shape = SubResource("CylinderShape3D_5itin")
+disabled = true
+debug_fill = false
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="HealthComponent/HurtBox/CollisionShape3D" unique_id=1278797884]
+mesh = SubResource("CylinderMesh_adwej")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1981792262]
+mesh = SubResource("SphereMesh_adwej")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=87413048]
+transform = Transform3D(-0.030044118, -0.3495403, 0.9364395, -0.011208657, 0.93692136, 0.34936053, -0.99948573, 0, -0.03206685, 11, 7, 0)
+
+[node name="health_bar" parent="." unique_id=1772255889 instance=ExtResource("3_5itin")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+texture = SubResource("ViewportTexture_48g4p")
+
+[connection signal="tree_entered" from="." to="." method="_on_tree_entered"]
+[connection signal="body_entered" from="HealthComponent/HitBox" to="HealthComponent" method="_on_hit_box_body_entered"]
+[connection signal="body_entered" from="HealthComponent/HurtBox" to="HealthComponent" method="_on_hurt_box_body_entered"]
