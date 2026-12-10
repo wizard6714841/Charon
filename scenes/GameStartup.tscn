@@ -1,9 +1,22 @@
 [gd_scene format=3 uid="uid://c661sjq7fnr1y"]
 
 [ext_resource type="Script" uid="uid://cw2i2tkwd15r0" path="res://scripts/loadmain.gd" id="1_lt04d"]
+<<<<<<< Updated upstream
+=======
+[ext_resource type="PackedScene" uid="uid://bcf0b3fu47d1g" path="res://scenes/simple_enemy/simple_enemy.tscn" id="2_1wwcb"]
+[ext_resource type="PackedScene" uid="uid://ctk10itjt0uog" path="res://scenes/Fabi import_datei/Gameplay.tscn" id="3_1kp4w"]
+[ext_resource type="PackedScene" uid="uid://bkfuk14qki6xc" path="res://scenes/spawner/spawner.tscn" id="4_ilx4u"]
+[ext_resource type="PackedScene" uid="uid://ij2mfvkthse8" path="res://scenes/ui/health_bar.tscn" id="5_u77tu"]
+[ext_resource type="PackedScene" uid="uid://e64ursa2s12v" path="res://scenes/loading_screen/loading_scene.tscn" id="6_uaufh"]
+[ext_resource type="PackedScene" uid="uid://dhj5xw50vas1q" path="res://scenes/loading_screen/transition.tscn" id="7_ckgjt"]
+[ext_resource type="PackedScene" uid="uid://ce5wu25pvcrcb" path="res://scenes/level/level_1/start.tscn" id="8_oqv2q"]
+>>>>>>> Stashed changes
 
 [sub_resource type="LabelSettings" id="LabelSettings_adwej"]
 font_size = 90
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_1cnwt"]
+viewport_path = NodePath("SubViewport")
 
 [node name="Node2D" type="Node2D" unique_id=429037242]
 
@@ -22,4 +35,27 @@ script = ExtResource("1_lt04d")
 offset_right = 1172.0
 offset_bottom = 666.0
 
+<<<<<<< Updated upstream
+=======
+[node name="simple_enemy" parent="." unique_id=1319063277 instance=ExtResource("2_1wwcb")]
+
+[node name="Gameplay" parent="." unique_id=53900150 instance=ExtResource("3_1kp4w")]
+
+[node name="Gameplay2" parent="." unique_id=1920691167 instance=ExtResource("3_1kp4w")]
+
+[node name="spawner" parent="." unique_id=553548988 instance=ExtResource("4_ilx4u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5892376, 0, 1.1339962)
+
+[node name="health_bar" parent="." unique_id=1772255889 instance=ExtResource("5_u77tu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.8675976, -1.9073486e-06, 26.584011)
+texture = SubResource("ViewportTexture_1cnwt")
+
+[node name="LoadingScene" parent="." unique_id=309533349 instance=ExtResource("6_uaufh")]
+
+[node name="CanvasLayer" parent="." unique_id=36671896 instance=ExtResource("7_ckgjt")]
+
+[node name="start" parent="." unique_id=492088326 instance=ExtResource("8_oqv2q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.270543, 0, 16.787073)
+
+>>>>>>> Stashed changes
 [connection signal="pressed" from="Button" to="Label" method="_on_button_pressed"]
