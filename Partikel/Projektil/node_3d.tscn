@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://ct55y1fm4e8fl"]
+
+[ext_resource type="Shader" uid="uid://1s6tjgpi5d4x" path="res://Shader/ProjektilShader/FeuerProjektil.tres" id="1_scwgk"]
+[ext_resource type="ArrayMesh" uid="uid://d4m5pa3hyi85r" path="res://Partikel/Projektil/Projektile.obj" id="2_qnml8"]
+[ext_resource type="Shader" uid="uid://x6ffhj44f0pt" path="res://Shader/ProjektilShader/fireHeaderShader.tres" id="3_qnml8"]
+[ext_resource type="Shader" uid="uid://b76weiw7aqqnn" path="res://Shader/ProjektilShader/Trail.tres" id="4_108em"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_874ys"]
+render_priority = 1
+shader = ExtResource("1_scwgk")
+shader_parameter/Fire_Color = Color(1.2169665, 0, 1.6119872, 1)
+shader_parameter/Speed = Vector2(0.1, 2)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_l0xxn"]
+render_priority = 0
+shader = ExtResource("3_qnml8")
+shader_parameter/BallColor = Color(0.39, 0, 0.52, 1)
+shader_parameter/Fresnel_Power = 5.0
+
+[sub_resource type="SphereMesh" id="SphereMesh_vepbm"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_l0xxn"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_whv5p"]
+render_priority = 0
+shader = ExtResource("4_108em")
+shader_parameter/Trail_Speed = Vector2(1, 0)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_108em"]
+render_priority = 0
+shader = ExtResource("4_108em")
+shader_parameter/Trail_Speed = Vector2(1, 0)
+
+[node name="Node3D" type="Node3D" unique_id=2076422379]
+
+[node name="FeuerAußen" type="MeshInstance3D" parent="." unique_id=918883637]
+transform = Transform3D(-2.1855694e-08, 0, 0.5, 0, 0.5, 0, -0.5, 0, -2.1855694e-08, 0, 0, 0)
+material_override = SubResource("ShaderMaterial_874ys")
+cast_shadow = 0
+mesh = ExtResource("2_qnml8")
+
+[node name="BallInnen" type="MeshInstance3D" parent="." unique_id=162151723]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0.26696312, 0, 0.14319468)
+material_override = SubResource("ShaderMaterial_l0xxn")
+mesh = SubResource("SphereMesh_vepbm")
+
+[node name="Trail2" type="MeshInstance3D" parent="." unique_id=1328453820]
+transform = Transform3D(3.0985298, 0, 0, 0, 0.7735779, 0, 0, 0, 1, -1.1291127, 0, 0)
+mesh = SubResource("QuadMesh_l0xxn")
+surface_material_override/0 = SubResource("ShaderMaterial_whv5p")
+
+[node name="Trail3" type="MeshInstance3D" parent="." unique_id=1550740331]
+transform = Transform3D(3.0985298, 0, 0, 0, -3.3814164e-08, 1, 0, -0.7735779, -4.371139e-08, -1.1420219, 0, 0)
+material_override = SubResource("ShaderMaterial_108em")
+mesh = SubResource("QuadMesh_l0xxn")
