@@ -1,14 +1,14 @@
 [gd_scene format=3 uid="uid://cv4dvnxj3qh57"]
 
-[ext_resource type="PackedScene" uid="uid://cqlv86140lavd" path="res://assets/level/natur/mesh/Archway Big Sumpfranken.glb" id="1_g7ddp"]
+[ext_resource type="PackedScene" uid="uid://d4j6psum21my8" path="res://assets/level/natur/mesh/Archway Big Sumpfranken.glb" id="1_g7ddp"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_nve1h"]
-size = Vector3(12.293823, 12.262878, 3.7495117)
+[sub_resource type="BoxShape3D" id="BoxShape3D_g7ddp"]
+size = Vector3(10.97583, 7.4938965, 4.293762)
 
-[node name="Archway Big Sumpfranken" unique_id=372384935 instance=ExtResource("1_g7ddp")]
+[node name="Archway Big Sumpfranken" unique_id=596086118 instance=ExtResource("1_g7ddp")]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Tree Big Bare 1_001" parent_id_path=PackedInt32Array(1264939258) index="0" unique_id=2044993848]
+[node name="StaticBody3D" type="StaticBody3D" parent="Tree Big Bare 1_003" parent_id_path=PackedInt32Array(1944990103) index="0" unique_id=1536675993]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Tree Big Bare 1_001/StaticBody3D" index="0" unique_id=1575122406]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.015564, 5.631439, -0.234375)
-shape = SubResource("BoxShape3D_nve1h")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tree Big Bare 1_003/StaticBody3D" index="0" unique_id=1335846915]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.256958, 4.7772217, -0.10598755)
+shape = SubResource("BoxShape3D_g7ddp")
