@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://b8idgkeg0xpjy"]
+
+[ext_resource type="PackedScene" uid="uid://pdvslx1ppbvd" path="res://assets/level/natur/mesh/Archway Small Platte.glb" id="1_i8ddt"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wcbdd"]
+size = Vector3(4.291458, 0.8126221, 1.1083374)
+
+[node name="Archway Small Platte" unique_id=239526695 instance=ExtResource("1_i8ddt")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Steinplatte" parent_id_path=PackedInt32Array(1572825049) index="0" unique_id=1014841364]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Steinplatte/StaticBody3D" index="0" unique_id=474199472]
+transform = Transform3D(0.78043556, 0.6252363, 0, -0.6252363, 0.78043556, 0, 0, 0, 1, -0.08879618, 1.398057, 0.0541687)
+shape = SubResource("BoxShape3D_wcbdd")

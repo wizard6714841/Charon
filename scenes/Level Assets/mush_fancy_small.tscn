@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://u4r6mni6eewf"]
+
+[ext_resource type="PackedScene" uid="uid://bxg02w48ja685" path="res://assets/level/natur/mesh/Pflanzen/Mush Fancy Small.glb" id="1_hobgd"]
+[ext_resource type="Texture2D" uid="uid://bcroo6bp7uyfh" path="res://assets/level/natur/texturen/Mush Fancy Small Top.png" id="2_8pqbk"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1s161"]
+albedo_texture = ExtResource("2_8pqbk")
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_63uv8"]
+height = 1.5635376
+radius = 0.97753906
+
+[node name="Mush Fancy Small" unique_id=2071266402 instance=ExtResource("1_hobgd")]
+
+[node name="Mush Fancy small" parent="." index="0" unique_id=236215949]
+surface_material_override/0 = SubResource("StandardMaterial3D_1s161")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Mush Fancy small" index="0" unique_id=1015370621]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mush Fancy small/StaticBody3D" index="0" unique_id=1709958111]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27845907, 0.8109436, -0.07734978)
+shape = SubResource("CylinderShape3D_63uv8")

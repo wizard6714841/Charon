@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cbyns5t6cgkop"]
+
+[ext_resource type="PackedScene" uid="uid://bvkpau22gh8ek" path="res://assets/level/natur/mesh/Pillar/Pillar Broken.glb" id="1_3270s"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_yf5fn"]
+height = 8.052429
+radius = 1.3955078
+
+[node name="Pillar Broken" unique_id=296353815 instance=ExtResource("1_3270s")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Pillar broken" parent_id_path=PackedInt32Array(1563961632) index="0" unique_id=57680251]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pillar broken/StaticBody3D" index="0" unique_id=2028525414]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0.40011597, 0.87181306, 0)
+shape = SubResource("CylinderShape3D_yf5fn")

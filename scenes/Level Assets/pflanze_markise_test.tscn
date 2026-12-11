@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://8r2il0qn1jd7"]
+
+[ext_resource type="PackedScene" uid="uid://xdbsobv7rurp" path="res://assets/level/natur/mesh/Pflanzen/Pflanze Markise Test.glb" id="1_6lyg1"]
+[ext_resource type="Texture2D" uid="uid://cphasnasgaqfg" path="res://assets/level/natur/texturen/Pflanze Markise Top 3.png" id="2_aw8le"]
+[ext_resource type="Texture2D" uid="uid://bi5lngw63nmyg" path="res://assets/level/natur/texturen/Pflanze Markise Top 2.png" id="3_ly3t4"]
+[ext_resource type="Texture2D" uid="uid://cteay4fffcv22" path="res://assets/level/natur/texturen/Pflanze Markise Top 1.png" id="4_a45nh"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0f8vo"]
+albedo_texture = ExtResource("2_aw8le")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wfcwc"]
+albedo_texture = ExtResource("3_ly3t4")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jesfg"]
+albedo_texture = ExtResource("4_a45nh")
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_dkmbg"]
+height = 1.27
+radius = 11.449
+
+[node name="Pflanze Markise Test" unique_id=673109319 instance=ExtResource("1_6lyg1")]
+
+[node name="Cylinder_001" parent="." index="0" unique_id=1391513415]
+surface_material_override/0 = SubResource("StandardMaterial3D_0f8vo")
+
+[node name="Cylinder_003" parent="." index="1" unique_id=964813460]
+surface_material_override/0 = SubResource("StandardMaterial3D_wfcwc")
+
+[node name="Cylinder_004" parent="." index="2" unique_id=1934708295]
+surface_material_override/0 = SubResource("StandardMaterial3D_jesfg")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Stem 1_009" parent_id_path=PackedInt32Array(1314530100) index="0" unique_id=1750087327]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Stem 1_009/StaticBody3D" index="0" unique_id=1041254753]
+transform = Transform3D(1, 0, 0, 1.8626451e-09, 1.0000001, 0, -1.7881393e-07, 0, 1, -0.9719205, -0.5617196, 1.8341451)
+shape = SubResource("CylinderShape3D_dkmbg")

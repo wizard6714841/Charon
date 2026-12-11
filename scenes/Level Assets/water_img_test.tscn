@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b3qk8bs3hoe2k"]
+
+[ext_resource type="Texture2D" uid="uid://q48qbameypv7" path="res://assets/level/natur/texturen/wasser test img.jpg" id="1_ukkq0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7srqf"]
+size = Vector3(7.244774, 4.0602264, 1.9384804)
+
+[node name="Water Img Test" type="StaticBody3D" unique_id=1223784170]
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=626334447]
+texture = ExtResource("1_ukkq0")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=244245563]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.04271114, 0.0066794157, 0.8231791)
+shape = SubResource("BoxShape3D_7srqf")

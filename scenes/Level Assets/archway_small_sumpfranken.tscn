@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bhw33m8t178p5"]
+
+[ext_resource type="PackedScene" uid="uid://xburfq8umdfd" path="res://assets/level/natur/mesh/Archway Small Sumpfranken.glb" id="1_f2ywi"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_b3wok"]
+size = Vector3(10.031036, 7.076233, 1.7102661)
+
+[node name="Archway Small Sumpfranken" unique_id=616626901 instance=ExtResource("1_f2ywi")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Archway Sumpfflanzen Small" parent_id_path=PackedInt32Array(1113725286) index="0" unique_id=676106495]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Archway Sumpfflanzen Small/StaticBody3D" index="0" unique_id=218719959]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.22679138, 3.0381165, 0.35513306)
+shape = SubResource("BoxShape3D_b3wok")
