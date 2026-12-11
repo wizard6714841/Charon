@@ -24,9 +24,9 @@ navigation_mesh = SubResource("NavigationMesh_xyc3k")
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=751019580]
 transform = Transform3D(0.8264171, 0.17861788, -0.53397614, 0, 0.94834936, 0.31722796, 0.56305844, -0.26216263, 0.7837321, 0, 0, 0)
 
-[node name="player" type="Node" parent="." unique_id=225311417]
+[node name="Player" type="Node" parent="." unique_id=225311417]
 
-[node name="spawner" parent="player" unique_id=553548988 instance=ExtResource("4_e4mgn")]
+[node name="spawner" parent="Player" unique_id=553548988 instance=ExtResource("4_e4mgn")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 0)
 entity = Array[PackedScene]([ExtResource("5_16nmg")])
 entity_spawn_chance = Array[int]([100])

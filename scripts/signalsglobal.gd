@@ -1,0 +1,4 @@
+extends Node
+
+signal PlayerPositionFrage
+signal PlayerPositionAntwort

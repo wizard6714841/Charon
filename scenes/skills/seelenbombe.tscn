@@ -4,6 +4,13 @@
 [ext_resource type="Script" uid="uid://cngede8qekogq" path="res://scenes/skills/seelenbombe.gd" id="1_nojmi"]
 [ext_resource type="PackedScene" uid="uid://ij2mfvkthse8" path="res://scenes/ui/health_bar.tscn" id="3_5itin"]
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_48g4p"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_adwej"]
+material = SubResource("StandardMaterial3D_48g4p")
+top_radius = 4.0
+bottom_radius = 4.0
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5itin"]
 
 [sub_resource type="SphereMesh" id="SphereMesh_adwej"]
@@ -11,7 +18,7 @@ material = SubResource("StandardMaterial3D_5itin")
 radius = 2.0
 height = 4.0
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_5itin"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_48g4p"]
 viewport_path = NodePath("SubViewport")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_nojmi"]
@@ -20,17 +27,16 @@ viewport_path = NodePath("SubViewport")
 height = 0.25
 radius = 4.0
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_48g4p"]
-
-[sub_resource type="CylinderMesh" id="CylinderMesh_adwej"]
-material = SubResource("StandardMaterial3D_48g4p")
-top_radius = 4.0
-bottom_radius = 4.0
-
 [node name="Seelenbombe" type="Node3D" unique_id=2021182281 node_paths=PackedStringArray("projektil", "explosion")]
 script = ExtResource("1_nojmi")
 projektil = NodePath("projektil")
-explosion = NodePath("HealthComponent/HurtBox")
+explosion = NodePath("explosion")
+
+[node name="explosion" type="Node3D" parent="." unique_id=1434415034]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="explosion" unique_id=1278797884]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.99999976, 0, 0, 0, 0.9999999, 0, 0, 0)
+mesh = SubResource("CylinderMesh_adwej")
 
 [node name="projektil" type="Node3D" parent="." unique_id=870339925]
 
@@ -39,7 +45,7 @@ mesh = SubResource("SphereMesh_adwej")
 
 [node name="health_bar" parent="." unique_id=1772255889 instance=ExtResource("3_5itin")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
-texture = SubResource("ViewportTexture_5itin")
+texture = SubResource("ViewportTexture_48g4p")
 
 [node name="HealthComponent" type="Node3D" parent="." unique_id=1520284828 node_paths=PackedStringArray("hit_box", "hurt_box")]
 script = ExtResource("1_4j5r0")
@@ -65,15 +71,6 @@ transform = Transform3D(0.9999999, 0, 0, 0, 0.99999976, 0, 0, 0, 0.9999999, 0, 0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="HealthComponent/HurtBox" unique_id=722818553 groups=["weapon"]]
 shape = SubResource("CylinderShape3D_5itin")
-disabled = true
-debug_fill = false
-
-[node name="explosion" type="Node3D" parent="HealthComponent/HurtBox/CollisionShape3D" unique_id=1434415034]
-transform = Transform3D(1.0000001, 0, 0, 0, 1.0000002, 0, 0, 0, 1.0000001, 0, 0, 0)
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="HealthComponent/HurtBox/CollisionShape3D/explosion" unique_id=1278797884]
-transform = Transform3D(0.9999999, 0, 0, 0, 0.99999976, 0, 0, 0, 0.9999999, 0, 0, 0)
-mesh = SubResource("CylinderMesh_adwej")
 
 [connection signal="tree_entered" from="." to="." method="_on_tree_entered"]
 [connection signal="body_entered" from="HealthComponent/HitBox" to="HealthComponent" method="_on_hit_box_body_entered"]

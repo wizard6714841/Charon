@@ -97,6 +97,7 @@ grow_vertical = 2
 rounded = true
 allow_greater = true
 allow_lesser = true
+fill_mode = 1
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=152362186]
 root_node = NodePath("../Panel")
