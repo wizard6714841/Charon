@@ -15,7 +15,7 @@ source = 5
 output_port_for_preview = 0
 
 [sub_resource type="VisualShaderNodeFrame" id="VisualShaderNodeFrame_iskqe"]
-size = Vector2(1800, 752.25)
+size = Vector2(1789, 752.25)
 title = "Base"
 attached_nodes = PackedInt32Array(7, 3, 2, 8, 9, 6, 5, 4)
 
@@ -144,6 +144,8 @@ operator = 2
 modes/cull = 2
 flags/depth_prepass_alpha = true
 flags/unshaded = true
+flags/shadows_disabled = true
+flags/ambient_light_disabled = true
 preview_params/Scale = "Vector2(2, 1)"
 preview_params/FeuerTextur_Base = "Resource(\"uid://bghyujqoihi7o\", \"res://Shader/FeuaShader/T_Noise_HU85k.png\")"
 preview_params/Speed = "Vector2(0.3, -1.5)"
