@@ -88,7 +88,7 @@ func update_animation_parameters() -> void:
 
 func _physics_process(delta: float) -> void:
 	update_animation_parameters()
-	print(current_Anim)
+	#print(current_Anim)
 	
 	if not player_in_sight:
 		if current_Anim == 5:
