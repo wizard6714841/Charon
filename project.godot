@@ -33,6 +33,7 @@ window/vsync/vsync_mode=2
 [file_customization]
 
 folder_colors={
+"res://Partikel/": "pink",
 "res://Shader/": "purple",
 "res://addons/": "teal",
 "res://assets/": "yellow",
@@ -178,8 +179,6 @@ attack={
 "script": null
 )]
 }
-<<<<<<< Updated upstream
-=======
 skill_1={
 "deadzone": 0.2,
 "events": [Object(InputEventKey,
@@ -222,7 +221,6 @@ skill_2={
 "script": null
 )]
 }
->>>>>>> Stashed changes
 
 [physics]
 
