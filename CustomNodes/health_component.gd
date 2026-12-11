@@ -119,6 +119,7 @@ func _death() -> void:
 	if is_instance_valid(self):
 		get_parent().current_Anim = get_parent().DEATH
 		print("Enemy Dead")
+		
 		get_parent().queue_free()
 
 func _on_hit_box_body_entered(_body: Node3D) -> void:

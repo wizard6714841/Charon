@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://tuw47orspib6" path="res://scripts/enemys/enemy_behavior/behavior_update.gd" id="1_nkvb1"]
 [ext_resource type="Texture2D" uid="uid://vvknle2017jq" path="res://assets/character/draug/mesh/Draugr_Knochen_Simpler_Gegner_Color.png" id="2_fnwge"]
 [ext_resource type="Texture2D" uid="uid://dydiogekm7hs1" path="res://assets/character/draug/mesh/Draugr_Knochen_Simpler_Gegner_Emission.png" id="3_3puv8"]
-[ext_resource type="Texture2D" uid="uid://01vbqm82jdg1" path="res://assets/character/draug/mesh/Draugr_Knochen_Simpler_Gegner_Metallic-Simpler_Gegner_Roughtness.png" id="4_yikao"]
+[ext_resource type="Texture2D" uid="uid://nvewws34cm5i" path="res://assets/character/draug/mesh/Draugr_Knochen_Simpler_Gegner_Metallic-Simpler_Gegner_Roughtness.png" id="4_yikao"]
 [ext_resource type="Texture2D" uid="uid://dt42cpvi2mlbp" path="res://assets/character/draug/mesh/Draugr_Knochen_Simpler_Gegner_Normals.png" id="5_t4mup"]
 [ext_resource type="PackedScene" uid="uid://dpccqhk22ps1g" path="res://assets/character/draug/draug_schwert/mesh/Gegner Schwert.glb" id="6_aps7u"]
 [ext_resource type="Animation" uid="uid://dsf805f4giuxr" path="res://assets/character/draug/animations/draugr_attack.res" id="7_tns8h"]

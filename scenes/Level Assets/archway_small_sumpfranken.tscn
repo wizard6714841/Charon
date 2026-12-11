@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://xburfq8umdfd" path="res://assets/level/natur/mesh/Archway Small Sumpfranken.glb" id="1_f2ywi"]
 [ext_resource type="Shader" uid="uid://dvg4ajdxgyg3i" path="res://Shader/FeuaShader/FeuerSchwertTest.tres" id="2_lvg73"]
+[ext_resource type="Script" uid="uid://bm6ikaclt2u1k" path="res://scenes/Level Assets/archway_small_sumpfranken.gd" id="2_u4kqt"]
 [ext_resource type="Texture2D" uid="uid://bghyujqoihi7o" path="res://Shader/FeuaShader/T_Noise_HU85k.png" id="3_u4kqt"]
 
 [sub_resource type="Gradient" id="Gradient_yftt3"]
@@ -44,7 +45,8 @@ shader_parameter/FeuerTextur_ColorPalette = SubResource("GradientTexture1D_iskqe
 [sub_resource type="BoxShape3D" id="BoxShape3D_b3wok"]
 size = Vector3(7.7210846, 7.076233, 1.7102661)
 
-[node name="Archway Small Sumpfranken" unique_id=616626901 instance=ExtResource("1_f2ywi")]
+[node name="Archway Small Sumpfranken" unique_id=616626901 groups=["TürRanken"] instance=ExtResource("1_f2ywi")]
+script = ExtResource("2_u4kqt")
 
 [node name="Archway Sumpfflanzen Small" parent="." index="0" unique_id=423681461]
 material_overlay = SubResource("ShaderMaterial_cjen4")

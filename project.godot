@@ -49,6 +49,7 @@ geometry=""
 player=""
 weapon=""
 hitbox=""
+"TürRanken"="Zum Öffnen und Schließen nachdem LastEnemyDead"
 
 [input]
 
