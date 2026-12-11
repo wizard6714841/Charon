@@ -1,34 +1,49 @@
 extends Node3D
 
 @export var time_to_target = 1
+@export var projektil : Node3D
+@export var explosion : Node3D
 
-	## Gibt den Punkt zurück auf den die Maus zeigt, -1 bei keinem Treffer
-func shoot_ray() -> Vector3:
-	var mouse_pos = get_viewport().get_mouse_position()
-	var ray_lenght = 1000
-	var from = get_tree().root.get_camera_3d().project_ray_origin(mouse_pos)
-	var to = from + get_tree().root.get_camera_3d().project_ray_normal(mouse_pos) * ray_lenght
-	var space = get_world_3d().direct_space_state
-	var ray_query = PhysicsRayQueryParameters3D.new()
-	ray_query.from = from
-	ray_query.to = to
-	var raycast_results = space.intersect_ray(ray_query)
-	if(typeof(raycast_results) == TYPE_INT):
+	## Gibt den Punkt zurück auf den die Maus zeigt, null bei keinem Treffer
+func mouse() -> Vector3:
+	var camera = get_tree().root.get_camera_3d()
+	var mouse_pos := get_viewport().get_mouse_position()
+	var ray_origin := camera.project_ray_origin(mouse_pos)
+	var ray_dir := camera.project_ray_normal(mouse_pos)
+	
+	var ground := Plane(Vector3.UP, global_position.y)
+	var hit = ground.intersects_ray(ray_origin, ray_dir)
+	if(typeof(hit) == TYPE_NIL):
 		return Vector3(-1,-1,-1)
-	return raycast_results
+	return hit
+
+func disable_children() -> void:
+	var children = get_children(true)
+	for i in children:
+		i.visible = false
+
+func enable_children(parent : Node3D) -> void:
+	parent.visible = true
+	var children = parent.get_children(true)
+	for i in children:
+		i.visible = true
 
 func _on_tree_entered() -> void:
 	
-	var target = Vector3(3,3,3)
+	disable_children()
 	
+	enable_children(projektil)
+	
+	var target = mouse()
 	if(target == Vector3(-1,-1,-1)):
 		queue_free()
 		return
-	
 	target.y = 0
-	var way_to_target = get_tree().create_tween()
-	way_to_target.tween_property($HealthComponent,"auto_translate_mode",target,time_to_target)
 	
+	print(target)
+	position = target
 	
+	disable_children()
+	enable_children(explosion)
 	
 	pass
