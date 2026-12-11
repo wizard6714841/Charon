@@ -24,7 +24,7 @@ class_name HealthComponent
 		damage = value
 		update_configuration_warnings()
 
-@onready var state_chart : StateChart = $"../StateChart"
+#@onready var state_chart : StateChart = $"../StateChart"
 
 @onready var health_bar: Sprite3D = $"../health_bar"
 
