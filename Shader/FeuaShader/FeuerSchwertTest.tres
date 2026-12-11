@@ -15,7 +15,7 @@ source = 5
 output_port_for_preview = 0
 
 [sub_resource type="VisualShaderNodeFrame" id="VisualShaderNodeFrame_iskqe"]
-size = Vector2(1800, 750)
+size = Vector2(1800, 752.25)
 title = "Base"
 attached_nodes = PackedInt32Array(7, 3, 2, 8, 9, 6, 5, 4)
 

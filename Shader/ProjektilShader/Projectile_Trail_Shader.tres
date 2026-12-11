@@ -1,0 +1,68 @@
+[gd_resource type="VisualShader" format=3 uid="uid://dtkdieea37p8j"]
+
+[ext_resource type="Texture2D" uid="uid://dfjtqj172wylw" path="res://Shader/ProjektilShader/T_FirePanningCyl45.png" id="1_5n6ng"]
+
+[sub_resource type="VisualShaderNodeTexture2DParameter" id="VisualShaderNodeTexture2DParameter_b5b7h"]
+parameter_name = "Trail_Color_Texture"
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_napg1"]
+source = 5
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_5n6ng"]
+source = 5
+
+[sub_resource type="VisualShaderNodeTexture2DParameter" id="VisualShaderNodeTexture2DParameter_napg1"]
+parameter_name = "Trail_Substract"
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_nralv"]
+expanded_output_ports = [0]
+texture = ExtResource("1_5n6ng")
+texture_type = 1
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_luyby"]
+output_port_for_preview = 0
+operator = 1
+
+[sub_resource type="VisualShaderNodeClamp" id="VisualShaderNodeClamp_d04nt"]
+
+[sub_resource type="VisualShaderNodeUVFunc" id="VisualShaderNodeUVFunc_c56lt"]
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_njdrv"]
+input_name = "time"
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_64vbs"]
+default_input_values = [0, Vector2(0, 0), 1, Vector2(0, 2)]
+op_type = 0
+operator = 2
+
+[sub_resource type="VisualShaderNodeVec2Parameter" id="VisualShaderNodeVec2Parameter_i4yeq"]
+parameter_name = "Trail_Speed"
+
+[resource]
+modes/cull = 2
+flags/unshaded = true
+flags/shadows_disabled = true
+flags/ambient_light_disabled = true
+nodes/fragment/2/node = SubResource("VisualShaderNodeTexture_nralv")
+nodes/fragment/2/position = Vector2(-820, 420)
+nodes/fragment/4/node = SubResource("VisualShaderNodeFloatOp_luyby")
+nodes/fragment/4/position = Vector2(-220, 680)
+nodes/fragment/5/node = SubResource("VisualShaderNodeClamp_d04nt")
+nodes/fragment/5/position = Vector2(0, 640)
+nodes/fragment/6/node = SubResource("VisualShaderNodeUVFunc_c56lt")
+nodes/fragment/6/position = Vector2(-1240, 480)
+nodes/fragment/7/node = SubResource("VisualShaderNodeInput_njdrv")
+nodes/fragment/7/position = Vector2(-1900, 600)
+nodes/fragment/8/node = SubResource("VisualShaderNodeVectorOp_64vbs")
+nodes/fragment/8/position = Vector2(-1460, 560)
+nodes/fragment/9/node = SubResource("VisualShaderNodeVec2Parameter_i4yeq")
+nodes/fragment/9/position = Vector2(-1940, 780)
+nodes/fragment/10/node = SubResource("VisualShaderNodeTexture2DParameter_b5b7h")
+nodes/fragment/10/position = Vector2(-320, 200)
+nodes/fragment/11/node = SubResource("VisualShaderNodeTexture_napg1")
+nodes/fragment/11/position = Vector2(0, 220)
+nodes/fragment/12/node = SubResource("VisualShaderNodeTexture_5n6ng")
+nodes/fragment/12/position = Vector2(-560, 900)
+nodes/fragment/13/node = SubResource("VisualShaderNodeTexture2DParameter_napg1")
+nodes/fragment/13/position = Vector2(-880, 880)
+nodes/fragment/connections = PackedInt32Array(2, 1, 4, 0, 4, 0, 5, 0, 6, 0, 2, 0, 7, 0, 8, 0, 8, 0, 6, 2, 9, 0, 8, 1, 5, 0, 0, 1, 10, 0, 11, 2, 11, 0, 0, 0, 13, 0, 12, 2, 12, 0, 4, 1)
