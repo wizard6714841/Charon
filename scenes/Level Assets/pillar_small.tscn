@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://f6v7om002wve"]
+
+[ext_resource type="PackedScene" uid="uid://t2g706vcq3ix" path="res://assets/level/natur/mesh/Pillar/Pillar Small.glb" id="1_i6gjd"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_g4v7s"]
+height = 4.9594727
+radius = 2.0
+
+[node name="Pillar Small" unique_id=1337128615 instance=ExtResource("1_i6gjd")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Pillar Small" parent_id_path=PackedInt32Array(1311495030) index="0" unique_id=2005629487]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pillar Small/StaticBody3D" index="0" unique_id=1974646471]
+transform = Transform3D(0.74, 0, 0, 0, 0.74, 0, 0, 0, 0.74, 0, 1.9219677, 0)
+shape = SubResource("CylinderShape3D_g4v7s")

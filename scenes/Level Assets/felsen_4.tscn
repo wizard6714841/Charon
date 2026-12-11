@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bt4ia1mmqj2o6"]
+
+[ext_resource type="PackedScene" uid="uid://dxpdeeugepwxc" path="res://assets/level/natur/mesh/Felsen/Felsen 4.glb" id="1_xqjdt"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_7txva"]
+radius = 1.7095519
+
+[node name="Felsen 4" unique_id=810931560 instance=ExtResource("1_xqjdt")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Stein_001" parent_id_path=PackedInt32Array(1418107476) index="0" unique_id=616975008]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Stein_001/StaticBody3D" index="0" unique_id=1194786072]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.34607828, 0.6073489, -0.10290301)
+shape = SubResource("SphereShape3D_7txva")

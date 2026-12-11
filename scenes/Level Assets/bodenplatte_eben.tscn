@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dl6o0stt12dbj"]
+
+[ext_resource type="PackedScene" uid="uid://c06g4a0ina387" path="res://assets/level/natur/mesh/Bodenplatte Eben.glb" id="1_f1soo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_865u6"]
+size = Vector3(16.043335, 0.26049805, 16.291908)
+
+[node name="Bodenplatte Eben" unique_id=872008958 instance=ExtResource("1_f1soo")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Bodenplatte" parent_id_path=PackedInt32Array(431451342) index="0" unique_id=1024295652]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bodenplatte/StaticBody3D" index="0" unique_id=55652255]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.023498535, 0.004760742, -0.055797577)
+shape = SubResource("BoxShape3D_865u6")

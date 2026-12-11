@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://drm4uidd1ciwj"]
+
+[ext_resource type="PackedScene" uid="uid://c4i8toa035yme" path="res://assets/level/natur/mesh/Mauer/Mauer Lang 4.glb" id="1_l0h7b"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l0h7b"]
+size = Vector3(47.930054, 4.724182, 2.677002)
+
+[node name="Mauer Lang 4" unique_id=59015240 instance=ExtResource("1_l0h7b")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Mauer groß " parent_id_path=PackedInt32Array(2033040589) index="0" unique_id=1042012845]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -71.730545, -6.503006, -37.220627)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mauer groß /StaticBody3D" index="0" unique_id=1489668158]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 51.00138, 8.967579, 36.830833)
+shape = SubResource("BoxShape3D_l0h7b")

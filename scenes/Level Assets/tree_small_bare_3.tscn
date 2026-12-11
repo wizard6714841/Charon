@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://by4wi6wr5a0l7"]
+
+[ext_resource type="PackedScene" uid="uid://btv32xcjrck7b" path="res://assets/level/natur/mesh/Trees/Tree Small Bare 3.glb" id="1_iwg2k"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_g4v7s"]
+height = 4.6674805
+radius = 1.4907227
+
+[node name="Tree Small Bare 3" unique_id=1647713563 instance=ExtResource("1_iwg2k")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Tree Small Bare 3" parent_id_path=PackedInt32Array(1598477420) index="0" unique_id=1768668041]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tree Small Bare 3/StaticBody3D" index="0" unique_id=91039149]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1368146, 2.4551244, 0)
+shape = SubResource("CylinderShape3D_g4v7s")

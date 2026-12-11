@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dcfsnar0hcgh5"]
+
+[ext_resource type="PackedScene" uid="uid://bnn3uyockjq60" path="res://assets/level/natur/mesh/Mauer/Mauer Klein 4.glb" id="1_bak7t"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(13.920044, 4.637268, 2.8760986)
+
+[node name="Mauer Klein 4" unique_id=1511767406 instance=ExtResource("1_bak7t")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=1321244176]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=1943875498]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.975891, 2.3230896, -0.35760498)
+shape = SubResource("BoxShape3D_g4v7s")

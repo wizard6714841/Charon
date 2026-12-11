@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://b6ypb65u8fcq3"]
+
+[ext_resource type="PackedScene" uid="uid://boa8e26m3415" path="res://assets/level/natur/mesh/Trees/Tree Big Bare 1.glb" id="1_4otn2"]
+
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_g4v7s"]
+height = 8.0
+radius = 2.2167969
+
+[node name="Tree Big Bare 1" unique_id=1186194417 instance=ExtResource("1_4otn2")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=741102081]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=796989047]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.9103146, 0)
+shape = SubResource("CylinderShape3D_g4v7s")

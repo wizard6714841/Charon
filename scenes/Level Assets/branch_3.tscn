@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cyoj6hpnmgt8"]
+
+[ext_resource type="PackedScene" uid="uid://bmk3v3tyvqi14" path="res://assets/level/natur/mesh/Branch 3.glb" id="1_ltjnk"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(8.082581, 3.0584717, 2.3945313)
+
+[node name="Branch 3" unique_id=1735140172 instance=ExtResource("1_ltjnk")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=1992217974]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=2026988056]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7322693, 1.0292358, -0.24121094)
+shape = SubResource("BoxShape3D_g4v7s")
