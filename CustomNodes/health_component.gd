@@ -111,16 +111,8 @@ func _receive_damage(value : float) -> void:
 
 func _death() -> void:
 	if get_parent().is_in_group("player"):
-		get_parent().current_anim = get_parent().DEATH
-		#get_parent().find_child("AnimationPlayer").play("charon_death_01")
-		await get_parent().animations_player.animation_finished
-		print("Charon Death")
-		get_parent().get_parent().find_child("Camera3D").death()
-		return
-	
-	if is_instance_valid(self):
-		get_parent().current_Anim = get_parent().DEATH
-		print("Enemy Dead")
+		Sceneloading.LoadScene("uid://ce5wu25pvcrcb")
+	else:
 		get_parent().queue_free()
 
 func _on_hit_box_body_entered(_body: Node3D) -> void:
