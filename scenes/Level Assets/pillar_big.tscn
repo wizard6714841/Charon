@@ -2,14 +2,14 @@
 
 [ext_resource type="PackedScene" uid="uid://cnyvi43awql0l" path="res://assets/level/natur/mesh/Pillar/Pillar Big.glb" id="1_fatb0"]
 
-[sub_resource type="CylinderShape3D" id="CylinderShape3D_g4v7s"]
-height = 9.0
-radius = 2.0
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_cjen4"]
+height = 5.4588623
+radius = 1.4194336
 
-[node name="Pillar Big" unique_id=1845739135 instance=ExtResource("1_fatb0")]
+[node name="Pillar Big" unique_id=2027829625 instance=ExtResource("1_fatb0")]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Pillar Big" parent_id_path=PackedInt32Array(1155834596) index="0" unique_id=1304646749]
+[node name="StaticBody3D" type="StaticBody3D" parent="Pillar Big_001" parent_id_path=PackedInt32Array(1176831811) index="0" unique_id=2003642441]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Pillar Big/StaticBody3D" index="0" unique_id=1693903742]
-transform = Transform3D(0.74, 0, 0, 0, 0.74, 0, 0, 0, 0.74, 0, 3.5900002, 0)
-shape = SubResource("CylinderShape3D_g4v7s")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pillar Big_001/StaticBody3D" index="0" unique_id=1770650051]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.8148804, 0)
+shape = SubResource("CylinderShape3D_cjen4")
