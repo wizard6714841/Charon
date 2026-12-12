@@ -145,10 +145,10 @@ transform = Transform3D(0.6953467, 0, -0.7186745, 0, 1, 0, 0.7186745, 0, 0.69534
 transform = Transform3D(0.35223538, 0, -0.24663791, 0, 0.43, 0, 0.24663791, 0, 0.35223538, 12.928176, 0, -6.9336042)
 
 [node name="Felsen 2" parent="room_1/Hindernisse" unique_id=1538698937 instance=ExtResource("19_pwg1j")]
-transform = Transform3D(0.13781407, 0, -0.18413936, 0, 0.23, 0, 0.18413936, 0, 0.13781407, 1.5543246, -0.5043963, -4.910116)
+transform = Transform3D(0.09587064, 0, -0.12809691, 0, 0.16, 0, 0.12809691, 0, 0.09587064, 1.5543246, -0.5043963, -5.06386)
 
 [node name="Felsen 4" parent="room_1/Hindernisse" unique_id=810931560 instance=ExtResource("23_xrkrq")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3, 0, -7)
+transform = Transform3D(-3.7810352e-08, 0, -0.865, 0, 0.865, 0, 0.865, 0, -3.7810352e-08, 3, 0, -7)
 
 [node name="Archway Small" parent="room_1" unique_id=63266779 instance=ExtResource("19_7q44m")]
 transform = Transform3D(0.2655031, 0, -0.37564358, 0, 0.46, 0, 0.37564358, 0, 0.2655031, 17.585505, 0.13613558, -0.24229422)
@@ -330,7 +330,7 @@ transform = Transform3D(-0.20764524, 0, -0.15647192, 0, 0.26, 0, 0.15647192, 0, 
 transform = Transform3D(-0.18156607, 0, -0.13288626, 0, 0.225, 0, 0.13288626, 0, -0.18156607, 71.96469, 0.0953964, -69.06566)
 
 [node name="Mauer Lang 4" parent="room_3/mauer" unique_id=414631293 instance=ExtResource("28_8lt86")]
-transform = Transform3D(0.24903779, 0, 0.20094818, 0, 0.32, 0, -0.20094818, 0, 0.24903779, 75.448135, -0.161, -37.507164)
+transform = Transform3D(0.24903779, 0, 0.20094818, 0, 0.32, 0, -0.20094818, 0, 0.24903779, 74.42641, -0.161, -37.786148)
 
 [node name="Mauer Klein 11" parent="room_3/mauer" unique_id=483536834 instance=ExtResource("23_nj1bw")]
 transform = Transform3D(0.17753543, 0, -0.23559748, 0, 0.295, 0, 0.23559748, 0, 0.17753543, 74.54027, 0, -39.064625)
@@ -929,7 +929,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 91.70427, 0, -49.21358)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 97.21052, 0, -43.553253)
 
 [node name="Pillar Big" parent="." unique_id=2027829625 instance=ExtResource("42_ua5qv")]
-transform = Transform3D(0.0805561, 0.5390137, 0, -0.3811402, 0.056961767, 0.3853732, 0.3811402, -0.056961767, 0.3853732, 63.57151, 0, -38.51203)
+transform = Transform3D(-0.18864968, 0.44471952, -0.2523112, -0.38114017, 0.056961764, 0.38537323, 0.3408349, 0.30984676, 0.29129294, 65.774895, 0, -40.668564)
 
 [node name="Pillar Small" parent="." unique_id=1443547061 instance=ExtResource("43_4060a")]
 transform = Transform3D(0.465, 0, 0, 0, 0.465, 0, 0, 0, 0.465, 71.37004, 0, -53.849876)
