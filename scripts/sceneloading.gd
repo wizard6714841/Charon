@@ -16,7 +16,7 @@ func _ready() -> void:
 
 ## Lädt eine Scene mit Ladeszene. 
 ## Eingabe Scene: rechtsklick auf Scene -> UID kopieren, UID in "" einfügen
-## Eingabe fastload(optional): 1 ist schneller, 0 kann bei ladefehlern helfen
+## Eingabe fastload(optional): 1 ist schneller(default), 0 kann bei ladefehlern helfen
 func LoadScene( Scene : String, fastload : bool = 1 ) -> void:
 	
 	ResourceLoader.load_threaded_request(Scene,"", fastload)
