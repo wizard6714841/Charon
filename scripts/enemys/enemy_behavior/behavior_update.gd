@@ -48,56 +48,16 @@ func update_animation_parameters() -> void:
 	match current_Anim:
 		ATTACK:
 			playback_parameters.travel("Attack")
-			
-			#animation_tree["parameters/conditions/attack"] = true
-			#animation_tree["parameters/conditions/death"] = false
-			#animation_tree["parameters/conditions/hit"] = false
-			#animation_tree["parameters/conditions/idle"] = false
-			#animation_tree["parameters/conditions/searching"] = false
-			#animation_tree["parameters/conditions/walking"] = false
 		DEATH:
 			playback_parameters.travel("Death")
-			
-			#animation_tree["parameters/conditions/attack"] = false
-			#animation_tree["parameters/conditions/death"] = true
-			#animation_tree["parameters/conditions/hit"] = false
-			#animation_tree["parameters/conditions/idle"] = false
-			#animation_tree["parameters/conditions/searching"] = false
-			#animation_tree["parameters/conditions/walking"] = false
 		HIT:
 			playback_parameters.travel("Hit")
-			
-			#animation_tree["parameters/conditions/attack"] = false
-			#animation_tree["parameters/conditions/death"] = false
-			#animation_tree["parameters/conditions/hit"] = true
-			#animation_tree["parameters/conditions/idle"] = false
-			#animation_tree["parameters/conditions/searching"] = false
-			#animation_tree["parameters/conditions/walking"] = false
 		IDLE:
 			playback_parameters.travel("Idle")
-			
-			#animation_tree["parameters/conditions/attack"] = false
-			#animation_tree["parameters/conditions/death"] = false
-			#animation_tree["parameters/conditions/hit"] = false
-			#animation_tree["parameters/conditions/idle"] = true
-			#animation_tree["parameters/conditions/searching"] = false
-			#animation_tree["parameters/conditions/walking"] = false
 		SEARCH:
 			playback_parameters.travel("Search")
-			#animation_tree["parameters/conditions/attack"] = false
-			#animation_tree["parameters/conditions/death"] = false
-			#animation_tree["parameters/conditions/hit"] = false
-			#animation_tree["parameters/conditions/idle"] = false
-			#animation_tree["parameters/conditions/searching"] = true
-			#animation_tree["parameters/conditions/walking"] = false
 		WALK:
 			playback_parameters.travel("Walk")
-			#animation_tree["parameters/conditions/attack"] = false
-			#animation_tree["parameters/conditions/death"] = false
-			#animation_tree["parameters/conditions/hit"] = false
-			#animation_tree["parameters/conditions/idle"] = false
-			#animation_tree["parameters/conditions/searching"] = false
-			#animation_tree["parameters/conditions/walking"] = true
 
 func _physics_process(delta: float) -> void:
 	update_animation_parameters()
