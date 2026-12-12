@@ -31,6 +31,10 @@ class_name HealthComponent
 func _ready() -> void:
 	health_bar.set_max_value(get_max_health())
 
+func _physics_process(_delta: float) -> void:
+	if get_parent().position.y <= -5.0:
+		_death()
+
 ## Warnung ausgeben falls @export nicht gesetzt wird oder falsch gesetzt wird
 func _get_configuration_warnings() -> PackedStringArray:
 	## Warnung das die Area3D Fehlen
