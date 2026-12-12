@@ -14,3 +14,5 @@ func _on_button_pressed() -> void:
 	
 	Sceneloading.LoadScene("uid://ce5wu25pvcrcb")
 	pass # Replace with function body.
+	
+	#uid://ce5wu25pvcrcb

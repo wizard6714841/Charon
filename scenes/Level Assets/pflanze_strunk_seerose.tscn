@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bdgrbthef8yrh"]
+
+[ext_resource type="PackedScene" uid="uid://b1bpgbnloly5y" path="res://assets/level/natur/mesh/Pflanzen/Pflanze Strunk Seerose.glb" id="1_6bh5r"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_cjen4"]
+height = 1.3432617
+radius = 1.1054688
+
+[node name="Pflanze Strunk Seerose" unique_id=719101256 instance=ExtResource("1_6bh5r")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Pflanze Pflanze" parent_id_path=PackedInt32Array(1328616926) index="0" unique_id=2025568714]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pflanze Pflanze/StaticBody3D" index="0" unique_id=95774758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.119072676, 0.7517966, 0.1315434)
+shape = SubResource("CylinderShape3D_cjen4")

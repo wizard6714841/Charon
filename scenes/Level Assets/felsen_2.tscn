@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dkbgn77skmgbv"]
+
+[ext_resource type="PackedScene" uid="uid://cbmpevd2r1ijk" path="res://assets/level/natur/mesh/Felsen/Felsen 2.glb" id="1_e6bgc"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(12, 9, 12)
+
+[node name="Felsen 2" unique_id=1538698937 instance=ExtResource("1_e6bgc")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Stein_007" parent_id_path=PackedInt32Array(1810586626) index="0" unique_id=1220832807]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Stein_007/StaticBody3D" index="0" unique_id=1271049630]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.49999994, 4, -1.5)
+shape = SubResource("BoxShape3D_g4v7s")

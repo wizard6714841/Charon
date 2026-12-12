@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cv4dvnxj3qh57"]
+
+[ext_resource type="PackedScene" uid="uid://d4j6psum21my8" path="res://assets/level/natur/mesh/Archway Big Sumpfranken.glb" id="1_g7ddp"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g7ddp"]
+size = Vector3(10.97583, 7.4938965, 4.293762)
+
+[node name="Archway Big Sumpfranken" unique_id=596086118 instance=ExtResource("1_g7ddp")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Tree Big Bare 1_003" parent_id_path=PackedInt32Array(1944990103) index="0" unique_id=1536675993]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tree Big Bare 1_003/StaticBody3D" index="0" unique_id=1335846915]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.256958, 4.7772217, -0.10598755)
+shape = SubResource("BoxShape3D_g7ddp")

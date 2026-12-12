@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bmh0tgaqcxiwg"]
+
+[ext_resource type="PackedScene" uid="uid://bwm56pr8kvaph" path="res://assets/level/natur/mesh/Mauer/Mauer Lang 1.glb" id="1_rdah7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(36.655365, 4.809082, 3.162674)
+
+[node name="Mauer Lang 1" unique_id=312540301 instance=ExtResource("1_rdah7")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=1229880099]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=723382641]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.217545, 2.4655762, -0.44391632)
+shape = SubResource("BoxShape3D_g4v7s")

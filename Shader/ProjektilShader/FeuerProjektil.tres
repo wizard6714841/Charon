@@ -14,11 +14,12 @@ texture = ExtResource("1_itwxt")
 texture_type = 1
 
 [sub_resource type="Gradient" id="Gradient_ffchk"]
-offsets = PackedFloat32Array(0.5175, 1)
+offsets = PackedFloat32Array(0, 0.44868734, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0.15522523, 0.15522523, 0.15522523, 1, 1, 1, 1, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_41247"]
 gradient = SubResource("Gradient_ffchk")
-fill_from = Vector2(0, 0.81607145)
+fill_from = Vector2(0, 1)
 fill_to = Vector2(0, 0)
 
 [sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_2yjop"]

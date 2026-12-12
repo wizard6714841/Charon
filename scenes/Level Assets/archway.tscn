@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cbqog7x574foi"]
+
+[ext_resource type="PackedScene" uid="uid://chcwtp7rsgxm6" path="res://assets/level/natur/mesh/Archway.glb" id="1_37rq5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yf5fn"]
+size = Vector3(3, 9, 3)
+
+[node name="Archway" unique_id=1569971615 instance=ExtResource("1_37rq5")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=840819979]
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=1958871069]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.83, 4.435, 0)
+shape = SubResource("BoxShape3D_yf5fn")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="StaticBody3D" index="1" unique_id=2070099126]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.81, 4.43, 0)
+shape = SubResource("BoxShape3D_yf5fn")

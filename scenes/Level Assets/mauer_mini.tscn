@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://roafclad1h1e"]
+
+[ext_resource type="PackedScene" uid="uid://byesty47yseah" path="res://assets/level/natur/mesh/Mauer/Mauer Mini.glb" id="1_7ht01"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xucht"]
+size = Vector3(7.51947, 4.926819, 2.3480835)
+
+[node name="Mauer Mini" unique_id=1764874507 instance=ExtResource("1_7ht01")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Mauer Small Mini" parent_id_path=PackedInt32Array(798965371) index="0" unique_id=1376034814]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mauer Small Mini/StaticBody3D" index="0" unique_id=2078368419]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.29891968, 2.4292908, -0.03842163)
+shape = SubResource("BoxShape3D_xucht")

@@ -50,6 +50,7 @@ geometry=""
 player=""
 weapon=""
 hitbox=""
+"TürRanken"="Zum Öffnen und Schließen nachdem LastEnemyDead"
 
 [input]
 
@@ -103,4 +104,5 @@ skill_2={
 
 textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"
+renderer/rendering_method="gl_compatibility"
 anti_aliasing/quality/msaa_3d=3

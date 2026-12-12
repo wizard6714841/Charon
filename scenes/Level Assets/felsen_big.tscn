@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://by6ns65gov1ct"]
+
+[ext_resource type="PackedScene" uid="uid://bmii87gqpxc65" path="res://assets/level/natur/mesh/Felsen/Felsen Big.glb" id="1_7txva"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(8.582153, 2.9071045, 6)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_nevye"]
+radius = 1.5983136
+
+[node name="Felsen Big" unique_id=153914584 instance=ExtResource("1_7txva")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Felsen Groß" parent_id_path=PackedInt32Array(1662114530) index="0" unique_id=1486952962]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Felsen Groß/StaticBody3D" index="0" unique_id=1388448665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7910765, 0.95355225, 0.5)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Felsen Groß/StaticBody3D" index="1" unique_id=1191206591]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 2.4515896, 0.2158258, 4.160608)
+shape = SubResource("SphereShape3D_nevye")
