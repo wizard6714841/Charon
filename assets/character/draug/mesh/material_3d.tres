@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://d06s78yhxy1ys"]
+
+[ext_resource type="Texture2D" uid="uid://coymlgtbgdpft" path="res://assets/character/charon/textures/Charon_Texture_Color.png" id="1_7v5v5"]
+[ext_resource type="Texture2D" uid="uid://cslevddy6ensi" path="res://assets/character/charon/textures/Charon_Textur_Emission.png" id="2_d3a4f"]
+[ext_resource type="Texture2D" uid="uid://cuvykim6nkoqk" path="res://assets/character/charon/textures/Charon_Textur_Metallic.png" id="3_n8qi0"]
+[ext_resource type="Texture2D" uid="uid://blckltyb3fyqs" path="res://assets/character/charon/textures/Charon_Textur_Roughtness.png" id="5_d7o6o"]
+
+[resource]
+albedo_texture = ExtResource("1_7v5v5")
+metallic_texture = ExtResource("3_n8qi0")
+roughness_texture = ExtResource("5_d7o6o")
+emission_enabled = true
+emission_texture = ExtResource("2_d3a4f")

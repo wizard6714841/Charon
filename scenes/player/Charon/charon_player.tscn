@@ -1,17 +1,16 @@
 [gd_scene format=4 uid="uid://5j7ehjoto00t"]
 
 [ext_resource type="Script" uid="uid://ft4xtenin6ie" path="res://scenes/player/player_controller.gd" id="1_akn2t"]
-[ext_resource type="Texture2D" uid="uid://coymlgtbgdpft" path="res://assets/character/charon/textures/Charon_Texture_Color.png" id="2_0ls08"]
+[ext_resource type="Texture2D" uid="uid://bo0myc3u8w2nq" path="res://assets/character/charon/textures/Charon_Texture_Color.png" id="2_0ls08"]
 [ext_resource type="Animation" uid="uid://bvg5iuyf0fdd0" path="res://assets/character/charon/animations/charon_dodge_01.res" id="2_hb2ia"]
-[ext_resource type="Texture2D" uid="uid://cslevddy6ensi" path="res://assets/character/charon/textures/Charon_Textur_Emission.png" id="3_gvodq"]
+[ext_resource type="Texture2D" uid="uid://ie0hb032mbdu" path="res://assets/character/charon/textures/Charon_Textur_Emission.png" id="3_gvodq"]
 [ext_resource type="Animation" uid="uid://bdwvt8n11m5iq" path="res://assets/character/charon/animations/charon_laufen_01.res" id="3_lisbd"]
 [ext_resource type="Animation" uid="uid://dy2v6fqnptoyc" path="res://assets/character/charon/animations/charon_death_01.res" id="3_pglhs"]
-[ext_resource type="Texture2D" uid="uid://cuvykim6nkoqk" path="res://assets/character/charon/textures/Charon_Textur_Metallic.png" id="4_0dn2s"]
+[ext_resource type="Texture2D" uid="uid://5sslqp04fhs3" path="res://assets/character/charon/textures/Charon_Textur_Metallic.png" id="4_0dn2s"]
 [ext_resource type="Animation" uid="uid://mfxbx7gknqi3" path="res://assets/character/charon/animations/charon_schwert_angriff_02.res" id="5_0pd3v"]
 [ext_resource type="Animation" uid="uid://chgmh0r5b2us5" path="res://assets/character/charon/animations/charon_hit_01.res" id="5_68ap4"]
-[ext_resource type="Texture2D" uid="uid://c7tr2ienmr7ov" path="res://assets/character/charon/textures/Charon_Textur_Normals.png" id="5_f12ba"]
 [ext_resource type="Script" uid="uid://couw105c3bde4" path="res://addons/godot_state_charts/state_chart.gd" id="6_68ap4"]
-[ext_resource type="Texture2D" uid="uid://blckltyb3fyqs" path="res://assets/character/charon/textures/Charon_Textur_Roughtness.png" id="6_dmy1h"]
+[ext_resource type="Texture2D" uid="uid://slmbx2b5pi3y" path="res://assets/character/charon/textures/Charon_Textur_Roughtness.png" id="6_dmy1h"]
 [ext_resource type="Animation" uid="uid://2ebfxoxwoqf6" path="res://assets/character/charon/animations/charon_stehen_idle_01.res" id="6_pglhs"]
 [ext_resource type="Script" uid="uid://jk2jm1g6q853" path="res://addons/godot_state_charts/compound_state.gd" id="7_hje7m"]
 [ext_resource type="Texture2D" uid="uid://dqdw8egtuaa6x" path="res://assets/character/charon/lamp/mesh/Lampe_Lampe_Color.png" id="7_m1cme"]
@@ -36,8 +35,6 @@ metallic_texture = ExtResource("4_0dn2s")
 roughness_texture = ExtResource("6_dmy1h")
 emission_enabled = true
 emission_texture = ExtResource("3_gvodq")
-normal_enabled = true
-normal_texture = ExtResource("5_f12ba")
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_jwsps"]
 resource_name = "Charon_mit_Skelett_Cube_001mesh"
