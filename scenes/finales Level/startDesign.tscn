@@ -4,15 +4,21 @@
 [ext_resource type="PackedScene" uid="uid://bcf2bnupiomlw" path="res://scenes/player/Charon/charon_player_and_camera.tscn" id="2_xswby"]
 [ext_resource type="PackedScene" uid="uid://dhq2llqgsnssk" path="res://assets/level/natur/mesh/Mauer/Mauer Lang 2.glb" id="3_7q44m"]
 [ext_resource type="PackedScene" uid="uid://5nnaqt2xi1mo" path="res://assets/level/natur/mesh/Mauer/Mauer Klein 1.glb" id="4_v6k4g"]
-[ext_resource type="PackedScene" uid="uid://d2m60em2ysvx4" path="res://assets/level/natur/mesh/Mauer/Mauer Klein 7.glb" id="5_brsqh"]
 [ext_resource type="PackedScene" uid="uid://ixyau51m07wt" path="res://scenes/Level Assets/pflanze_blume.tscn" id="6_67bsf"]
 [ext_resource type="PackedScene" uid="uid://dbdo3v7vf0une" path="res://assets/level/natur/mesh/Archway Big.glb" id="7_pwg1j"]
 [ext_resource type="PackedScene" uid="uid://b1vpbq5e7nbxu" path="res://scenes/Level Assets/tree_big_1.tscn" id="8_xrkrq"]
 [ext_resource type="PackedScene" uid="uid://nvouyjup2vj0" path="res://assets/level/natur/mesh/Mauer/Mauer Lang 3.glb" id="9_4knij"]
 [ext_resource type="PackedScene" uid="uid://d1tpuyppdl7q7" path="res://scenes/building_blocks/floor_5x_5.tscn" id="10_7eeo4"]
+[ext_resource type="PackedScene" uid="uid://dcfsnar0hcgh5" path="res://scenes/Level Assets/mauer_klein_4.tscn" id="10_lajwx"]
+[ext_resource type="PackedScene" uid="uid://c3mv084qbjfx8" path="res://scenes/Level Assets/mauer_klein_5.tscn" id="11_5fhwq"]
+[ext_resource type="PackedScene" uid="uid://djbltgf47ajh5" path="res://scenes/Level Assets/mauer_klein_6.tscn" id="12_m5kv3"]
+[ext_resource type="PackedScene" uid="uid://dfcw77qcicegi" path="res://scenes/Level Assets/mauer_lang_2.tscn" id="13_qx22h"]
 [ext_resource type="PackedScene" uid="uid://ddfxci5b6m7fj" path="res://scenes/building_blocks/wall_door_double_5x_3.tscn" id="13_yoe0n"]
+[ext_resource type="PackedScene" uid="uid://drm4uidd1ciwj" path="res://scenes/Level Assets/mauer_lang_4.tscn" id="15_y88h6"]
+[ext_resource type="PackedScene" uid="uid://ctlmq0ew5hrre" path="res://scenes/Level Assets/mauer_klein_7.tscn" id="16_0wrxb"]
 [ext_resource type="PackedScene" uid="uid://bjha5s3ac7402" path="res://assets/level/natur/mesh/Mauer/Mauer Klein 6.glb" id="16_n62m6"]
 [ext_resource type="PackedScene" uid="uid://buw5u0iohigy4" path="res://scenes/Level Assets/tree_small_1.tscn" id="17_bmb1w"]
+[ext_resource type="PackedScene" uid="uid://wa2hbs562k7v" path="res://scenes/Level Assets/mauer_klein_8.tscn" id="17_ifx5e"]
 [ext_resource type="PackedScene" uid="uid://di7t4w01a0wc1" path="res://scenes/simple_enemy/Draug/draugr_v_2.tscn" id="18_7q44m"]
 [ext_resource type="PackedScene" uid="uid://boc5gbm6gb7a2" path="res://scenes/Level Assets/archway_small.tscn" id="19_7q44m"]
 [ext_resource type="PackedScene" uid="uid://dkbgn77skmgbv" path="res://scenes/Level Assets/felsen_2.tscn" id="19_pwg1j"]
@@ -23,7 +29,6 @@
 [ext_resource type="PackedScene" uid="uid://by4wi6wr5a0l7" path="res://scenes/Level Assets/tree_small_bare_3.tscn" id="21_brsqh"]
 [ext_resource type="PackedScene" uid="uid://bcp1t41a4mj0b" path="res://assets/level/natur/mesh/Mauer/Mauer Klein 8.glb" id="23_nj1bw"]
 [ext_resource type="PackedScene" uid="uid://bt4ia1mmqj2o6" path="res://scenes/Level Assets/felsen_4.tscn" id="23_xrkrq"]
-[ext_resource type="PackedScene" uid="uid://bcwglcbco5637" path="res://assets/level/natur/mesh/Mauer/Mauer Klein 2.glb" id="24_2t8qs"]
 [ext_resource type="PackedScene" uid="uid://d4j6psum21my8" path="res://assets/level/natur/mesh/Archway Big Sumpfranken.glb" id="24_ursnl"]
 [ext_resource type="PackedScene" uid="uid://bhw33m8t178p5" path="res://scenes/Level Assets/archway_small_sumpfranken.tscn" id="24_xrkrq"]
 [ext_resource type="PackedScene" uid="uid://b3qk8bs3hoe2k" path="res://scenes/Level Assets/water_img_test.tscn" id="25_4knij"]
@@ -42,10 +47,14 @@
 [ext_resource type="PackedScene" uid="uid://bu8ew8k0ujdsh" path="res://assets/level/natur/mesh/Pillar/Pillar Big Detailed.glb" id="39_lsxau"]
 [ext_resource type="PackedScene" uid="uid://d3eny4y2b8kvf" path="res://assets/level/natur/mesh/Pillar/Pillar Small Detailed.glb" id="40_2xgn5"]
 [ext_resource type="PackedScene" uid="uid://bvkpau22gh8ek" path="res://assets/level/natur/mesh/Pillar/Pillar Broken.glb" id="41_m5n2h"]
+[ext_resource type="PackedScene" uid="uid://b5drgavh1x8fn" path="res://scenes/Level Assets/pillar_big.tscn" id="42_4060a"]
 [ext_resource type="PackedScene" uid="uid://cnyvi43awql0l" path="res://assets/level/natur/mesh/Pillar/Pillar Big.glb" id="42_ua5qv"]
 [ext_resource type="PackedScene" uid="uid://t2g706vcq3ix" path="res://assets/level/natur/mesh/Pillar/Pillar Small.glb" id="43_4060a"]
 [ext_resource type="PackedScene" uid="uid://caolh56stgjys" path="res://scenes/Level Assets/branch_2.tscn" id="45_m5n2h"]
 [ext_resource type="PackedScene" uid="uid://cyoj6hpnmgt8" path="res://scenes/Level Assets/branch_3.tscn" id="46_ua5qv"]
+[ext_resource type="PackedScene" uid="uid://dk2hb20ag6g1f" path="res://scenes/Level Assets/mauer_klein_1.tscn" id="51_kfgmi"]
+[ext_resource type="PackedScene" uid="uid://bgp04ncwm2tt6" path="res://scenes/Level Assets/mauer_klein_2.tscn" id="52_kb3u3"]
+[ext_resource type="PackedScene" uid="uid://cjklrjc3fnblb" path="res://scenes/Level Assets/mauer_klein_3.tscn" id="53_qx22h"]
 
 [sub_resource type="NavigationMesh" id="NavigationMesh_brsqh"]
 vertices = PackedVector3Array(212.53377, 2.75, -39.25, 212.53377, 2.75, -35.75, 216.28377, 2.75, -35.75, 216.28377, 2.75, -39.25, 211.78377, 0.5, -24.25, 211.78377, 0.5, -24, 212.53377, 0.5, -23.5, 212.53377, 0.5, -24.75, 217.78377, 0.5, -15.25, 241.03377, 0.5, -15.25, 241.53377, 0.5, -34, 241.03377, 0.5, -34.5, 217.78377, 0.5, -34.5, 212.53377, 0.5, -15.75, 217.28377, 0.5, -15.75, 217.28377, 0.5, -34, 212.53377, 0.5, -34, 241.03377, 0.5, -39.25, 217.78377, 0.5, -39.25, 241.53377, 0.5, -15.75, 246.28377, 0.5, -15.75, 246.28377, 0.5, -34, 217.78377, 0.5, -10.75, 241.03377, 0.5, -10.75, 242.53377, 2.75, -39.25, 242.53377, 2.75, -35.75, 246.28377, 2.75, -35.75, 246.28377, 2.75, -39.25, 187.53377, 0.5, -30.5, 188.03377, 0.5, -30.5, 188.53377, 0.5, -31.5, 187.53377, 0.5, -33.25, 190.53377, 0.5, -29.75, 191.03377, 0.5, -29.25, 192.28377, 0.5, -29.5, 190.53377, 0.5, -31, 195.03377, 0.5, -29.5, 196.53377, 0.5, -29.25, 196.78377, 0.5, -33.25, 190.03377, 0.5, -31.5, 192.78377, 0.5, -28.25, 194.53377, 0.5, -28.25, 196.78377, 0.5, -28, 200.03377, 0.5, -27.25, 200.53377, 0.5, -28, 201.28377, 0.5, -28, 201.28377, 0.5, -33.25, 190.03377, 0.5, -29.25, 190.78377, 0.5, -27.25, 188.53377, 0.5, -29.25, 187.53377, 0.5, -28.75, 188.78377, 0.5, -26.25, 187.03377, 0.5, -28.25, 187.53377, 0.5, -26.25, 189.28377, 0.5, -25.75, 189.28377, 0.5, -24, 190.78377, 0.5, -23.5, 191.78377, 0.5, -24.25, 191.78377, 0.5, -26.75, 182.78377, 0.5, -23.5, 187.03377, 0.5, -24, 187.03377, 0.5, -25.75, 187.53377, 0.5, -23.5, 182.53377, 0.5, -28.25, 112.53377, 0.5, -21.25, 112.53377, 0.5, -21, 113.28377, 0.5, -20.5, 131.78377, 0.5, -20.5, 132.53377, 0.5, -21, 132.53377, 0.5, -21.25, 131.78377, 0.5, -21.75, 113.28377, 0.5, -21.75, 113.03377, 0.5, -11.5, 131.78377, 0.5, -11.5, 131.78377, 0.5, -30.25, 113.03377, 0.5, -30.25, 101.78377, 0.5, -20.5, 102.53377, 0.5, -21, 102.53377, 0.5, -21.25, 101.78377, 0.5, -21.75, 93.03377, 0.5, -25.25, 93.03377, 0.5, -16, 88.03377, 0.5, -29.5, 88.03377, 0.5, -25.75, 92.53377, 0.5, -25.75, 101.78377, 0.5, -29.5, 90.78377, 0.5, -15.5, 90.78377, 0.5, -14.25, 92.53377, 0.5, -14.25, 92.53377, 0.5, -15.5, 93.03377, 0.5, -13.75, 101.78377, 0.5, -10.75, 93.03377, 0.5, -10.75, 201.53377, 0.5, -24, 202.03377, 0.5, -24, 202.03377, 0.5, -24.25, 200.03377, 0.5, -25.75, 192.78377, 0.5, -27.25, 195.03377, 0.5, -27.25, 193.03377, 0.5, -23.75, 193.03377, 0.5, -22.75, 194.78377, 0.5, -22.5, 196.28377, 0.5, -22.75, 196.28377, 0.5, -27.25, 200.03377, 0.5, -22.25, 201.03377, 0.5, -22.75, 196.78377, 0.5, -22.25, 142.28377, 0.5, -21.25, 142.28377, 0.5, -21, 143.28377, 0.5, -20.5, 143.28377, 0.5, -21.75, 146.28377, 0.5, -17.75, 142.53377, 0.5, -27.25, 142.53377, 0.5, -24.5, 143.28377, 0.5, -24, 146.28377, 0.5, -27.25, 146.78377, 0.5, -13.75, 147.03377, 0.5, -17.25, 143.28377, 0.5, -18.25, 142.53377, 0.5, -17.75, 142.53377, 0.5, -13.75, 171.03377, 0.5, -20.5, 172.03377, 0.5, -21, 172.03377, 0.5, -21.25, 171.03377, 0.5, -21.75, 162.53377, 0.5, -27.25, 162.03377, 0.5, -12.25, 160.03377, 0.5, -12.25, 160.03377, 0.5, -8.75, 162.53377, 0.5, -12.75, 171.28377, 0.5, -8.75, 171.28377, 0.5, -27.25, 203.03377, 0.5, -24.75, 203.03377, 0.5, -23.5, 210.78377, 0.5, -23.5, 210.78377, 0.5, -24.75, 202.78377, 0.5, -22.25, 210.78377, 0.5, -22.25, 210.78377, 0.5, -26, 202.78377, 0.5, -26, 182.53377, 0.5, -14.75, 184.03377, 0.5, -14.75, 183.53377, 0.5, -15.25, 182.78377, 0.5, -21.75, 181.78377, 0.5, -21.25, 181.78377, 0.5, -21, 182.78377, 0.5, -20.5, 183.53377, 0.5, -16.5, 184.03377, 0.5, -17, 188.78377, 0.5, -23.5, 191.03377, 0.5, -22, 185.53377, 0.5, -17, 187.53377, 0.5, -18.75, 188.03377, 0.5, -20.25, 189.53377, 0.5, -20.25, 133.53377, 0.5, -21.75, 133.53377, 0.5, -20.5, 141.28377, 0.5, -20.5, 141.28377, 0.5, -21.75, 133.53377, 0.5, -19.25, 141.53377, 0.5, -19.25, 133.53377, 0.5, -23, 141.53377, 0.5, -23, 173.03377, 0.5, -21.75, 173.03377, 0.5, -20.5, 180.78377, 0.5, -20.5, 180.78377, 0.5, -21.75, 173.03377, 0.5, -19.25, 180.78377, 0.5, -19.25, 173.03377, 0.5, -23, 180.78377, 0.5, -23, 103.53377, 0.5, -21.75, 103.53377, 0.5, -20.5, 111.53377, 0.5, -20.5, 111.53377, 0.5, -21.75, 111.53377, 0.5, -22.75, 103.53377, 0.5, -22.75, 103.53377, 0.5, -19, 111.53377, 0.5, -19, 195.78377, 0.5, -19.75, 195.78377, 0.5, -20.25, 194.53377, 0.5, -20.75, 191.78377, 0.5, -19.75, 192.53377, 0.5, -21.75, 190.28377, 0.5, -19.75, 191.28377, 0.5, -19.25, 190.28377, 0.5, -18.5, 186.28377, 0.5, -16.5, 188.03377, 0.5, -18, 189.78377, 0.5, -18, 191.28377, 0.5, -14.75, 186.28377, 0.5, -15.25, 185.78377, 0.5, -14.75, 197.03377, 0.5, -19.75, 196.78377, 0.5, -20.75, 201.28377, 0.5, -20, 200.03377, 0.5, -20.5, 197.53377, 0.5, -19.25, 197.53377, 0.5, -14.75, 201.28377, 0.5, -14.75, 87.28377, 0.5, -14.25, 87.28377, 0.5, -15.5, 86.78377, 0.5, -16, 86.78377, 0.5, -20.5, 78.03377, 0.5, -20.5, 86.78377, 0.5, -13.75, 78.03377, 0.5, -11, 82.28377, 0.5, -6.75, 86.78377, 0.5, -6.75, 147.53377, 0.5, -13.25, 156.28377, 0.5, -12.75, 156.28377, 0.5, -17.25, 156.78377, 0.5, -12.25, 147.53377, 0.5, -8.75, 53.03377, 0.5, -9, 61.78377, 0.5, -8.75, 61.78377, 0.5, -15.5, 53.03377, 0.5, -15.5, 212.53377, 2.75, -14.25, 212.53377, 2.75, -10.75, 216.28377, 2.75, -10.75, 216.28377, 2.75, -14.25, 242.53377, 2.75, -14.25, 242.53377, 2.75, -10.75, 246.28377, 2.75, -10.75, 246.28377, 2.75, -14.25, 72.28377, 0.5, -5, 72.28377, 0.5, -4.75, 73.28377, 0.5, -4.25, 73.28377, 0.5, -5.5, 77.53377, 0.5, -10.5, 81.78377, 0.5, -1, 81.78377, 0.5, -6.25, 86.78377, 0.5, 3.25, 86.78377, 0.5, -0.5, 82.28377, 0.5, -0.5, 73.03377, 0.5, 3.25, 73.03377, 0.5, -10.5, 16.783772, 0.5, 0.5, 17.783772, 0.5, 0, 17.783772, 0.5, -0.25, 16.783772, 0.5, -0.75, -1.2162285, 0.5, -9.25, -1.2162285, 0.5, 8.75, 17.033772, 0.5, -9.25, 17.033772, 0.5, 8.75, 61.78377, 0.5, -4.25, 62.53377, 0.5, -4.75, 62.53377, 0.5, -5, 61.78377, 0.5, -5.5, 53.03377, 0.5, -7.5, 50.78377, 0.5, -7, 50.78377, 0.5, -3.25, 52.53377, 0.5, -3.25, 52.53377, 0.5, -7, 53.03377, 0.5, -2.75, 53.03377, 0.5, -1.25, 61.78377, 0.5, -1.5, 28.283772, 0.5, -0.75, 27.283772, 0.5, -0.25, 27.283772, 0.5, 0, 28.283772, 0.5, 0.5, 36.78377, 0.5, 2.5, 36.78377, 0.5, -7, 28.033772, 0.5, -7, 38.53377, 0.5, 6.75, 38.78377, 0.5, 3, 37.28377, 0.5, 3, 28.033772, 0.5, 6.75, 43.03377, 0.5, -1.5, 46.78377, 0.5, -1.25, 46.78377, 0.5, -2.75, 47.28377, 0.5, -3.25, 43.03377, 0.5, -7, 63.53377, 0.5, -5.5, 63.53377, 0.5, -4.25, 71.28377, 0.5, -4.25, 71.28377, 0.5, -5.5, 63.53377, 0.5, -3, 71.53377, 0.5, -3, 63.53377, 0.5, -6.75, 71.53377, 0.5, -6.75, 18.783772, 0.5, -0.75, 18.783772, 0.5, 0.5, 26.283772, 0.5, 0.5, 26.283772, 0.5, -0.75, 26.283772, 0.5, -1.75, 18.783772, 0.5, -1.75, 18.783772, 0.5, 1.75, 26.283772, 0.5, 1.75, 43.03377, 0.5, 2.5, 46.78377, 0.5, 6.75, 42.53377, 0.5, 3, 53.03377, 0.5, 3.25, 61.78377, 0.5, 3.25)
@@ -73,43 +82,46 @@ spawn_entity_at_start = true
 [node name="Bodenplatte Eben" parent="room_1" unique_id=872008958 groups=["geometry"] instance=ExtResource("26_ursnl")]
 transform = Transform3D(2.3360853, 0, 1.8582062, 0, 2.985, 0, -1.8582062, 0, 2.3360853, 0.48879242, -0.25851202, 2.8792858)
 
-[node name="Mauern" type="Node" parent="room_1" unique_id=1003490764]
+[node name="mauernCol" type="Node" parent="room_1" unique_id=729974881]
 
-[node name="Mauer Mini2" parent="room_1/Mauern" unique_id=1625408551 instance=ExtResource("20_67bsf")]
-transform = Transform3D(-0.0077109085, 0, -0.2999009, 0, 0.3, 0, 0.2999009, 0, -0.0077109085, 18.567837, 0.045313895, 2.5508564)
+[node name="Mauer Klein 7" parent="room_1/mauernCol" unique_id=656576658 instance=ExtResource("51_kfgmi")]
+transform = Transform3D(0.2599901, 0, 0.002268899, 0, 0.26, 0, -0.002268899, 0, 0.2599901, 5.70839, 0.104878664, -10.225335)
 
-[node name="Mauer Mini" parent="room_1/Mauern" unique_id=1764874507 instance=ExtResource("20_67bsf")]
-transform = Transform3D(-0.25485173, 0, 0.008694475, 0, 0.255, 0, -0.008694475, 0, -0.25485173, -0.12014818, 0.045313895, 9.024752)
+[node name="Mauer Klein 6" parent="room_1/mauernCol" unique_id=883640790 instance=ExtResource("51_kfgmi")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 3.7728524, 0.06395888, 9.056736)
 
-[node name="Mauer Klein 10" parent="room_1/Mauern" unique_id=564607366 instance=ExtResource("16_n62m6")]
-transform = Transform3D(-0.19319767, 0, -0.14238912, 0, 0.24, 0, 0.14238912, 0, -0.19319767, 21.319, 0.133, -10.96)
+[node name="Mauer Lang 9" parent="room_1/mauernCol" unique_id=862745733 instance=ExtResource("13_qx22h")]
+transform = Transform3D(0.17097211, 0, -0.13845049, 0, 0.22, 0, 0.13845049, 0, 0.17097211, 12.874765, 0.24466419, -4.9414096)
 
-[node name="Mauer Lang 5" parent="room_1/Mauern" unique_id=1567892466 instance=ExtResource("9_4knij")]
-transform = Transform3D(0.0026633348, 0, -0.22498424, 0, 0.225, 0, 0.22498424, 0, 0.0026633348, -1.4632862, 0.0953964, 8.027306)
+[node name="Mauer Lang 3" parent="room_1/mauernCol" unique_id=1609868928 instance=ExtResource("13_qx22h")]
+transform = Transform3D(-0.2199665, 0, 0.0038395268, 0, 0.22, 0, -0.0038395268, 0, -0.2199665, 7.896159, 0.24466419, 8.95258)
 
-[node name="Mauer Klein 6" parent="room_1/Mauern" unique_id=1685906934 instance=ExtResource("16_n62m6")]
-transform = Transform3D(0.040092614, 0, 0.30739647, 0, 0.31, 0, -0.30739647, 0, 0.040092614, 18.707777, -0.06781888, 3.789908)
+[node name="Mauer Lang 8" parent="room_1/mauernCol" unique_id=591869105 instance=ExtResource("28_8lt86")]
+transform = Transform3D(0.0019634762, 0, 0.22499143, 0, 0.225, 0, -0.22499143, 0, 0.0019634762, -1.3411604, 0.23070192, -8.816127)
 
-[node name="Mauer Lang 4" parent="room_1/Mauern" unique_id=117364820 instance=ExtResource("3_7q44m")]
-transform = Transform3D(-0.21, 0, -3.1709117e-08, 0, 0.21, 0, 3.1709117e-08, 0, -0.21, 8.802703, 0.06916916, 9.069489)
+[node name="Mauer Lang 7" parent="room_1/mauernCol" unique_id=909821882 instance=ExtResource("28_8lt86")]
+transform = Transform3D(-1.070929e-08, 0, 0.245, 0, 0.245, 0, -0.245, 0, -1.070929e-08, -1.4650984, 0.2194891, -0.06617451)
 
-[node name="Mauer Klein 13" parent="room_1/Mauern" unique_id=554589080 instance=ExtResource("4_v6k4g")]
-transform = Transform3D(0.245, 0, 0, 0, 0.245, 0, 0, 0, 0.245, 4.531451, 0.0814749, 9.098697)
+[node name="Mauer Mini" parent="room_1/mauernCol" unique_id=1764874507 instance=ExtResource("20_67bsf")]
+transform = Transform3D(-0.30482265, 0, 0.0103992745, 0, 0.305, 0, -0.0103992745, 0, -0.30482265, -0.4033109, 0.045313895, 8.93878)
 
-[node name="Mauer Klein 8" parent="room_1/Mauern" unique_id=1532557046 instance=ExtResource("5_brsqh")]
-transform = Transform3D(0.22, 0, 0, 0, 0.22, 0, 0, 0, 0.22, 7.810155, 0.1101675, 9.213064)
+[node name="Mauer Mini5" parent="room_1/mauernCol" unique_id=1208638370 instance=ExtResource("20_67bsf")]
+transform = Transform3D(-8.742278e-09, 0, -0.2, 0, 0.2, 0, 0.2, 0, -8.742278e-09, -1.3480453, 0.1727891, -9.660864)
 
-[node name="Mauer Klein 12" parent="room_1/Mauern" unique_id=1536294809 instance=ExtResource("4_v6k4g")]
-transform = Transform3D(0.245, 0, 0, 0, 0.245, 0, 0, 0, 0.245, 5.1696005, 0.0814749, -10)
+[node name="Mauer Mini4" parent="room_1/mauernCol" unique_id=463141949 instance=ExtResource("20_67bsf")]
+transform = Transform3D(-0.008375871, 0, -0.2398538, 0, 0.24, 0, 0.2398538, 0, -0.008375871, 18.477625, 0.1727891, 2.434532)
 
-[node name="Mauer Lang 2" parent="room_1/Mauern" unique_id=1679680510 instance=ExtResource("3_7q44m")]
-transform = Transform3D(0.21063283, 0, -0.1524264, 0, 0.26, 0, 0.1524264, 0, 0.21063283, 14.643593, 0.114380956, -3.6825085)
+[node name="Mauer Mini6" parent="room_1/mauernCol" unique_id=1276429750 instance=ExtResource("20_67bsf")]
+transform = Transform3D(-0.19483438, 0, 0.22812183, 0, 0.3, 0, -0.22812183, 0, -0.19483438, 13.897966, 0.1727891, -4.144966)
 
-[node name="Mauer Lang 3" parent="room_1/Mauern" unique_id=869075964 instance=ExtResource("9_4knij")]
-transform = Transform3D(-5.624791e-05, 0, 0.25, 0, 0.25, 0, -0.25, 0, -5.624791e-05, -1.3581111, 0.101189494, -10.081533)
+[node name="Mauer Klein 10" parent="room_1/mauernCol" unique_id=947069505 instance=ExtResource("12_m5kv3")]
+transform = Transform3D(0.06445261, 0, 0.30322576, 0, 0.31, 0, -0.30322576, 0, 0.06445261, 18.406046, 0, 3.5295744)
 
-[node name="Mauer Klein 7" parent="room_1/Mauern" unique_id=1709541113 instance=ExtResource("5_brsqh")]
-transform = Transform3D(0.19, 0, 0, 0, 0.19, 0, 0, 0, 0.19, 0.98283815, 0.1101675, -10.038076)
+[node name="Mauer Klein 13" parent="room_1/mauernCol" unique_id=1298843417 instance=ExtResource("16_0wrxb")]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 1.5377918, 0.2445674, -10.154045)
+
+[node name="Mauer Klein 12" parent="room_1/mauernCol" unique_id=898235822 instance=ExtResource("16_0wrxb")]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 7.0306087, 0.15081286, 9.205609)
 
 [node name="Hindernisse" type="Node" parent="room_1" unique_id=1107302555]
 
@@ -123,7 +135,7 @@ transform = Transform3D(0.40628028, 0, 0.42090535, 0, 0.585, 0, -0.42090535, 0, 
 transform = Transform3D(0.14864662, 0, -0.3333605, 0, 0.36499995, 0, 0.3333605, 0, 0.14864662, 7.941264, 0.11964601, -2.911806)
 
 [node name="Tree Small Bare 5" parent="room_1/Hindernisse" unique_id=694756611 instance=ExtResource("21_brsqh")]
-transform = Transform3D(0.6706182, 0, -0.112566166, 0, 0.67999995, 0, 0.112566166, 0, 0.6706182, 5.824717, 0.28086185, -8.486231)
+transform = Transform3D(0.6706182, 0, -0.112566166, 0, 0.67999995, 0, 0.112566166, 0, 0.6706182, 6.1877694, 0.28086185, -9.13703)
 
 [node name="Tree Small Bare 3" parent="room_1/Hindernisse" unique_id=1647713563 instance=ExtResource("21_brsqh")]
 transform = Transform3D(0.12556782, 0, -0.47363782, 0, 0.49, 0, 0.47363782, 0, 0.12556782, -0.63062716, 0.28086138, 7.8812466)
@@ -144,7 +156,7 @@ transform = Transform3D(0.23160921, 0, -0.33831522, 0, 0.41000003, 0, 0.33831522
 transform = Transform3D(0.6953467, 0, -0.7186745, 0, 1, 0, 0.7186745, 0, 0.6953467, 15.708031, 0.14804745, 7.711754)
 
 [node name="Tree Big 1" parent="room_1/Hindernisse" unique_id=1053644399 instance=ExtResource("8_xrkrq")]
-transform = Transform3D(0.35223538, 0, -0.24663791, 0, 0.43, 0, 0.24663791, 0, 0.35223538, 12.928176, 0, -6.9336042)
+transform = Transform3D(0.35223538, 0, -0.24663791, 0, 0.43, 0, 0.24663791, 0, 0.35223538, 11.347641, 0, -7.8223267)
 
 [node name="Felsen 2" parent="room_1/Hindernisse" unique_id=1538698937 instance=ExtResource("19_pwg1j")]
 transform = Transform3D(0.09587064, 0, -0.12809691, 0, 0.16, 0, 0.12809691, 0, 0.09587064, 1.5543246, -0.5043963, -5.06386)
@@ -159,7 +171,7 @@ transform = Transform3D(0.2655031, 0, -0.37564358, 0, 0.46, 0, 0.37564358, 0, 0.
 transform = Transform3D(0.9891277, 0, 0.0024488866, 0, 0.98913026, 0, -0.0024488866, 0, 0.9891277, 1.3446636, 1.342485, 0.28590965)
 
 [node name="Archway Small Platte" parent="room_1" unique_id=239526695 instance=ExtResource("20_v6k4g")]
-transform = Transform3D(-0.36656368, -0.094535336, 0.5283881, -0.1387995, 0.6347725, 0.01727813, -0.51852244, -0.10308689, -0.37816322, 16.074543, 0.2714063, -2.6058087)
+transform = Transform3D(-0.36656368, -0.094535336, 0.5283881, -0.1387995, 0.6347725, 0.01727813, -0.51852244, -0.10308689, -0.37816322, 15.44997, 0.2714063, -2.390228)
 
 [node name="Archway Small2" parent="room_1" unique_id=1602595261 instance=ExtResource("19_7q44m")]
 transform = Transform3D(0.30013394, 0, -0.42464057, 0, 0.52, 0, 0.42464057, 0, 0.30013394, 24.854528, 0.13613558, -4.75331)
@@ -186,13 +198,13 @@ spawn_entity_at_start = true
 [node name="Hindernisse" type="Node" parent="room_2" unique_id=930088813]
 
 [node name="Felsen 3" parent="room_2/Hindernisse" unique_id=877993307 instance=ExtResource("38_cki56")]
-transform = Transform3D(0.125707, 0, 0.84570843, 0, 0.855, 0, -0.84570843, 0, 0.125707, 38.622105, 0.20037733, -30.39509)
+transform = Transform3D(0.125707, 0, 0.84570843, 0, 0.855, 0, -0.84570843, 0, 0.125707, 38.208427, 0.20037733, -30.08843)
 
 [node name="Felsen 2" parent="room_2/Hindernisse" unique_id=15994290 instance=ExtResource("19_pwg1j")]
 transform = Transform3D(0.125, 0, 0, 0, 0.125, 0, 0, 0, 0.125, 30.637276, 0, -3.480914)
 
 [node name="Felsen 4" parent="room_2/Hindernisse" unique_id=464917893 instance=ExtResource("19_pwg1j")]
-transform = Transform3D(0.11630787, 0, 0.1438662, 0, 0.185, 0, -0.1438662, 0, 0.11630787, 43.41127, 0, -12.9041195)
+transform = Transform3D(0.11630787, 0, 0.1438662, 0, 0.185, 0, -0.1438662, 0, 0.11630787, 43.75123, 0, -11.958952)
 
 [node name="Tree Small 2" parent="room_2/Hindernisse" unique_id=941109283 instance=ExtResource("36_qqaey")]
 transform = Transform3D(0.45886835, 0, -0.2338051, 0, 0.515, 0, 0.2338051, 0, 0.45886835, 32, 0, -4)
@@ -222,7 +234,7 @@ transform = Transform3D(0.8660254, 0, 0.49999994, 0, 1, 0, -0.49999994, 0, 0.866
 transform = Transform3D(-0.23674071, 0, 0.20013455, 0, 0.30999997, 0, -0.20013455, 0, -0.23674071, 25.456083, 0.1461088, -11.191359)
 
 [node name="Branch 4" parent="room_2/Hindernisse" unique_id=348373044 instance=ExtResource("20_brsqh")]
-transform = Transform3D(0.23815265, 0, 0.19845223, 0, 0.31, 0, -0.19845223, 0, 0.23815265, 43.12617, 0.1461088, -10.630217)
+transform = Transform3D(0.23815265, 0, 0.19845223, 0, 0.31, 0, -0.19845223, 0, 0.23815265, 93.86655, 0.1461088, -32.09469)
 
 [node name="Tree Big Bare 1" parent="room_2/Hindernisse" unique_id=1186194417 instance=ExtResource("31_n62m6")]
 transform = Transform3D(0.46736076, 0, 0.12961061, 0, 0.485, 0, -0.12961061, 0, 0.46736076, 43.23, 0, -36.64)
@@ -234,51 +246,57 @@ transform = Transform3D(0.31630734, 0, -0.16116664, 0, 0.35500002, 0, 0.16116664
 transform = Transform3D(0.77, 0, 0, 0, 0.77, 0, 0, 0, 0.77, 40.605, 0, -34.8)
 
 [node name="Pflanze Markise Test2" parent="room_2/Hindernisse" unique_id=337964435 instance=ExtResource("33_bmb1w")]
-transform = Transform3D(-0.3676955, 0, -0.3676955, 0, 0.52, 0, 0.3676955, 0, -0.3676955, 34.605, 0, -19.8)
+transform = Transform3D(-0.3676955, 0, -0.3676955, 0, 0.52, 0, 0.3676955, 0, -0.3676955, 34.859715, 0, -19.50892)
 
 [node name="Pflanze Markise Test3" parent="room_2/Hindernisse" unique_id=1146060309 instance=ExtResource("33_bmb1w")]
-transform = Transform3D(0.3369471, 0, -0.21556123, 0, 0.4, 0, 0.21556123, 0, 0.3369471, 41.622665, 0, -14.036235)
+transform = Transform3D(0.3369471, 0, -0.21556123, 0, 0.4, 0, 0.21556123, 0, 0.3369471, 42.34614, 0, -13.67603)
 
 [node name="Tree Big Bare 2" parent="room_2/Hindernisse" unique_id=1074051872 instance=ExtResource("31_n62m6")]
 transform = Transform3D(0.5771071, 0, -0.1226679, 0, 0.59, 0, 0.1226679, 0, 0.5771071, 29.560186, 0.22220358, -13.313352)
 
-[node name="mauern" type="Node" parent="room_2" unique_id=1172293983]
+[node name="MauernCol" type="Node" parent="room_2" unique_id=742485683]
 
-[node name="Mauer Lang 7" parent="room_2/mauern" unique_id=846066594 instance=ExtResource("9_4knij")]
-transform = Transform3D(-0.1827188, 0, -0.13129678, 0, 0.225, 0, 0.13129678, 0, -0.1827188, 36.312, 0.095, -33.253)
+[node name="Mauer Klein 6" parent="room_2/MauernCol" unique_id=574268030 instance=ExtResource("51_kfgmi")]
+transform = Transform3D(-0.1477574, 0, 0.23193264, 0, 0.275, 0, -0.23193264, 0, -0.1477574, 21.085932, 0.34430647, -9.996096)
 
-[node name="Mauer Klein 9" parent="room_2/mauern" unique_id=1633989825 instance=ExtResource("5_brsqh")]
-transform = Transform3D(-0.130861, 0, 0.17684852, 0, 0.22, 0, -0.17684852, 0, -0.130861, 36.682373, 0.1101675, -32.95474)
+[node name="Mauer Klein 7" parent="room_2/MauernCol" unique_id=975358716 instance=ExtResource("51_kfgmi")]
+transform = Transform3D(-0.22388177, 0, -0.15969329, 0, 0.275, 0, 0.15969329, 0, -0.22388177, 25.644375, -0.015301704, -14.167338)
 
-[node name="Mauer Klein 8" parent="room_2/mauern" unique_id=95924329 instance=ExtResource("23_nj1bw")]
-transform = Transform3D(0.17753543, 0, -0.23559748, 0, 0.295, 0, 0.23559748, 0, 0.17753543, 54, 0, -24)
+[node name="Mauer Klein 16" parent="room_2/MauernCol" unique_id=1527130397 instance=ExtResource("53_qx22h")]
+transform = Transform3D(0.215, 0, 0, 0, 0.215, 0, 0, 0, 0.215, 47.956356, 0.34430742, -33.0739)
 
-[node name="Mauer Klein 7" parent="room_2/mauern" unique_id=1129285434 instance=ExtResource("16_n62m6")]
-transform = Transform3D(-0.25383696, 0, 0.056274325, 0, 0.26, 0, -0.056274325, 0, -0.25383696, 26.84, -0.17, -2.58)
+[node name="Mauer Lang 6" parent="room_2/MauernCol" unique_id=1287292565 instance=ExtResource("28_8lt86")]
+transform = Transform3D(-0.17453775, 0, -0.1339275, 0, 0.22, 0, 0.1339275, 0, -0.17453775, 47.780544, 0.124120474, -17.786007)
 
-[node name="Mauer Klein 6" parent="room_2/mauern" unique_id=1254361229 instance=ExtResource("16_n62m6")]
-transform = Transform3D(0.37287605, 0, 0.28611788, 0, 0.47, 0, -0.28611788, 0, 0.37287605, 40.605, 0.09, -26.355)
+[node name="Mauer Lang 7" parent="room_2/MauernCol" unique_id=1384566377 instance=ExtResource("15_y88h6")]
+transform = Transform3D(0.17910542, 0, 0.12775464, 0, 0.22, 0, -0.12775464, 0, 0.17910542, 43.038876, 0.18107176, -37.613914)
 
-[node name="Mauer Klein 22" parent="room_2/mauern" unique_id=309661204 instance=ExtResource("24_2t8qs")]
-transform = Transform3D(0.16740943, 0, -0.21817215, 0, 0.275, 0, 0.21817215, 0, 0.16740943, 48.34, 0.14, -31.75)
+[node name="Mauer Mini5" parent="room_2/MauernCol" unique_id=1757236647 instance=ExtResource("20_67bsf")]
+transform = Transform3D(0.18408203, 0, -0.267841, 0, 0.325, 0, 0.267841, 0, 0.18408203, 51.902927, 0.1727891, -26.740149)
 
-[node name="Mauer Lang 6" parent="room_2/mauern" unique_id=1102071192 instance=ExtResource("9_4knij")]
-transform = Transform3D(0.20225425, 0, 0.14694631, 0, 0.25, 0, -0.14694631, 0, 0.20225425, 54.64189, 0.101189494, -23.081533)
+[node name="Mauer Klein 14" parent="room_2/MauernCol" unique_id=26872189 instance=ExtResource("10_lajwx")]
+transform = Transform3D(0.31546104, 0, 0.23771693, 0, 0.395, 0, -0.23771693, 0, 0.31546104, 41.044563, 0.16394377, -25.050634)
 
-[node name="Mauer Lang 3" parent="room_2/mauern" unique_id=813941983 instance=ExtResource("28_8lt86")]
-transform = Transform3D(0.25912866, 0, 0.18775603, 0, 0.32, 0, -0.18775603, 0, 0.25912866, 40.334, -0.161, -8.712)
+[node name="Mauer Klein 18" parent="room_2/MauernCol" unique_id=1511767406 instance=ExtResource("10_lajwx")]
+transform = Transform3D(0.28750882, 0, 0.2166534, 0, 0.36, 0, -0.2166534, 0, 0.28750882, 37.170506, 0.16394377, -22.336231)
 
-[node name="Mauer Klein 13" parent="room_2/mauern" unique_id=1703161602 instance=ExtResource("4_v6k4g")]
-transform = Transform3D(-0.12250002, 0, 0.21217622, 0, 0.24500003, 0, -0.21217622, 0, -0.12250002, 21.531452, 0.08147478, -9.901302)
+[node name="Mauer Mini4" parent="room_2/MauernCol" unique_id=1518372291 instance=ExtResource("20_67bsf")]
+transform = Transform3D(0.15576172, 0, -0.22663471, 0, 0.275, 0, 0.22663471, 0, 0.15576172, 40.4532, 0.16663301, -26.501574)
 
-[node name="Mauer Klein 14" parent="room_2/mauern" unique_id=1979173740 instance=ExtResource("4_v6k4g")]
-transform = Transform3D(-0.19694494, 0, -0.14573163, 0, 0.24500006, 0, 0.14573163, 0, -0.19694494, 24.776, 0.206, -13.436)
+[node name="Mauer Klein 9" parent="room_2/MauernCol" unique_id=612985606 instance=ExtResource("12_m5kv3")]
+transform = Transform3D(0.2198112, 0, 0.15678981, 0, 0.27, 0, -0.15678981, 0, 0.2198112, 43.447212, -0.053548098, -10.630727)
 
-[node name="Mauer Mini" parent="room_2/mauern" unique_id=1324843107 instance=ExtResource("20_67bsf")]
-transform = Transform3D(0.33143374, 0, 0.2497532, 0, 0.415, 0, -0.2497532, 0, 0.33143374, 34.06, 0, -21.43)
+[node name="Mauer Klein 12" parent="room_2/MauernCol" unique_id=1056993609 instance=ExtResource("12_m5kv3")]
+transform = Transform3D(0.29221886, 0, -0.10348013, 0, 0.31, 0, 0.10348013, 0, 0.29221886, 30.408947, -0.19641304, -1.1698657)
 
-[node name="Mauer Mini2" parent="room_2/mauern" unique_id=1355784754 instance=ExtResource("20_67bsf")]
-transform = Transform3D(-0.16549915, 0, 0.21962476, 0, 0.275, 0, -0.21962476, 0, -0.16549915, 51.785, 0, -27.325)
+[node name="Mauer Klein 13" parent="room_2/MauernCol" unique_id=1934866198 instance=ExtResource("12_m5kv3")]
+transform = Transform3D(-0.2507953, 0, -0.18221341, 0, 0.31, 0, 0.18221341, 0, -0.2507953, 21.349758, -0.19641304, -10.7234)
+
+[node name="Mauer Klein 17" parent="room_2/MauernCol" unique_id=1272528399 instance=ExtResource("16_0wrxb")]
+transform = Transform3D(-0.14870568, 0, 0.20096423, 0, 0.25, 0, -0.20096423, 0, -0.14870568, 35.502823, 0.1095742, -31.533815)
+
+[node name="Mauer Klein 15" parent="room_2/MauernCol" unique_id=1066938982 instance=ExtResource("17_ifx5e")]
+transform = Transform3D(0.16164094, 0, -0.22247969, 0, 0.275, 0, 0.22247969, 0, 0.16164094, 54.292755, 0.16690254, -23.312922)
 
 [node name="Archway Small2" parent="room_2" unique_id=1790029513 instance=ExtResource("19_7q44m")]
 transform = Transform3D(0.29147625, 0, -0.4123913, 0, 0.505, 0, 0.4123913, 0, 0.29147625, 50.029, 0.136, -29.776)
@@ -312,48 +330,128 @@ entity = Array[PackedScene]([ExtResource("18_7q44m")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
 
-[node name="Water Img Test4" parent="room_2" unique_id=813090456 instance=ExtResource("25_4knij")]
-transform = Transform3D(1.1472743, -0.8867142, -3.875951e-08, 0, -6.338151e-08, 1.45, -0.8867142, -1.1472743, -5.014895e-08, 51.382828, 0.38063002, -36.910454)
-
 [node name="Bodenplatte Eben" parent="room_2" unique_id=1418333093 groups=["geometry"] instance=ExtResource("26_ursnl")]
 transform = Transform3D(2.3360853, 0, 1.8582062, 0, 2.985, 0, -1.8582062, 0, 2.3360853, 37.488792, -0.25851202, -27.120714)
 
+[node name="Water Img Test4" parent="room_2" unique_id=813090456 instance=ExtResource("25_4knij")]
+transform = Transform3D(1.1472743, -0.8867142, -3.875951e-08, 0, -6.338151e-08, 1.45, -0.8867142, -1.1472743, -5.014895e-08, 51.382828, 0.38063002, -36.910454)
+
 [node name="Water Img Test3" parent="room_2" unique_id=1255013885 instance=ExtResource("25_4knij")]
-transform = Transform3D(1.2263966, -0.94786686, -4.143258e-08, 0, -6.775265e-08, 1.55, -0.94786686, -1.2263966, -5.3607497e-08, 57.382828, 0.38063002, -28.910454)
+transform = Transform3D(1.2263966, -0.94786686, -4.143258e-08, 0, -6.775265e-08, 1.55, -0.94786686, -1.2263966, -5.3607497e-08, 57.382828, 0.17417777, -28.910454)
 
 [node name="Water Img Test5" parent="room_2" unique_id=993053570 instance=ExtResource("25_4knij")]
 transform = Transform3D(0.7918533, 1.0623528, 4.6436913e-08, 0, -5.7917592e-08, 1.325, 1.0623528, -0.7918533, -3.461301e-08, 44.382828, 0.38063002, -16.910454)
 
 [node name="Water Img Test6" parent="room_2" unique_id=2111575499 instance=ExtResource("25_4knij")]
-transform = Transform3D(0.7918533, 1.0623528, 4.6436913e-08, 0, -5.7917592e-08, 1.325, 1.0623528, -0.7918533, -3.461301e-08, 33.608, 0.381, -14.695)
+transform = Transform3D(0.7918533, 1.0623528, 4.6436913e-08, 0, -5.7917592e-08, 1.325, 1.0623528, -0.7918533, -3.461301e-08, 33.608, 0.1836333, -14.695)
 
 [node name="room_3" type="Node" parent="." unique_id=571959094]
 
-[node name="mauer" type="Node" parent="room_3" unique_id=1902652673]
+[node name="MauernColOG" type="Node" parent="room_3" unique_id=1182759666]
 
-[node name="Mauer Klein 13" parent="room_3/mauer" unique_id=1209212564 instance=ExtResource("16_n62m6")]
-transform = Transform3D(-0.20764524, 0, -0.15647192, 0, 0.26, 0, 0.15647192, 0, -0.20764524, 55.12607, 0.11490591, -41.478138)
+[node name="Mauer Klein 1" parent="room_3/MauernColOG" unique_id=4972396 instance=ExtResource("51_kfgmi")]
+transform = Transform3D(0.215, 0, 0, 0, 0.215, 0, 0, 0, 0.215, 79.99261, 0.34430647, -3.9825153)
 
-[node name="Mauer Lang 7" parent="room_3/mauer" unique_id=933372449 instance=ExtResource("9_4knij")]
-transform = Transform3D(-0.18156607, 0, -0.13288626, 0, 0.225, 0, 0.13288626, 0, -0.18156607, 71.96469, 0.0953964, -69.06566)
+[node name="Mauer Klein 2" parent="room_3/MauernColOG" unique_id=800622328 instance=ExtResource("52_kb3u3")]
+transform = Transform3D(0.215, 0, 0, 0, 0.215, 0, 0, 0, 0.215, 94.89276, 0.17481947, -6.5544434)
 
-[node name="Mauer Lang 4" parent="room_3/mauer" unique_id=414631293 instance=ExtResource("28_8lt86")]
-transform = Transform3D(0.24903779, 0, 0.20094818, 0, 0.32, 0, -0.20094818, 0, 0.24903779, 74.42641, -0.161, -37.786148)
+[node name="Mauer Klein 3" parent="room_3/MauernColOG" unique_id=366547336 instance=ExtResource("53_qx22h")]
+transform = Transform3D(0.215, 0, 0, 0, 0.215, 0, 0, 0, 0.215, 91.25638, 0.34430742, -6.044668)
 
-[node name="Mauer Klein 11" parent="room_3/mauer" unique_id=483536834 instance=ExtResource("23_nj1bw")]
-transform = Transform3D(0.17753543, 0, -0.23559748, 0, 0.295, 0, 0.23559748, 0, 0.17753543, 74.54027, 0, -39.064625)
+[node name="Mauer Lang 2" parent="room_3/MauernColOG" unique_id=1912598132 instance=ExtResource("13_qx22h")]
+transform = Transform3D(0.22, 0, 0, 0, 0.22, 0, 0, 0, 0.22, 83.057304, 0.24466419, -2.185402)
 
-[node name="Mauer Mini3" parent="room_3/mauer" unique_id=323907651 instance=ExtResource("20_67bsf")]
-transform = Transform3D(0.22163029, 0, 0.16280364, 0, 0.275, 0, -0.16280364, 0, 0.22163029, 57.25763, 0, -66.26905)
+[node name="Mauer Lang 4" parent="room_3/MauernColOG" unique_id=1305026399 instance=ExtResource("28_8lt86")]
+transform = Transform3D(0.22, 0, 0, 0, 0.22, 0, 0, 0, 0.22, 88.800674, 0.65134907, -0.28302383)
 
-[node name="Mauer Klein 10" parent="room_3/mauer" unique_id=311352627 instance=ExtResource("16_n62m6")]
-transform = Transform3D(0.24593954, 0, 0.18871607, 0, 0.31, 0, -0.18871607, 0, 0.24593954, 59.561523, 0.09, -57.669624)
+[node name="Mauer Lang 5" parent="room_3/MauernColOG" unique_id=98329441 instance=ExtResource("15_y88h6")]
+transform = Transform3D(0.22, 0, 0, 0, 0.22, 0, 0, 0, 0.22, 94.76638, 0, -3.5932121)
 
-[node name="Mauer Lang 6" parent="room_3/mauer" unique_id=1604900839 instance=ExtResource("3_7q44m")]
-transform = Transform3D(0.15610927, 0, -0.20791802, 0, 0.26, 0, 0.20791802, 0, 0.15610927, 58.14, -0.053998314, -43.816)
+[node name="Mauer Klein 4" parent="room_3/MauernColOG" unique_id=1195616736 instance=ExtResource("10_lajwx")]
+transform = Transform3D(0.275, 0, 0, 0, 0.275, 0, 0, 0, 0.275, 88.59863, 0.16394377, -6.2276535)
 
-[node name="Mauer Klein 12" parent="room_3/mauer" unique_id=927683504 instance=ExtResource("4_v6k4g")]
-transform = Transform3D(0.194891, 0, 0.14846718, 0, 0.245, 0, -0.14846718, 0, 0.194891, 55.151707, 0.0814749, -54.360233)
+[node name="Mauer Klein 5" parent="room_3/MauernColOG" unique_id=726512273 instance=ExtResource("11_5fhwq")]
+transform = Transform3D(0.275, 0, 0, 0, 0.275, 0, 0, 0, 0.275, 83.19282, 0.46617174, -5.940859)
+
+[node name="Mauer Mini3" parent="room_3/MauernColOG" unique_id=1717915723 instance=ExtResource("20_67bsf")]
+transform = Transform3D(0.235, 0, 0, 0, 0.235, 0, 0, 0, 0.235, 79.909, 0.1727891, -8.517876)
+
+[node name="Mauer Klein 9" parent="room_3/MauernColOG" unique_id=15096314 instance=ExtResource("12_m5kv3")]
+transform = Transform3D(0.275, 0, 0, 0, 0.275, 0, 0, 0, 0.275, 79.97765, 0, -6.4061203)
+
+[node name="Mauer Klein 8" parent="room_3/MauernColOG" unique_id=1817591160 instance=ExtResource("16_0wrxb")]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 85.82423, 0.2445674, -8.1223545)
+
+[node name="Mauer Klein 11" parent="room_3/MauernColOG" unique_id=1251995223 instance=ExtResource("17_ifx5e")]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 91.07469, 0.16690254, -8.174175)
+
+[node name="mauernCol" type="Node" parent="room_3" unique_id=457738378]
+
+[node name="Mauer Klein 1" parent="room_3/mauernCol" unique_id=1300074969 instance=ExtResource("51_kfgmi")]
+transform = Transform3D(0.215, 0, 0, 0, 0.215, 0, 0, 0, 0.215, 74.60895, 0.34430647, -26.494034)
+
+[node name="Mauer Klein 7" parent="room_3/mauernCol" unique_id=1987575676 instance=ExtResource("51_kfgmi")]
+transform = Transform3D(0.2184346, 0, 0.15870202, 0, 0.27, 0, -0.15870202, 0, 0.2184346, 55.11407, 0.10577226, -54.443203)
+
+[node name="Mauer Klein 6" parent="room_3/mauernCol" unique_id=1737791850 instance=ExtResource("51_kfgmi")]
+transform = Transform3D(-0.14726563, 0, 0.21427278, 0, 0.26, 0, -0.21427278, 0, -0.14726563, 59.693687, 0.14468479, -33.48835)
+
+[node name="Mauer Klein 2" parent="room_3/mauernCol" unique_id=911616486 instance=ExtResource("52_kb3u3")]
+transform = Transform3D(0.215, 0, 0, 0, 0.215, 0, 0, 0, 0.215, 89.5091, 0.17481947, -29.065962)
+
+[node name="Mauer Klein 3" parent="room_3/mauernCol" unique_id=1134923968 instance=ExtResource("53_qx22h")]
+transform = Transform3D(0.215, 0, 0, 0, 0.215, 0, 0, 0, 0.215, 85.87272, 0.34430742, -28.556187)
+
+[node name="Mauer Lang 2" parent="room_3/mauernCol" unique_id=813033722 instance=ExtResource("13_qx22h")]
+transform = Transform3D(0.22, 0, 0, 0, 0.22, 0, 0, 0, 0.22, 77.673645, 0.24466419, -24.69692)
+
+[node name="Mauer Lang 3" parent="room_3/mauernCol" unique_id=89319462 instance=ExtResource("13_qx22h")]
+transform = Transform3D(0.16930692, 0, -0.21670295, 0, 0.275, 0, 0.21670295, 0, 0.16930692, 57.871532, 0.24466419, -44.0014)
+
+[node name="Mauer Lang 4" parent="room_3/mauernCol" unique_id=846066594 instance=ExtResource("28_8lt86")]
+transform = Transform3D(0.22, 0, 0, 0, 0.22, 0, 0, 0, 0.22, 83.417015, 0.65134907, -22.794542)
+
+[node name="Mauer Lang 7" parent="room_3/mauernCol" unique_id=71005776 instance=ExtResource("28_8lt86")]
+transform = Transform3D(0.18368618, 0, 0.13841745, 0, 0.23, 0, -0.13841745, 0, 0.18368618, 78.904495, 0.15677571, -73.63937)
+
+[node name="Mauer Lang 6" parent="room_3/mauernCol" unique_id=1309132574 instance=ExtResource("28_8lt86")]
+transform = Transform3D(0.2482234, 0, 0.19393337, 0, 0.315, 0, -0.19393337, 0, 0.2482234, 74.358795, 0.050157785, -37.555473)
+
+[node name="Mauer Lang 5" parent="room_3/mauernCol" unique_id=1251149781 instance=ExtResource("15_y88h6")]
+transform = Transform3D(0.22, 0, 0, 0, 0.22, 0, 0, 0, 0.22, 89.38272, 0, -26.10473)
+
+[node name="Mauer Klein 4" parent="room_3/mauernCol" unique_id=520307955 instance=ExtResource("10_lajwx")]
+transform = Transform3D(0.275, 0, 0, 0, 0.275, 0, 0, 0, 0.275, 83.21497, 0.16394377, -28.739172)
+
+[node name="Mauer Klein 5" parent="room_3/mauernCol" unique_id=931394075 instance=ExtResource("11_5fhwq")]
+transform = Transform3D(0.275, 0, 0, 0, 0.275, 0, 0, 0, 0.275, 77.80916, 0.46617174, -28.452377)
+
+[node name="Mauer Mini3" parent="room_3/mauernCol" unique_id=1418167841 instance=ExtResource("20_67bsf")]
+transform = Transform3D(0.235, 0, 0, 0, 0.235, 0, 0, 0, 0.235, 74.52534, 0.1727891, -31.029396)
+
+[node name="Mauer Mini4" parent="room_3/mauernCol" unique_id=709792286 instance=ExtResource("20_67bsf")]
+transform = Transform3D(0.22094193, 0, 0.19547291, 0, 0.295, 0, -0.19547291, 0, 0.22094193, 57.042343, 0.1727891, -66.55022)
+
+[node name="Mauer Klein 9" parent="room_3/mauernCol" unique_id=569488914 instance=ExtResource("12_m5kv3")]
+transform = Transform3D(0.275, 0, 0, 0, 0.275, 0, 0, 0, 0.275, 74.593994, 0, -28.917639)
+
+[node name="Mauer Klein 8" parent="room_3/mauernCol" unique_id=1633989825 instance=ExtResource("16_0wrxb")]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 80.44057, 0.2445674, -30.633873)
+
+[node name="Mauer Klein 11" parent="room_3/mauernCol" unique_id=95924329 instance=ExtResource("17_ifx5e")]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 85.69103, 0.16690254, -30.685692)
+
+[node name="Mauer Klein 10" parent="room_3/mauernCol" unique_id=1232292359 instance=ExtResource("12_m5kv3")]
+transform = Transform3D(0.21817215, 0, 0.16740938, 0, 0.275, 0, -0.16740938, 0, 0.21817215, 58.231144, 0, -43.490322)
+
+[node name="Mauer Klein 14" parent="room_3/mauernCol" unique_id=1903205528 instance=ExtResource("12_m5kv3")]
+transform = Transform3D(0.2578398, 0, 0.19784747, 0, 0.325, 0, -0.19784747, 0, 0.2578398, 59.512447, 0.10384011, -57.641376)
+
+[node name="Mauer Klein 13" parent="room_3/mauernCol" unique_id=834081285 instance=ExtResource("17_ifx5e")]
+transform = Transform3D(-0.17841798, 0, 0.25959972, 0, 0.315, 0, -0.25959972, 0, -0.17841798, 55.03194, 0.29283977, -40.733967)
+
+[node name="Mauer Klein 12" parent="room_3/mauernCol" unique_id=1747187167 instance=ExtResource("17_ifx5e")]
+transform = Transform3D(0.14694631, 0, -0.20225425, 0, 0.25, 0, 0.20225425, 0, 0.14694631, 73.85973, -0.076651335, -40.055256)
 
 [node name="Hindernis" type="Node" parent="room_3" unique_id=733812052]
 
@@ -406,6 +504,21 @@ transform = Transform3D(-0.17687534, 0, 0.25458813, 0, 0.31, 0, -0.25458813, 0, 
 transform = Transform3D(-0.17687534, 0, 0.25458813, 0, 0.31, 0, -0.25458813, 0, -0.17687534, 58.58378, 0.1461088, -50.386684)
 
 [node name="Pflanze Markise Test3" parent="room_3/Hindernis" unique_id=735662175 instance=ExtResource("33_bmb1w")]
+transform = Transform3D(0.74429566, 0, 0.032388527, 0, 0.745, 0, -0.032388527, 0, 0.74429566, 68.57946, 0, -69.106316)
+
+[node name="Pillar Broken2" parent="room_3/Hindernis" unique_id=372934675 instance=ExtResource("41_m5n2h")]
+transform = Transform3D(0.52736044, 0, 0.20277059, 0, 0.56500006, 0, -0.20277059, 0, 0.52736044, 60.004333, 0, -67.757805)
+
+[node name="Pflanze Strunk Seerose Flipped4" parent="room_3/Hindernis" unique_id=1023105968 instance=ExtResource("37_vgnxx")]
+transform = Transform3D(0.9824623, 0, 0.18646145, 0, 1, 0, -0.18646145, 0, 0.9824623, 57.94248, 0.17237937, -54.71411)
+
+[node name="Branch 5" parent="room_3/Hindernis" unique_id=1395835702 instance=ExtResource("20_brsqh")]
+transform = Transform3D(-0.17687534, 0, 0.25458813, 0, 0.31, 0, -0.25458813, 0, -0.17687534, 71.072235, 0.1461088, -55.74838)
+
+[node name="Branch 6" parent="room_3/Hindernis" unique_id=497435900 instance=ExtResource("20_brsqh")]
+transform = Transform3D(-0.17687534, 0, 0.25458813, 0, 0.31, 0, -0.25458813, 0, -0.17687534, 58.58378, 0.1461088, -50.386684)
+
+[node name="Pflanze Markise Test4" parent="room_3/Hindernis" unique_id=805212173 instance=ExtResource("33_bmb1w")]
 transform = Transform3D(0.74429566, 0, 0.032388527, 0, 0.745, 0, -0.032388527, 0, 0.74429566, 68.57946, 0, -69.106316)
 
 [node name="Pflanze Strunk Seerose Flipped" parent="room_3/Hindernis" unique_id=1968082382 instance=ExtResource("37_vgnxx")]
@@ -475,11 +588,89 @@ entity = Array[PackedScene]([ExtResource("18_7q44m")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
 
+[node name="spawner6" parent="room_3/enemy_3" unique_id=176542296 instance=ExtResource("1_j640a")]
+transform = Transform3D(0.6002076, 0, -0.7998442, 0, 1, 0, 0.7998442, 0, 0.6002076, 66.1944, 0.099998094, -66.57947)
+entity = Array[PackedScene]([ExtResource("18_7q44m")])
+entity_spawn_chance = Array[int]([1])
+spawn_entity_at_start = true
+
 [node name="brunnen 4" type="Node" parent="." unique_id=945489386]
+
+[node name="Bodenplatte Eben2" parent="brunnen 4" unique_id=253923266 groups=["geometry"] instance=ExtResource("26_ursnl")]
+transform = Transform3D(-1.1363562, 0, -2.0113854, 0, 2.9850001, 0, 0.878276, 0, -2.602429, 94.46093, -0.19362879, -81.53361)
 
 [node name="Mauer" type="Node" parent="brunnen 4" unique_id=1603546195]
 
+[node name="Mauer Klein 16" parent="brunnen 4/Mauer" unique_id=1853838218 instance=ExtResource("16_n62m6")]
+transform = Transform3D(0.24593954, 0, 0.18871607, 0, 0.31, 0, -0.18871607, 0, 0.24593954, 91.23715, 0.09, -68.85614)
+
+[node name="Mauer Klein 17" parent="brunnen 4/Mauer" unique_id=1928332512 instance=ExtResource("4_v6k4g")]
+transform = Transform3D(-0.14504327, 0, 0.19745244, 0, 0.245, 0, -0.19745244, 0, -0.14504327, 82.44307, 0.0814749, -70.3381)
+
+[node name="Mauer Klein 14" parent="brunnen 4/Mauer" unique_id=859977780 instance=ExtResource("16_n62m6")]
+transform = Transform3D(-0.20764524, 0, -0.15647192, 0, 0.26, 0, 0.15647192, 0, -0.20764524, 75.43328, 0.11490591, -81.02215)
+
+[node name="Mauer Lang 5" parent="brunnen 4/Mauer" unique_id=1888073046 instance=ExtResource("28_8lt86")]
+transform = Transform3D(0.25421268, 0, 0.19436026, 0, 0.32, 0, -0.19436026, 0, 0.25421268, 101.09986, -0.161, -76.22686)
+
+[node name="Mauer Klein 15" parent="brunnen 4/Mauer" unique_id=1505763972 instance=ExtResource("23_nj1bw")]
+transform = Transform3D(0.17753543, 0, -0.23559748, 0, 0.295, 0, 0.23559748, 0, 0.17753543, 101.21372, 0, -77.50534)
+
+[node name="Mauer Lang 9" parent="brunnen 4/Mauer" unique_id=631752128 instance=ExtResource("3_7q44m")]
+transform = Transform3D(-0.21061084, 0, -0.15245683, 0, 0.26, 0, 0.15245683, 0, -0.21061084, 78.93334, 0.25894013, -83.48647)
+
+[node name="Mauer Lang 8" parent="brunnen 4/Mauer" unique_id=725555297 instance=ExtResource("9_4knij")]
+transform = Transform3D(0.13759358, 0, -0.17802529, 0, 0.225, 0, 0.17802529, 0, 0.13759358, 80.00058, 0.0953964, -74.07396)
+
 [node name="Hindernisse" type="Node" parent="brunnen 4" unique_id=1907591300]
+
+[node name="Mush Fancy Small4" parent="brunnen 4/Hindernisse" unique_id=203926163 instance=ExtResource("29_crn6y")]
+transform = Transform3D(-0.29620954, 0.0912174, 0.05625178, 0.07989128, 0.29815838, -0.0628009, -0.071430065, -0.044787932, -0.30350745, 104.22146, -0.047195792, -60.817924)
+
+[node name="Mush Fancy Big Sep5" parent="brunnen 4/Hindernisse" unique_id=414545159 instance=ExtResource("34_ggjn3")]
+transform = Transform3D(-0.0068603116, 0.025308901, 0.31892383, 0.048267208, 0.31542763, -0.023993194, -0.31626442, 0.04759051, -0.010579758, 104.00782, -0.006137848, -60.523193)
+
+[node name="Felsen 5" parent="brunnen 4/Hindernisse" unique_id=1566257984 instance=ExtResource("19_pwg1j")]
+transform = Transform3D(0.125, 0, 0, 0, 0.125, 0, 0, 0, 0.125, 92.8701, 0, -36.952103)
+
+[node name="Felsen 6" parent="brunnen 4/Hindernisse" unique_id=1804570784 instance=ExtResource("19_pwg1j")]
+transform = Transform3D(0.11630787, 0, 0.1438662, 0, 0.185, 0, -0.1438662, 0, 0.11630787, 104.52632, 0, -37.53289)
+
+[node name="Pflanze Blume3" parent="brunnen 4/Hindernisse" unique_id=1681153857 instance=ExtResource("6_67bsf")]
+transform = Transform3D(-0.23344538, 0, -0.97236985, 0, 1, 0, 0.97236985, 0, -0.23344538, 89.79738, 0.27, -36.49751)
+
+[node name="Tree Small 3" parent="brunnen 4/Hindernisse" unique_id=335778594 instance=ExtResource("17_bmb1w")]
+transform = Transform3D(0.8660254, 0, 0.49999994, 0, 1, 0, -0.49999994, 0, 0.8660254, 78.042274, 0, -88.004486)
+
+[node name="Tree Small 4" parent="brunnen 4/Hindernisse" unique_id=1864547565 instance=ExtResource("36_qqaey")]
+transform = Transform3D(0.33640414, 0, 0.40955123, 0, 0.53, 0, -0.40955123, 0, 0.33640414, 88.591034, 0.29293764, -89.60959)
+
+[node name="Pillar Broken3" parent="brunnen 4/Hindernisse" unique_id=1415828530 instance=ExtResource("41_m5n2h")]
+transform = Transform3D(0.52736044, 0, 0.20277059, 0, 0.56500006, 0, -0.20277059, 0, 0.52736044, 115.57415, 0, -79.65423)
+
+[node name="Pflanze Strunk Seerose Flipped5" parent="brunnen 4/Hindernisse" unique_id=396763442 instance=ExtResource("37_vgnxx")]
+transform = Transform3D(0.9824623, 0, 0.18646145, 0, 1, 0, -0.18646145, 0, 0.9824623, 113.5123, 0.17237937, -66.610535)
+
+[node name="Branch 7" parent="brunnen 4/Hindernisse" unique_id=591934741 instance=ExtResource("20_brsqh")]
+transform = Transform3D(-0.17687534, 0, 0.25458813, 0, 0.31, 0, -0.25458813, 0, -0.17687534, 126.64205, 0.1461088, -67.644806)
+
+[node name="Branch 8" parent="brunnen 4/Hindernisse" unique_id=468478328 instance=ExtResource("20_brsqh")]
+transform = Transform3D(-0.17687534, 0, 0.25458813, 0, 0.31, 0, -0.25458813, 0, -0.17687534, 114.153595, 0.1461088, -62.283108)
+
+[node name="Pflanze Markise Test5" parent="brunnen 4/Hindernisse" unique_id=2025609384 instance=ExtResource("33_bmb1w")]
+transform = Transform3D(0.66627926, 0, -0.42446673, 0, 0.79, 0, 0.42446673, 0, 0.66627926, 98.60139, 0, -79.28723)
+
+[node name="Pflanze Markise Test6" parent="brunnen 4/Hindernisse" unique_id=1636751843 instance=ExtResource("33_bmb1w")]
+transform = Transform3D(-0.42439353, 0, -0.34984303, 0, 0.55, 0, 0.34984303, 0, -0.42439353, 97.79377, 0, -77.98595)
+
+[node name="Pflanze Strunk Seerose2" parent="brunnen 4/Hindernisse" unique_id=904408954 instance=ExtResource("34_2xgn5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.29666, 0.17237794, -72.07994)
+
+[node name="Branch 9" parent="brunnen 4/Hindernisse" unique_id=1735140172 instance=ExtResource("46_ua5qv")]
+transform = Transform3D(0.25295398, 0, -0.26313356, 0, 0.36499998, 0, 0.26313356, 0, 0.25295398, 124.3024, 0.16029745, -58.964718)
+
+[node name="Felsen Big3" parent="brunnen 4/Hindernisse" unique_id=2042029948 instance=ExtResource("32_bmb1w")]
+transform = Transform3D(-0.1494677, 0, 0.32200065, 0, 0.35500005, 0, -0.32200065, 0, -0.1494677, 86.15658, 0, -65.92665)
 
 [node name="Archway" parent="brunnen 4" unique_id=1484282511 instance=ExtResource("7_pwg1j")]
 transform = Transform3D(0.2763181, 0, -0.34881702, 0, 0.445, 0, 0.34881702, 0, 0.2763181, 96.14829, 0, -84.63279)
@@ -702,36 +893,6 @@ transform = Transform3D(0.7998442, 0, 0.6002077, 0, 1, 0, -0.6002077, 0, 0.79984
 [node name="Floor_5x54" parent="rest" unique_id=1440973555 instance=ExtResource("10_7eeo4")]
 transform = Transform3D(0.7998442, 0, 0.6002077, 0, 1, 0, -0.6002077, 0, 0.7998442, 145.33406, 0, -119.04474)
 
-[node name="Column_2x3" parent="rest" unique_id=1366528545 instance=ExtResource("19_v6k4g")]
-transform = Transform3D(1.1997663, 0, 0.9003115, 0, 1.3, 0, -0.9003115, 0, 1.1997663, 142.97937, 0, -122.63281)
-
-[node name="Column_2x6" parent="rest" unique_id=997084426 instance=ExtResource("19_v6k4g")]
-transform = Transform3D(1.6796727, 0, 0.9003115, 0, 1, 0, -1.260436, 0, 1.1997663, 142.88815, 0, -117.79292)
-
-[node name="Column_2x8" parent="rest" unique_id=1094774909 instance=ExtResource("19_v6k4g")]
-transform = Transform3D(1.1997663, 0, 1.3804777, 0, 1, 0, -0.9003115, 0, 1.8396417, 138.65942, 0, -121.99231)
-
-[node name="Column_2x4" parent="rest" unique_id=1440808684 instance=ExtResource("19_v6k4g")]
-transform = Transform3D(0.7998442, 0, 1.2004154, 0, 1, 0, -0.6002077, 0, 1.5996884, 139.62239, 0, -126.66116)
-
-[node name="Column_2x9" parent="rest" unique_id=551227970 instance=ExtResource("19_v6k4g")]
-transform = Transform3D(1.6796727, 0, 0.72024924, 0, 1, 0, -1.260436, 0, 0.95981306, 141.72409, 0, -112.77173)
-
-[node name="Column_2x11" parent="rest" unique_id=1909092732 instance=ExtResource("19_v6k4g")]
-transform = Transform3D(1.9996104, 0, 1.500519, 0, 2, 0, -1.500519, 0, 1.9996104, 148.52773, 0, -131.45055)
-
-[node name="Column_2x12" parent="rest" unique_id=693645861 instance=ExtResource("19_v6k4g")]
-transform = Transform3D(1.9996104, 0, 1.500519, 0, 2, 0, -1.500519, 0, 1.9996104, 151.53267, 0, -127.446945)
-
-[node name="Column_2x10" parent="rest" unique_id=1753353625 instance=ExtResource("19_v6k4g")]
-transform = Transform3D(1.6796727, 0, 0.72024924, 0, 1, 0, -1.260436, 0, 0.95981306, 136.58057, 0, -126.94559)
-
-[node name="Column_2x7" parent="rest" unique_id=979178413 instance=ExtResource("19_v6k4g")]
-transform = Transform3D(0.7998442, 0, 1.2004154, 0, 1, 0, -0.6002077, 0, 1.5996884, 146.65718, 0, -123.77719)
-
-[node name="Column_2x5" parent="rest" unique_id=689233707 instance=ExtResource("19_v6k4g")]
-transform = Transform3D(0.79984415, 0, 1.020353, 0, 0.99999994, 0, -0.6002076, 0, 1.3597351, 142.65608, 0, -129.15498)
-
 [node name="spawner13" parent="rest" unique_id=781896690 instance=ExtResource("1_j640a")]
 transform = Transform3D(0.7998441, 0, 0.60020757, 0, 1, 0, -0.60020757, 0, 0.7998441, 141.26784, 0.099998094, -128.669)
 entity = Array[PackedScene]([ExtResource("18_7q44m")])
@@ -908,6 +1069,12 @@ transform = Transform3D(9.998053, 0, 7.502596, 0, 1, 0, -7.502596, 0, 9.998053, 
 
 [node name="room 5" type="Node" parent="." unique_id=1136976242]
 
+[node name="Bodenplatte Eben3" parent="room 5" unique_id=736284044 groups=["geometry"] instance=ExtResource("26_ursnl")]
+transform = Transform3D(-2.0991843, 0, -1.878876, 0, 2.9850001, 0, 1.6224341, 0, -2.4309814, 121.3324, -0.19362879, -99.38224)
+
+[node name="Bodenplatte Eben4" parent="room 5" unique_id=2085162636 groups=["geometry"] instance=ExtResource("26_ursnl")]
+transform = Transform3D(-1.613304, 0, -1.5427567, 0, 2.9850001, 0, 1.2469032, 0, -1.9960939, 147.5571, -0.19362879, -125.103645)
+
 [node name="Archway2" parent="room 5" unique_id=1456738915 instance=ExtResource("7_pwg1j")]
 transform = Transform3D(0.2763181, 0, -0.34881702, 0, 0.445, 0, 0.34881702, 0, 0.2763181, 104.00955, 0, -90.53188)
 
@@ -928,6 +1095,32 @@ transform = Transform3D(0.2763181, 0, -0.34881702, 0, 0.445, 0, 0.34881702, 0, 0
 [node name="Archway Big Sumpfranken" parent="room 6/Archway3" unique_id=2077453563 instance=ExtResource("24_ursnl")]
 transform = Transform3D(0.9989282, 0, -0.04627654, 0, 1, 0, 0.04627654, 0, 0.9989282, 0.012767792, 0, 0.08513641)
 
+[node name="Hindernisse" type="Node" parent="room 6" unique_id=429476732]
+
+[node name="Pillar Small Detailed2" parent="room 6/Hindernisse" unique_id=1064231263 instance=ExtResource("40_2xgn5")]
+transform = Transform3D(0.1285084, 0, 0.38407108, 0, 0.405, 0, -0.38407108, 0, 0.1285084, 132.30766, 0, -120.998085)
+
+[node name="Pillar Small Detailed4" parent="room 6/Hindernisse" unique_id=1677455473 instance=ExtResource("40_2xgn5")]
+transform = Transform3D(0.32556203, 0, 0.24090324, 0, 0.405, 0, -0.24090324, 0, 0.32556203, 139.82784, 0, -126.123)
+
+[node name="Pillar Small Detailed3" parent="room 6/Hindernisse" unique_id=2044969081 instance=ExtResource("40_2xgn5")]
+transform = Transform3D(0.12374883, 0, 0.36984622, 0, 0.39, 0, -0.36984622, 0, 0.12374883, 141.23521, 0, -112.37095)
+
+[node name="Pillar Small2" parent="room 6/Hindernisse" unique_id=1443547061 instance=ExtResource("43_4060a")]
+transform = Transform3D(0.465, 0, 0, 0, 0.465, 0, 0, 0, 0.465, 142.55157, 0, -128.99397)
+
+[node name="Pillar Small3" parent="room 6/Hindernisse" unique_id=290192838 instance=ExtResource("43_4060a")]
+transform = Transform3D(0.465, 0, 0, 0, 0.465, 0, 0, 0, 0.465, 146.675, 0, -122.53512)
+
+[node name="Pillar Big Detailed2" parent="room 6/Hindernisse" unique_id=1646340351 instance=ExtResource("39_lsxau")]
+transform = Transform3D(0.455, 0, 0, 0, 0.455, 0, 0, 0, 0.455, 142.65309, 0, -117.116035)
+
+[node name="Pillar Big Detailed5" parent="room 6/Hindernisse" unique_id=82504750 instance=ExtResource("39_lsxau")]
+transform = Transform3D(0.455, 0, 0, 0, 0.455, 0, 0, 0, 0.455, 136.46324, 0, -126.35236)
+
+[node name="Pillar Big Detailed3" parent="room 6/Hindernisse" unique_id=294719201 instance=ExtResource("39_lsxau")]
+transform = Transform3D(0.44242832, 0, -0.10621765, 0, 0.455, 0, 0.10621765, 0, 0.44242832, 142.85365, 0, -122.15694)
+
 [node name="boss 7" type="Node" parent="." unique_id=1501100055]
 
 [node name="Archway2" parent="boss 7" unique_id=1107416290 instance=ExtResource("7_pwg1j")]
@@ -936,16 +1129,16 @@ transform = Transform3D(0.2763181, 0, -0.34881702, 0, 0.445, 0, 0.34881702, 0, 0
 [node name="Archway Big Sumpfranken" parent="boss 7/Archway2" unique_id=276071973 instance=ExtResource("24_ursnl")]
 transform = Transform3D(0.9989282, 0, -0.04627654, 0, 1, 0, 0.04627654, 0, 0.9989282, 0.012767792, 0, 0.08513641)
 
-[node name="Pillar Big Detailed" parent="." unique_id=1646340351 instance=ExtResource("39_lsxau")]
+[node name="Pillar Big Detailed" parent="." unique_id=1097882146 instance=ExtResource("39_lsxau")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 91.70427, 0, -49.21358)
 
-[node name="Pillar Small Detailed" parent="." unique_id=1064231263 instance=ExtResource("40_2xgn5")]
+[node name="Pillar Small Detailed" parent="." unique_id=370445683 instance=ExtResource("40_2xgn5")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 97.21052, 0, -43.553253)
 
-[node name="Pillar Big" parent="." unique_id=2027829625 instance=ExtResource("42_ua5qv")]
-transform = Transform3D(-0.18864968, 0.44471952, -0.2523112, -0.38114017, 0.056961764, 0.38537323, 0.3408349, 0.30984676, 0.29129294, 65.774895, 0, -40.668564)
+[node name="Pillar Big" parent="." unique_id=1113288476 instance=ExtResource("42_ua5qv")]
+transform = Transform3D(-0.18864968, 0.44471952, -0.2523112, -0.38114017, 0.056961764, 0.38537323, 0.3408349, 0.30984676, 0.29129294, 65.42056, 0, -41.027023)
 
-[node name="Pillar Small" parent="." unique_id=1443547061 instance=ExtResource("43_4060a")]
+[node name="Pillar Small" parent="." unique_id=1301682574 instance=ExtResource("43_4060a")]
 transform = Transform3D(0.465, 0, 0, 0, 0.465, 0, 0, 0, 0.465, 71.37004, 0, -53.849876)
 
 [node name="Bodenplatte Eben" parent="." unique_id=1349471856 groups=["geometry"] instance=ExtResource("26_ursnl")]
@@ -955,10 +1148,32 @@ transform = Transform3D(2.1012144, 0, 1.709599, 0, 2.985, 0, -1.6713814, 0, 2.14
 transform = Transform3D(0.15349512, 0, -0.50206, 0, 0.525, 0, 0.50206, 0, 0.15349512, 27.234404, 0.3312863, -13.8476715)
 
 [node name="Branch 3" parent="." unique_id=1656687916 instance=ExtResource("45_m5n2h")]
-transform = Transform3D(0.33670896, 0, 0.16508202, 0, 0.375, 0, -0.16508202, 0, 0.33670896, 73.06456, -0.027598798, -20.126905)
+transform = Transform3D(0.33670896, 0, 0.16508202, 0, 0.375, 0, -0.16508202, 0, 0.33670896, 97.60059, -0.26619285, -35.197754)
 
-[node name="Branch 4" parent="." unique_id=1735140172 instance=ExtResource("46_ua5qv")]
+[node name="Branch 4" parent="." unique_id=1954385865 instance=ExtResource("46_ua5qv")]
 transform = Transform3D(0.365, 0, 0, 0, 0.365, 0, 0, 0, 0.365, 42.412113, 0.16029745, -25.753805)
 
 [node name="Branch 5" parent="." unique_id=477680611 instance=ExtResource("46_ua5qv")]
 transform = Transform3D(0.25295398, 0, -0.26313356, 0, 0.36499998, 0, 0.26313356, 0, 0.25295398, 68.73258, 0.16029745, -47.068295)
+
+[node name="NavigationRegion3D3" type="NavigationRegion3D" parent="." unique_id=891524805]
+transform = Transform3D(0.7998442, 0, 0.6002077, 0, 1, 0, -0.6002077, 0, 0.7998442, 3.1679077, 0, 11.392176)
+navigation_mesh = SubResource("NavigationMesh_brsqh")
+
+[node name="Branch 6" parent="." unique_id=240206533 instance=ExtResource("46_ua5qv")]
+transform = Transform3D(0.25295398, 0, -0.26313356, 0, 0.36499998, 0, 0.26313356, 0, 0.25295398, 68.73258, 0.16029745, -47.068295)
+
+[node name="Branch 7" parent="." unique_id=1024764092 instance=ExtResource("46_ua5qv")]
+transform = Transform3D(0.41418108, 0, -0.026058003, 0, 0.415, 0, 0.026058003, 0, 0.41418108, 63.045563, 0.16029745, -30.168749)
+
+[node name="Pillar Big2" parent="." unique_id=2027829625 instance=ExtResource("42_4060a")]
+transform = Transform3D(0.59, 0, 0, 0, 0.59, 0, 0, 0, 0.59, 152.01051, 0, -123.968895)
+
+[node name="Pillar Big3" parent="." unique_id=2046483363 instance=ExtResource("42_4060a")]
+transform = Transform3D(0.59, 0, 0, 0, 0.59, 0, 0, 0, 0.59, 138.31282, 0, -121.61372)
+
+[node name="Tree Big 1" parent="." unique_id=1971818787 instance=ExtResource("8_xrkrq")]
+transform = Transform3D(0.55, 0, 0, 0, 0.55, 0, 0, 0, 0.55, 99.84005, 0.4007037, -76.94165)
+
+[node name="Mauer Lang 3" parent="." unique_id=1964751484 instance=ExtResource("28_8lt86")]
+transform = Transform3D(-0.24197277, 0, -0.18567224, 0, 0.305, 0, 0.18567224, 0, -0.24197277, 31.060436, -0.023636818, -1.5525378)
