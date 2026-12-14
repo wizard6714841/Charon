@@ -80,6 +80,5 @@ shadow_mesh = SubResource("ArrayMesh_f3nps")
 [node name="Ranke" type="Node3D" unique_id=2081467443]
 
 [node name="Archway Sumpfflanzen Small" type="MeshInstance3D" parent="." unique_id=1528173140]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.412117, 1.3480638, 0)
 material_overlay = SubResource("ShaderMaterial_cjen4")
 mesh = SubResource("ArrayMesh_tr1y5")
