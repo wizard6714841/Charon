@@ -226,9 +226,6 @@ transform = Transform3D(-0.23344538, 0, -0.97236985, 0, 1, 0, 0.97236985, 0, -0.
 [node name="Tree Small 1" parent="room_2/Hindernisse" unique_id=1475573380 instance=ExtResource("17_bmb1w")]
 transform = Transform3D(0.8660254, 0, 0.49999994, 0, 1, 0, -0.49999994, 0, 0.8660254, 39, 0, -28)
 
-[node name="Branch 3" parent="room_2/Hindernisse" unique_id=1707588943 instance=ExtResource("20_brsqh")]
-transform = Transform3D(-0.23674071, 0, 0.20013455, 0, 0.30999997, 0, -0.20013455, 0, -0.23674071, 57.292427, 0.1461088, -11.191359)
-
 [node name="Tree Big Bare 1" parent="room_2/Hindernisse" unique_id=1186194417 instance=ExtResource("31_n62m6")]
 transform = Transform3D(0.46736076, 0, 0.12961061, 0, 0.485, 0, -0.12961061, 0, 0.46736076, 43.23, 0, -36.64)
 
