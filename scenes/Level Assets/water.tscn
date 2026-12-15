@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://beyc8b6iw458q"]
+
+[ext_resource type="Script" uid="uid://52sdiqohvwsc" path="res://scenes/Level Assets/water_loop.gd" id="1_r3au8"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_1rm1a"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_lmp4l"]
+viewport_path = NodePath("SubViewport")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tcqs0"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_lmp4l")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qv7cb"]
+size = Vector3(1.83, 0.3, 1.735)
+
+[sub_resource type="VideoStreamTheora" id="VideoStreamTheora_bc8f8"]
+file = "res://assets/level/natur/texturen/Water.ogv"
+
+[node name="Water" type="Node3D" unique_id=1202019208]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=97504742]
+transform = Transform3D(1.7328975, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.008770227, 0)
+mesh = SubResource("PlaneMesh_1rm1a")
+surface_material_override/0 = SubResource("StandardMaterial3D_tcqs0")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D" unique_id=2099871301]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D/StaticBody3D" unique_id=591758755]
+transform = Transform3D(0.99999976, 0, 0, 0, 0.999969, 0, 0, 0, 0.999969, 0.0018311193, 0.11419542, -0.007264015)
+shape = SubResource("BoxShape3D_qv7cb")
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=770668418]
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="SubViewport" unique_id=1730935206]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="SubViewport/SubViewportContainer" unique_id=2009455085]
+layout_mode = 2
+stream = SubResource("VideoStreamTheora_bc8f8")
+autoplay = true
+script = ExtResource("1_r3au8")
+
+[connection signal="finished" from="SubViewport/SubViewportContainer/VideoStreamPlayer" to="SubViewport/SubViewportContainer/VideoStreamPlayer" method="_on_finished"]

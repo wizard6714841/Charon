@@ -45,6 +45,7 @@
 [ext_resource type="PackedScene" uid="uid://t2g706vcq3ix" path="res://assets/level/natur/mesh/Pillar/Pillar Small.glb" id="43_4060a"]
 [ext_resource type="PackedScene" uid="uid://caolh56stgjys" path="res://scenes/Level Assets/branch_2.tscn" id="45_m5n2h"]
 [ext_resource type="PackedScene" uid="uid://cyoj6hpnmgt8" path="res://scenes/Level Assets/branch_3.tscn" id="46_ua5qv"]
+[ext_resource type="PackedScene" uid="uid://beyc8b6iw458q" path="res://scenes/Level Assets/water.tscn" id="49_6022h"]
 [ext_resource type="PackedScene" uid="uid://dk2hb20ag6g1f" path="res://scenes/Level Assets/mauer_klein_1.tscn" id="51_kfgmi"]
 [ext_resource type="PackedScene" uid="uid://bgp04ncwm2tt6" path="res://scenes/Level Assets/mauer_klein_2.tscn" id="52_kb3u3"]
 [ext_resource type="PackedScene" uid="uid://cjklrjc3fnblb" path="res://scenes/Level Assets/mauer_klein_3.tscn" id="53_qx22h"]
@@ -175,9 +176,6 @@ transform = Transform3D(0.98858523, 0, 0.03283766, 0, 0.98913044, 0, -0.03283766
 [node name="Water Img Test" parent="room_1" unique_id=1223784170 instance=ExtResource("25_4knij")]
 transform = Transform3D(0.8932919, -0.64189535, -2.8058137e-08, 0, -4.8082526e-08, 1.1, -0.64189535, -0.8932919, -3.9047027e-08, 18.382828, 0.38063002, -5.9104533)
 
-[node name="Water Img Test3" parent="room_1" unique_id=1857717523 instance=ExtResource("25_4knij")]
-transform = Transform3D(0.89397985, -0.66635203, -2.9127172e-08, 0, -4.8738197e-08, 1.115, -0.66635203, -0.89397985, -3.9077097e-08, 23.38283, 0.38063002, 1.0895462)
-
 [node name="enemy_1" type="Node" parent="room_1" unique_id=362482855]
 
 [node name="spawner" parent="room_1/enemy_1" unique_id=967877890 instance=ExtResource("1_j640a")]
@@ -262,7 +260,7 @@ transform = Transform3D(-0.1477574, 0, 0.23193264, 0, 0.275, 0, -0.23193264, 0, 
 transform = Transform3D(-0.22388177, 0, -0.15969329, 0, 0.275, 0, 0.15969329, 0, -0.22388177, 25.644375, -0.015301704, -14.167338)
 
 [node name="Mauer Klein 16" parent="room_2/mauernCol" unique_id=1527130397 instance=ExtResource("53_qx22h")]
-transform = Transform3D(0.215, 0, 0, 0, 0.215, 0, 0, 0, 0.215, 47.956356, 0.34430742, -33.0739)
+transform = Transform3D(0.22001006, 0, -0.21839318, 0, 0.31, 0, 0.21839318, 0, 0.22001006, 47.77487, 0.22831345, -32.226944)
 
 [node name="Mauer Lang 6" parent="room_2/mauernCol" unique_id=1287292565 instance=ExtResource("28_8lt86")]
 transform = Transform3D(-0.17453775, 0, -0.1339275, 0, 0.22, 0, 0.1339275, 0, -0.17453775, 47.780544, 0.124120474, -17.786007)
@@ -332,17 +330,20 @@ entity = Array[PackedScene]([ExtResource("18_7q44m")])
 entity_spawn_chance = Array[int]([1])
 spawn_entity_at_start = true
 
-[node name="Water Img Test4" parent="room_2" unique_id=813090456 instance=ExtResource("25_4knij")]
-transform = Transform3D(1.1472743, -0.8867142, -3.875951e-08, 0, -6.338151e-08, 1.45, -0.8867142, -1.1472743, -5.014895e-08, 51.382828, 0.38063002, -36.910454)
+[node name="Water3" parent="room_2" unique_id=1999397649 instance=ExtResource("49_6022h")]
+transform = Transform3D(1.7191978, 0, -2.2980988, 0, 2.87, 0, 2.2980988, 0, 1.7191978, 33.646145, 0.19993305, -14.693351)
 
-[node name="Water Img Test3" parent="room_2" unique_id=1255013885 instance=ExtResource("25_4knij")]
-transform = Transform3D(1.2263966, -0.94786686, -4.143258e-08, 0, -6.775265e-08, 1.55, -0.94786686, -1.2263966, -5.3607497e-08, 57.382828, 0.17417777, -28.910454)
+[node name="Water4" parent="room_2" unique_id=1202019208 instance=ExtResource("49_6022h")]
+transform = Transform3D(1.7191978, 0, -2.2980988, 0, 2.87, 0, 2.2980988, 0, 1.7191978, 44.132637, 0.19993305, -17.095356)
 
-[node name="Water Img Test5" parent="room_2" unique_id=993053570 instance=ExtResource("25_4knij")]
-transform = Transform3D(0.7918533, 1.0623528, 4.6436913e-08, 0, -5.7917592e-08, 1.325, 1.0623528, -0.7918533, -3.461301e-08, 44.382828, 0.38063002, -16.910454)
+[node name="Water5" parent="room_2" unique_id=269911356 instance=ExtResource("49_6022h")]
+transform = Transform3D(2.6262498, 0, 1.9899336, 0, 3.2949996, 0, -1.9899336, 0, 2.6262498, 57.16881, 0.19993305, -28.852419)
 
-[node name="Water Img Test6" parent="room_2" unique_id=2111575499 instance=ExtResource("25_4knij")]
-transform = Transform3D(0.7918533, 1.0623528, 4.6436913e-08, 0, -5.7917592e-08, 1.325, 1.0623528, -0.7918533, -3.461301e-08, 33.608, 0.1836333, -14.695)
+[node name="Water7" parent="room_2" unique_id=62414128 instance=ExtResource("49_6022h")]
+transform = Transform3D(2.6262498, 0, 1.9899336, 0, 3.2949996, 0, -1.9899336, 0, 2.6262498, 61.074993, 0.19993305, -23.756178)
+
+[node name="Water6" parent="room_2" unique_id=788633935 instance=ExtResource("49_6022h")]
+transform = Transform3D(2.6262498, 0, 1.9899336, 0, 3.2949996, 0, -1.9899336, 0, 2.6262498, 51.31659, 0.19993305, -36.93437)
 
 [node name="room_3" type="Node" parent="." unique_id=571959094]
 
@@ -397,7 +398,7 @@ transform = Transform3D(0.2578398, 0, 0.19784747, 0, 0.325, 0, -0.19784747, 0, 0
 transform = Transform3D(-0.17841798, 0, 0.25959972, 0, 0.315, 0, -0.25959972, 0, -0.17841798, 55.03194, 0.29283977, -40.733967)
 
 [node name="Mauer Klein 18" parent="room_3/mauernCol" unique_id=1374327793 instance=ExtResource("17_ifx5e")]
-transform = Transform3D(-0.18882103, 0, 0.25213408, 0, 0.315, 0, -0.25213408, 0, -0.18882103, 56.122543, 0.29283977, -64.70604)
+transform = Transform3D(-0.18882103, 0, 0.25213408, 0, 0.315, 0, -0.25213408, 0, -0.18882103, 55.625187, 0.096880436, -64.23766)
 
 [node name="Mauer Klein 12" parent="room_3/mauernCol" unique_id=1747187167 instance=ExtResource("17_ifx5e")]
 transform = Transform3D(0.14694631, 0, -0.20225425, 0, 0.25, 0, 0.20225425, 0, 0.14694631, 73.85973, -0.076651335, -40.055256)
@@ -408,7 +409,7 @@ transform = Transform3D(0.14694631, 0, -0.20225425, 0, 0.25, 0, 0.20225425, 0, 0
 transform = Transform3D(0.1587272, 0, 0.44769484, 0, 0.475, 0, -0.44769484, 0, 0.1587272, 63.76104, 0.1461088, -71.47212)
 
 [node name="Branch 8" parent="room_3/Hindernis" unique_id=477680611 instance=ExtResource("46_ua5qv")]
-transform = Transform3D(0.3430472, 0, -0.35685238, 0, 0.495, 0, 0.35685238, 0, 0.3430472, 67.88845, 0.16029745, -47.55255)
+transform = Transform3D(0.3430472, 0, -0.35685238, 0, 0.495, 0, 0.35685238, 0, 0.3430472, 66.15473, -0.096604764, -49.62643)
 
 [node name="Branch 9" parent="room_3/Hindernis" unique_id=1024764092 instance=ExtResource("46_ua5qv")]
 transform = Transform3D(0.41418108, 0, -0.026058003, 0, 0.415, 0, 0.026058003, 0, 0.41418108, 63.045563, 0.16029745, -30.168749)
@@ -420,7 +421,7 @@ transform = Transform3D(-0.18864968, 0.44471952, -0.2523112, -0.38114017, 0.0569
 transform = Transform3D(0.465, 0, 0, 0, 0.465, 0, 0, 0, 0.465, 71.026985, 0, -54.076515)
 
 [node name="Branch 7" parent="room_3/Hindernis" unique_id=1512462406 instance=ExtResource("45_m5n2h")]
-transform = Transform3D(-0.19969279, 0, -0.31740785, 0, 0.375, 0, 0.31740785, 0, -0.19969279, 76.43633, 0.031898797, -52.539513)
+transform = Transform3D(-0.19969279, 0, -0.31740785, 0, 0.375, 0, 0.31740785, 0, -0.19969279, 74.70346, 0.031898797, -50.06647)
 
 [node name="Tree Small Bare 6" parent="room_3/Hindernis" unique_id=1597667825 instance=ExtResource("26_7eeo4")]
 transform = Transform3D(0.33885494, 0, 0.47686714, 0, 0.585, 0, -0.47686714, 0, 0.33885494, 76.71175, 0.32292974, -73.7618)
@@ -432,7 +433,7 @@ transform = Transform3D(0.566814, 0, 0.14473026, 0, 0.585, 0, -0.14473026, 0, 0.
 transform = Transform3D(0.52736044, 0, 0.20277059, 0, 0.56500006, 0, -0.20277059, 0, 0.52736044, 60.004333, 0, -67.757805)
 
 [node name="Tree Big Bare 3" parent="room_3/Hindernis" unique_id=32157870 instance=ExtResource("31_n62m6")]
-transform = Transform3D(0.38545218, 0, 0.10689535, 0, 0.4, 0, -0.10689535, 0, 0.38545218, 64.772865, 0, -31.748192)
+transform = Transform3D(0.39650822, 0, 0.05273747, 0, 0.4, 0, -0.05273747, 0, 0.39650822, 64.772865, 0, -32.73179)
 
 [node name="Tree Big 1" parent="room_3/Hindernis" unique_id=510106433 instance=ExtResource("8_xrkrq")]
 transform = Transform3D(0.5781783, 0, -0.16034304, 0, 0.6, 0, 0.16034304, 0, 0.5781783, 74.657, -0.059, -39.059)
@@ -450,7 +451,7 @@ transform = Transform3D(0.19246697, 0, 0.5735691, 0, 0.605, 0, -0.5735691, 0, 0.
 transform = Transform3D(0.9824623, 0, 0.18646145, 0, 1, 0, -0.18646145, 0, 0.9824623, 57.94248, 0.17237937, -54.71411)
 
 [node name="Pflanze Strunk Seerose Flipped6" parent="room_3/Hindernis" unique_id=894696870 instance=ExtResource("37_vgnxx")]
-transform = Transform3D(-0.31243175, 0, 0.9499402, 0, 1, 0, -0.9499402, 0, -0.31243175, 73.7509, 0.17237937, -52.664177)
+transform = Transform3D(-0.31243175, 0, 0.9499402, 0, 1, 0, -0.9499402, 0, -0.31243175, 72.791985, 0.17237937, -50.50001)
 
 [node name="Pflanze Strunk Seerose Flipped3" parent="room_3/Hindernis" unique_id=214587621 instance=ExtResource("37_vgnxx")]
 transform = Transform3D(0.5943897, 0, 0.11280918, 0, 0.605, 0, -0.11280918, 0, 0.5943897, 80.31576, 0.17237937, -70.4974)
@@ -474,7 +475,7 @@ transform = Transform3D(-0.0068603116, 0.025308901, 0.31892383, 0.048267208, 0.3
 transform = Transform3D(-0.0068603116, 0.025308901, 0.31892383, 0.048267208, 0.31542763, -0.023993194, -0.31626442, 0.04759051, -0.010579758, 65.65874, -0.08036816, -39.542202)
 
 [node name="Mush Fancy Big Sep14" parent="room_3/Hindernis" unique_id=79809996 instance=ExtResource("34_ggjn3")]
-transform = Transform3D(0.20052767, -0.10735161, 0.22508729, -0.0067250133, 0.286399, 0.14258452, -0.24928577, -0.094080806, 0.17721562, 64.11878, 0.09180462, -31.608868)
+transform = Transform3D(0.20052767, -0.10735161, 0.22508729, -0.0067250133, 0.286399, 0.14258452, -0.24928577, -0.094080806, 0.17721562, 64.11878, 0.09180462, -32.909008)
 
 [node name="Mush Fancy Big Sep6" parent="room_3/Hindernis" unique_id=511320335 instance=ExtResource("34_ggjn3")]
 transform = Transform3D(0.2018886, -0.029364998, 0.020091925, 0.030921185, 0.20207082, -0.015370638, -0.01760309, 0.018167917, 0.20343317, 65.11909, -0.08036816, -39.542202)
@@ -491,17 +492,23 @@ transform = Transform3D(0.35228497, 0.10739541, -0.3455236, -0.06889011, 0.49332
 [node name="Mush Fancy Big Sep12" parent="room_3/Hindernis" unique_id=1843310127 instance=ExtResource("34_ggjn3")]
 transform = Transform3D(-0.16321817, -0.054122638, -0.14510538, -0.07237051, 0.21303459, 0.0019447266, 0.1369209, 0.04808341, -0.17194664, 58.233124, 0.35296977, -63.040207)
 
+[node name="Mush Fancy Big Sep15" parent="room_3/Hindernis" unique_id=386235865 instance=ExtResource("34_ggjn3")]
+transform = Transform3D(0.1563579, 0.054507382, -0.15233564, -0.0723705, 0.21303456, 0.0019447291, 0.1447056, 0.047646813, 0.16557497, 57.756447, 0.17238605, -60.995464)
+
 [node name="Mush Fancy Big Sep13" parent="room_3/Hindernis" unique_id=1343959349 instance=ExtResource("34_ggjn3")]
 transform = Transform3D(0.082489744, 0.057189398, -0.14335206, -0.06788346, 0.15942009, 0.024537127, 0.13860837, 0.044041, 0.09732993, 58.97064, 0.37185717, -63.31091)
 
 [node name="Mush Fancy Big Sep9" parent="room_3/Hindernis" unique_id=1440216236 instance=ExtResource("34_ggjn3")]
-transform = Transform3D(-0.04991665, -0.23550215, -0.34416133, 0.044075266, 0.34169737, -0.24020877, 0.41468745, -0.064665295, -0.015896592, 65.7942, -0.08036816, -49.49458)
+transform = Transform3D(-0.04991665, -0.23550215, -0.34416133, 0.044075266, 0.34169737, -0.24020877, 0.41468745, -0.064665295, -0.015896592, 64.51417, -0.04233706, -51.879948)
 
 [node name="Mush Fancy Big Sep10" parent="room_3/Hindernis" unique_id=2021118329 instance=ExtResource("34_ggjn3")]
-transform = Transform3D(-0.60294527, 0.0909997, -0.016615534, 0.09200936, 0.60128397, -0.04573703, 0.009555079, -0.047714278, -0.608056, 66.33249, -0.08036816, -49.456234)
+transform = Transform3D(-0.60294527, 0.0909997, -0.016615534, 0.09200936, 0.60128397, -0.04573703, 0.009555079, -0.047714278, -0.608056, 65.05246, -0.04233706, -51.841602)
 
 [node name="Felsen Big2" parent="room_3/Hindernis" unique_id=515008406 instance=ExtResource("32_bmb1w")]
 transform = Transform3D(-0.116365865, 0, -0.33538634, 0, 0.35500005, 0, 0.33538634, 0, -0.116365865, 78.586296, 0, -59.162445)
+
+[node name="Felsen Big3" parent="room_3/Hindernis" unique_id=504336661 instance=ExtResource("32_bmb1w")]
+transform = Transform3D(0.3331632, 0, -0.12258577, 0, 0.35500005, 0, 0.12258577, 0, 0.3331632, 74.824585, 0.22080517, -45.537544)
 
 [node name="Pflanze Markise Test3" parent="room_3/Hindernis" unique_id=735662175 instance=ExtResource("33_bmb1w")]
 transform = Transform3D(0.74429566, 0, 0.032388527, 0, 0.745, 0, -0.032388527, 0, 0.74429566, 68.57946, 0, -69.106316)
@@ -513,10 +520,10 @@ transform = Transform3D(0.52736044, 0, 0.20277059, 0, 0.56500006, 0, -0.20277059
 transform = Transform3D(0.9824623, 0, 0.18646145, 0, 1, 0, -0.18646145, 0, 0.9824623, 57.94248, 0.17237937, -54.71411)
 
 [node name="Pflanze Strunk Seerose Flipped5" parent="room_3/Hindernis" unique_id=807726886 instance=ExtResource("37_vgnxx")]
-transform = Transform3D(-0.90144694, 0, -0.4328897, 0, 1, 0, 0.4328897, 0, -0.90144694, 66.15185, 0.17237937, -32.73784)
+transform = Transform3D(-0.9840714, 0, 0.1777744, 0, 1, 0, -0.1777744, 0, -0.9840714, 66.31725, 0.17237937, -32.732445)
 
 [node name="Branch 5" parent="room_3/Hindernis" unique_id=1395835702 instance=ExtResource("20_brsqh")]
-transform = Transform3D(0.21745439, 0, -0.220938, 0, 0.30999997, 0, 0.220938, 0, 0.21745439, 69.316414, 0.1461088, -54.840786)
+transform = Transform3D(0.24477455, 0.00029022957, -0.19022445, -0.00030270443, 0.3099998, 8.3463616e-05, 0.19022442, 0.00011984534, 0.24477471, 69.237175, 0.1461088, -54.66084)
 
 [node name="Branch 6" parent="room_3/Hindernis" unique_id=497435900 instance=ExtResource("20_brsqh")]
 transform = Transform3D(-0.29138038, 0, 0.105818115, 0, 0.30999997, 0, -0.105818115, 0, -0.29138038, 58.58378, 0.1461088, -48.985096)
@@ -530,17 +537,23 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 76.590546, 0.17237794, -60.35
 [node name="Pflanze Strunk Seerose2" parent="room_3/Hindernis" unique_id=517261979 instance=ExtResource("34_2xgn5")]
 transform = Transform3D(1.0960453, 0, -0.09319299, 0, 1.1, 0, 0.09319299, 0, 1.0960453, 54.60623, 0.17237794, -42.30721)
 
-[node name="Water Img Test2" parent="room_3" unique_id=1530241436 instance=ExtResource("25_4knij")]
-transform = Transform3D(0.6184083, 0.7858568, 3.435089e-08, 0, -4.371138e-08, 0.99999976, 0.78585684, -0.61840826, -2.7031481e-08, 62.382828, 0.38063002, -58.910454)
+[node name="Water7" parent="room_3" unique_id=1603130472 instance=ExtResource("49_6022h")]
+transform = Transform3D(2.3550625, 0, 1.7765641, 0, 2.9499998, 0, -1.7765641, 0, 2.3550625, 79.24499, 0.14171314, -65.04118)
 
-[node name="Water Img Test5" parent="room_3" unique_id=747241397 instance=ExtResource("25_4knij")]
-transform = Transform3D(0.6184083, 0.7858568, 3.435089e-08, 0, -4.371138e-08, 0.99999976, 0.78585684, -0.61840826, -2.7031481e-08, 69.67689, 0.19032669, -50.34287)
+[node name="Water11" parent="room_3" unique_id=1787603966 instance=ExtResource("49_6022h")]
+transform = Transform3D(2.3550625, 0, 1.7765641, 0, 2.9499998, 0, -1.7765641, 0, 2.3550625, 82.8106, 0.14171314, -60.391464)
 
-[node name="Water Img Test6" parent="room_3" unique_id=843868601 instance=ExtResource("25_4knij")]
-transform = Transform3D(0.7990574, -0.6012546, -2.628167e-08, 2.7919244e-15, -4.3711385e-08, 0.99999976, -0.60125464, -0.79905736, -3.4927904e-08, 70.70869, 0.017564297, -43.379387)
+[node name="Water8" parent="room_3" unique_id=1675258497 instance=ExtResource("49_6022h")]
+transform = Transform3D(1.6575174, 0, -2.1692252, 0, 2.73, 0, 2.1692252, 0, 1.6575174, 62.74221, 0.14171314, -59.07649)
 
-[node name="Water Img Test3" parent="room_3" unique_id=1907200978 instance=ExtResource("25_4knij")]
-transform = Transform3D(0.94302833, -0.7420901, -3.2437786e-08, 0, -5.2453668e-08, 1.2, -0.7420901, -0.94302833, -4.1221078e-08, 79.38283, 0.38063002, -64.91045)
+[node name="Water12" parent="room_3" unique_id=572377677 instance=ExtResource("49_6022h")]
+transform = Transform3D(2.2683167, 0, 1.7088997, 0, 2.84, 0, -1.7088997, 0, 2.2683167, 54.07851, 0.14171314, -57.87919)
+
+[node name="Water10" parent="room_3" unique_id=649726204 instance=ExtResource("49_6022h")]
+transform = Transform3D(2.3488395, 0, 1.8094687, 0, 2.9649997, 0, -1.8094687, 0, 2.3488395, 70.55349, 0.14171314, -43.7944)
+
+[node name="Water9" parent="room_3" unique_id=787896728 instance=ExtResource("49_6022h")]
+transform = Transform3D(1.3098503, 0, -2.3854704, 0, 2.255, 0, 1.7142268, 0, 1.8227512, 68.96989, 0.14171314, -51.067753)
 
 [node name="Archway Small4" parent="room_3" unique_id=1145355477 instance=ExtResource("19_7q44m")]
 transform = Transform3D(0.2655031, 0, -0.37564355, 0, 0.45999998, 0, 0.37564355, 0, 0.2655031, 72.516754, 0.13613556, -66.78375)
@@ -668,7 +681,7 @@ transform = Transform3D(-0.07470321, -0.20816344, 0.22430427, -0.18018019, 0.216
 transform = Transform3D(0.11630787, 0, 0.1438662, 0, 0.185, 0, -0.1438662, 0, 0.11630787, 92.80999, 0, -71.47299)
 
 [node name="Pflanze Blume4" parent="brunnen 4/Hindernisse" unique_id=1180654483 instance=ExtResource("6_67bsf")]
-transform = Transform3D(-0.23344538, 0, -0.97236985, 0, 1, 0, 0.97236985, 0, -0.23344538, 62.274582, 0.27, -63.36634)
+transform = Transform3D(-0.23344538, 0, -0.97236985, 0, 1, 0, 0.97236985, 0, -0.23344538, 61.81257, 0.27, -63.36634)
 
 [node name="Tree Small 3" parent="brunnen 4/Hindernisse" unique_id=335778594 instance=ExtResource("17_bmb1w")]
 transform = Transform3D(0.8660254, 0, 0.49999994, 0, 1, 0, -0.49999994, 0, 0.8660254, 79.87982, 0.41446304, -88.004486)
@@ -891,19 +904,13 @@ transform = Transform3D(0.2763181, 0, -0.34881702, 0, 0.445, 0, 0.34881702, 0, 0
 [node name="Archway Big Sumpfranken" parent="room 5/Archway4" unique_id=2139323028 instance=ExtResource("24_ursnl")]
 transform = Transform3D(0.9989282, 0, -0.04627654, 0, 1, 0, 0.04627654, 0, 0.9989282, 0.012767792, 0, 0.08513641)
 
-[node name="Water Img Test4" parent="room 5" unique_id=1938373206 instance=ExtResource("25_4knij")]
-transform = Transform3D(0.94302833, -0.7420901, -3.2437786e-08, 0, -5.2453668e-08, 1.2, -0.7420901, -0.94302833, -4.1221078e-08, 129.2851, 0.38063002, -116.150566)
-
-[node name="Water Img Test5" parent="room 5" unique_id=383614036 instance=ExtResource("25_4knij")]
-transform = Transform3D(-0.72822946, -0.9537725, -4.1690715e-08, 2.6364337e-15, -5.245367e-08, 1.2000002, -0.9537725, 0.72822946, 3.1831917e-08, 149.43939, 0.38063002, -116.50225)
-
-[node name="Water Img Test6" parent="room 5" unique_id=1402990579 instance=ExtResource("25_4knij")]
-transform = Transform3D(0.94073695, -0.74499273, -3.2564667e-08, -1.3713819e-15, -5.2453682e-08, 1.2000002, -0.74499273, -0.94073695, -4.1120924e-08, 158.08727, 0.38063002, -128.78311)
+[node name="Water11" parent="room 5" unique_id=1389724808 instance=ExtResource("49_6022h")]
+transform = Transform3D(2.3550625, 0, 1.7765641, 0, 2.9499998, 0, -1.7765641, 0, 2.3550625, 129.32652, 0.14171314, -115.936035)
 
 [node name="room 6" type="Node" parent="." unique_id=673123624]
 
 [node name="Bodenplatte Eben4" parent="room 6" unique_id=2085162636 groups=["geometry"] instance=ExtResource("26_ursnl")]
-transform = Transform3D(-1.613304, 0, -1.5427567, 0, 2.9850001, 0, 1.2469032, 0, -1.9960939, 147.5571, -0.19362879, -125.103645)
+transform = Transform3D(-1.613304, 0, -1.5427567, 0, 2.9850001, 0, 1.2469032, 0, -1.9960939, 147.5571, -0.55225897, -125.103645)
 
 [node name="mauernCol" type="Node" parent="room 6" unique_id=595529456]
 
@@ -918,6 +925,9 @@ transform = Transform3D(0.16396296, 0, 0.12304937, 0, 0.205, 0, -0.12304937, 0, 
 
 [node name="Mauer Lang 7" parent="room 6/mauernCol" unique_id=1536747409 instance=ExtResource("28_8lt86")]
 transform = Transform3D(-0.13229859, 0, 0.17577565, 0, 0.22, 0, -0.17577565, 0, -0.13229859, 147.84814, 0.22758293, -123.27841)
+
+[node name="Mauer Lang 9" parent="room 6/mauernCol" unique_id=1673397079 instance=ExtResource("28_8lt86")]
+transform = Transform3D(-0.13229859, 0, 0.17577565, 0, 0.22, 0, -0.17577565, 0, -0.13229859, 144.1295, 0.22758293, -109.63757)
 
 [node name="Mauer Lang 6" parent="room 6/mauernCol" unique_id=1608512705 instance=ExtResource("28_8lt86")]
 transform = Transform3D(0.13163713, 0, -0.17627157, 0, 0.22, 0, 0.17627157, 0, 0.13163713, 157.23547, 0.16438651, -121.55624)
@@ -1081,6 +1091,21 @@ transform = Transform3D(0.2763181, 0, -0.34881702, 0, 0.445, 0, 0.34881702, 0, 0
 
 [node name="Archway Big Sumpfranken" parent="room 6/Archway3" unique_id=2077453563 instance=ExtResource("24_ursnl")]
 transform = Transform3D(0.9989282, 0, -0.04627654, 0, 1, 0, 0.04627654, 0, 0.9989282, 0.012767792, 0, 0.08513641)
+
+[node name="Water12" parent="room 6" unique_id=1621353249 instance=ExtResource("49_6022h")]
+transform = Transform3D(1.6750779, 0, -2.212406, 0, 2.775, 0, 2.212406, 0, 1.6750779, 149.1155, 0.14171314, -116.74977)
+
+[node name="Water14" parent="room 6" unique_id=256354666 instance=ExtResource("49_6022h")]
+transform = Transform3D(1.6750779, 0, -2.212406, 0, 2.775, 0, 2.212406, 0, 1.6750779, 149.1155, 0.14171314, -107.57036)
+
+[node name="Water15" parent="room 6" unique_id=2035204848 instance=ExtResource("49_6022h")]
+transform = Transform3D(1.6750779, 0, -2.212406, 0, 2.775, 0, 2.212406, 0, 1.6750779, 158.0213, 0.14171314, -114.07982)
+
+[node name="Water16" parent="room 6" unique_id=2131487189 instance=ExtResource("49_6022h")]
+transform = Transform3D(1.6750779, 0, -2.212406, 0, 2.775, 0, 2.212406, 0, 1.6750779, 154.92107, 0.14171314, -109.077644)
+
+[node name="Water13" parent="room 6" unique_id=1027803498 instance=ExtResource("49_6022h")]
+transform = Transform3D(-2.1557124, 0, -1.5922639, 0, 2.68, 0, 1.5922639, 0, -2.1557124, 157.86586, 0.14171314, -128.17139)
 
 [node name="boss 7" type="Node" parent="." unique_id=1501100055]
 
@@ -1248,3 +1273,9 @@ transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 85.82423, 0.2445674,
 
 [node name="Mauer Klein 11" parent="MauernColOG" unique_id=1251995223 instance=ExtResource("17_ifx5e")]
 transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 91.07469, 0.16690254, -8.174175)
+
+[node name="Water" parent="." unique_id=1331583505 instance=ExtResource("49_6022h")]
+transform = Transform3D(1.9384055, 0, 1.2286615, 0, 2.2949998, 0, -1.2286615, 0, 1.9384055, 23.522581, 0.14448929, 1.0527921)
+
+[node name="Water2" parent="." unique_id=262507377 instance=ExtResource("49_6022h")]
+transform = Transform3D(2.575621, 0, 1.8458005, 0, 2.2949998, 0, -1.6325616, 0, 2.9120386, 26.019308, 0.28749418, 6.537577)
