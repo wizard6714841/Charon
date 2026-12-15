@@ -20,7 +20,7 @@ const dead_zone := 0.5
 ##Wie schnell sich der Character drehen soll
 const smooth := 10.0
 
-#@onready var animations_player : AnimationPlayer = $AnimationPlayer
+@onready var animations_player : AnimationPlayer = $AnimationPlayer
 @onready var state_chart : StateChart = $StateChart
 @onready var attack_speed_timer: Timer = $attack_speed_timer
 @onready var animation_tree: AnimationTree = $AnimationTree
@@ -29,7 +29,7 @@ const smooth := 10.0
 @onready var playback_attack: AnimationNodeStateMachinePlayback = animation_tree["parameters/Attack_Animations/playback"]
 @onready var playback_health: AnimationNodeStateMachinePlayback = animation_tree["parameters/Health_Animations/playback"]
 
-enum {ATTACK_01, ATTACK_02, BOOMERANG, DRUCKWELLE, SEELENBOMBE,
+enum {ATTACK_01, ATTACK_01_HOLD, ATTACK_02,ATTACK_02_HOLD, BOOMERANG, DRUCKWELLE, SEELENBOMBE,
 	DODGE, DEATH, HEAL, HIT, IDLE, WALK}
 
 var current_Anim : int
@@ -72,10 +72,16 @@ func update_animation_parameters() -> void:
 	match current_Anim:
 		ATTACK_01:
 			playback_parameters.travel("Attack_Animations")
-			playback_attack.travel("Angriff_01")
+			playback_attack.travel("Angriff_01_Hit")
+		ATTACK_01_HOLD:
+			playback_parameters.travel("Attack_Animations")
+			playback_attack.travel("Angriff_01_Hold")
 		ATTACK_02:
 			playback_parameters.travel("Attack_Animations")
-			playback_attack.travel("Angriff_02")
+			playback_attack.travel("Angriff_02_Hit")
+		ATTACK_02_HOLD:
+			playback_parameters.travel("Attack_Animations")
+			playback_attack.travel("Angriff_02_Hold")
 		BOOMERANG:
 			playback_parameters.travel("Attack_Animations")
 			playback_attack.travel("Boomerang")
@@ -136,13 +142,13 @@ func _physics_process(delta):
 	
 	
 	if current_Anim == ATTACK_01 or current_Anim == ATTACK_02:
-		if playback_attack.get_current_play_position() >= 0.1 and playback_attack.get_current_play_position() <= 0.6:
+		if animations_player.current_animation_position >= 0.4:
 			hurt_box.disabled = false
+			var attack_direction = transform.basis.z.normalized()
+			velocity = attack_direction * 0.5
+			move_and_slide()
 		else:
 			hurt_box.disabled = true
-		var attack_direction = transform.basis.z.normalized()
-		velocity = attack_direction * 0.7
-		move_and_slide()
 		return
 	
 	if Input.is_action_just_pressed("dodge_roll") and can_dodge:
@@ -164,7 +170,7 @@ func _physics_process(delta):
 			velocity.x = move_toward(velocity.x, 0, speed)
 			velocity.z = move_toward(velocity.z, 0, speed)
 	
-	var locked := is_dodgeing or current_Anim == ATTACK_01 or current_Anim == ATTACK_02
+	var locked := is_dodgeing or playback_parameters.get_current_node() == &"Attack_Animations"
 	
 	if not locked:
 		if velocity != Vector3.ZERO:
@@ -192,10 +198,11 @@ func _physics_process(delta):
 				var target_angle := atan2(to_target.x, to_target.z)
 				rotation.y = lerp_angle(rotation.y, target_angle, smooth * delta)
 	else:
-		# --- Rotation in Bewegungsrichtung ---
-		if velocity.x != 0 or velocity.z != 0:
-			var target_angle := atan2(velocity.x, velocity.z)
-			rotation.y = lerp_angle(rotation.y, target_angle, smooth * delta)   
+		pass
+	# --- Rotation in Bewegungsrichtung ---
+	if velocity.x != 0 or velocity.z != 0:
+		var target_angle := atan2(velocity.x, velocity.z)
+		rotation.y = lerp_angle(rotation.y, target_angle, smooth * delta)   
 
 
 func _on_idle_state_state_entered() -> void:
@@ -232,15 +239,12 @@ func _on_run_state_state_physics_processing(_delta: float) -> void:
 
 func _on_attack_state_state_entered() -> void:
 	if second_attack == true:
-		if playback_attack.get_current_play_position() >= 0.5:
-			current_Anim = ATTACK_02
-			second_attack = false
+		current_Anim = ATTACK_02
+		second_attack = false
 	elif current_Anim == ATTACK_01:
-		if playback_attack.get_current_play_position() >= 0.1 and playback_attack.get_current_play_position() <= 0.95:
+		if playback_attack.get_current_play_position() <= 0.4:
 			second_attack = true
 	else:
-		if current_Anim == ATTACK_02:
-			await playback_attack.state_finished
 		current_Anim = ATTACK_01
 	if attack_speed_timer.is_stopped():
 		attack_speed_timer.start()
