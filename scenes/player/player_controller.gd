@@ -29,7 +29,7 @@ const smooth := 10.0
 @onready var playback_attack: AnimationNodeStateMachinePlayback = animation_tree["parameters/Attack_Animations/playback"]
 @onready var playback_health: AnimationNodeStateMachinePlayback = animation_tree["parameters/Health_Animations/playback"]
 
-enum {ATTACK_01, ATTACK_01_HOLD, ATTACK_02,ATTACK_02_HOLD, BOOMERANG, DRUCKWELLE, SEELENBOMBE,
+enum {ATTACK_01, ATTACK_01_HOLD, ATTACK_02, ATTACK_02_HOLD, ATTACK_03, BOOMERANG, DRUCKWELLE, SEELENBOMBE,
 	DODGE, DEATH, HEAL, HIT, IDLE, WALK}
 
 var current_Anim : int
@@ -82,6 +82,9 @@ func update_animation_parameters() -> void:
 		ATTACK_02_HOLD:
 			playback_parameters.travel("Attack_Animations")
 			playback_attack.travel("Angriff_02_Hold")
+		ATTACK_03:
+			playback_parameters.travel("Attack_Animations")
+			playback_attack.travel("Angriff_03_Hit")
 		BOOMERANG:
 			playback_parameters.travel("Attack_Animations")
 			playback_attack.travel("Boomerang")
