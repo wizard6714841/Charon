@@ -1,10 +1,15 @@
 extends Node3D
 
-@export var time_to_target = 1
+@export var time_to_target = 0.5
+@export var time_to_die = 2.0
 @export var projektil : Node3D
 @export var explosion : Node3D
+@export var collisionshape : CollisionShape3D
 
-	## Gibt den Punkt zurück auf den die Maus zeigt, null bei keinem Treffer
+var has_start : bool = false
+var target : Vector3
+
+## Gibt den Punkt zurück auf den die Maus zeigt, null bei keinem Treffer
 func mouse() -> Vector3:
 	var camera = get_tree().root.get_camera_3d()
 	var mouse_pos := get_viewport().get_mouse_position()
@@ -28,22 +33,37 @@ func enable_children(parent : Node3D) -> void:
 	for i in children:
 		i.visible = true
 
+func enable_dmg() -> void:
+	collisionshape.disabled = false
+
 func _on_tree_entered() -> void:
 	
-	disable_children()
-	
-	enable_children(projektil)
-	
-	var target = mouse()
+	target = mouse()
 	if(target == Vector3(-1,-1,-1)):
 		queue_free()
 		return
 	target.y = 0
+	disable_children()
+	enable_children(projektil)
 	
-	print(target)
-	position = target
+	get_tree().call_group("player","_on_start_asked")
+
+
+func _on_start_recieved(start : Vector3) -> void:
+	if has_start:
+		return
+	position = start
+	has_start = true
+	
+	var twee = self.create_tween()
+	twee.tween_property(self,"position",target,time_to_target)
+	
+	await twee.finished
 	
 	disable_children()
 	enable_children(explosion)
+	enable_dmg()
 	
-	pass
+	await get_tree().create_timer(time_to_die).timeout
+	
+	queue_free()
