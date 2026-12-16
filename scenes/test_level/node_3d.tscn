@@ -1,9 +1,13 @@
 [gd_scene format=3 uid="uid://bx1bsl10k6n0u"]
 
 [ext_resource type="Script" uid="uid://bvmffaevtu1da" path="res://scenes/test_level/test_for_skill.gd" id="1_dyymy"]
+[ext_resource type="Script" uid="uid://6qcvjmymlqvr" path="res://scenes/test_level/player_dummy.gd" id="2_0f3bn"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_adwej"]
 size = Vector3(100, 0.1, 100)
+
+[sub_resource type="BoxMesh" id="BoxMesh_l2ewf"]
+size = Vector3(2, 2, 2)
 
 [node name="Node3D" type="Node3D" unique_id=458838446]
 script = ExtResource("1_dyymy")
@@ -11,8 +15,23 @@ script = ExtResource("1_dyymy")
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=520064342]
 mesh = SubResource("BoxMesh_adwej")
 
+[node name="PlayerDummy" type="MeshInstance3D" parent="." unique_id=610850333 groups=["player"]]
+transform = Transform3D(0.9993894, 0.029810775, -0.018223904, -0.029511478, 0.99942863, 0.01647788, 0.018704697, -0.015930016, 0.99969816, 18.308046, 0, -20.140974)
+mesh = SubResource("BoxMesh_l2ewf")
+script = ExtResource("2_0f3bn")
+
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1822192423]
 transform = Transform3D(-0.13636634, -0.17196482, 0.9756189, -0.023804832, 0.9851031, 0.17030922, -0.9903724, 0, -0.1384285, 53.331787, 5, 0)
 
+<<<<<<< Updated upstream
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1614273541]
 transform = Transform3D(0.6383281, -0.7697644, 0, 0.7697644, 0.6383281, 0, 0, 0, 1, 0, 84.93701, 0)
+=======
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1343400515]
+transform = Transform3D(-0.314814, 0.94915336, 0, -0.94915336, -0.314814, 0, 0, 0, 1, 0, 7.0218287, 0)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=2036060556]
+transform = Transform3D(-0.31481403, 0.9491534, 0, -0.9491534, -0.31481403, 0, 0, 0, 1, 0, 7.0218287, 0)
+omni_range = 1324.02
+omni_attenuation = 0.0
+>>>>>>> Stashed changes

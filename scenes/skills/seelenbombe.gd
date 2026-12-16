@@ -1,8 +1,13 @@
 extends Node3D
 
-@export var time_to_target = 1
+@export var time_to_target = 0.5
+@export var time_to_die = 2.0
 @export var projektil : Node3D
 @export var explosion : Node3D
+@export var collisionshape : CollisionShape3D
+
+var has_start : bool = false
+var target : Vector3
 
 func _ready() -> void:
 	Signalsglobal.PlayerPositionAntwort.connect(bewegung)
@@ -33,21 +38,32 @@ func enable_children(parent : Node3D) -> void:
 	for i in children:
 		i.visible = true
 
+func enable_dmg() -> void:
+	collisionshape.disabled = false
+
 func _on_tree_entered() -> void:
+<<<<<<< Updated upstream
 		Signalsglobal.PlayerPositionFrage.emit()
 
 
 func bewegung(Player_Position : Vector3) -> void:
+=======
+	target = mouse()
+>>>>>>> Stashed changes
 	disable_children()
-	
 	enable_children(projektil)
 	
+<<<<<<< Updated upstream
 	var target = mouse()
 	if(target == Vector3(-1.0,-1.0,-1.0)):
+=======
+	if(target == Vector3(-1,-1,-1)):
+>>>>>>> Stashed changes
 		queue_free()
 		return
 	target.y = 0
 	
+<<<<<<< Updated upstream
 	var start = Player_Position
 	
 	position = start
@@ -58,8 +74,25 @@ func bewegung(Player_Position : Vector3) -> void:
 	var tween = get_tree().create_tween()
 	tween.tween_property(self, "position", target, time_to_target)
 	await tween.finished
+=======
+	get_tree().call_group("player", "_on_start_asked")
+
+func _on_start_recieved(start : Vector3) -> void:
+	if has_start:
+		return
+	position = start
+	has_start = true
+	
+	var twee = self.create_tween()
+	twee.tween_property(self,"position",target,time_to_target)
+	
+	await twee.finished
+>>>>>>> Stashed changes
 	
 	disable_children()
 	enable_children(explosion)
+	enable_dmg()
 	
-	pass
+	await get_tree().create_timer(time_to_die).timeout
+	
+	queue_free()

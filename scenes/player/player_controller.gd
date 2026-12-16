@@ -247,7 +247,14 @@ func _on_attack_timer_timeout() -> void:
 
 func _on_hit_state_state_entered() -> void:
 	current_Anim = HIT
+<<<<<<< Updated upstream
 	await animations_player.animation_finished
 
 func on_position_frage() -> void:
 	Signalsglobal.PlayerPositionAntwort.emit(position)
+=======
+	await playback_health.state_finished
+
+func _on_start_asked() -> void:
+	get_tree().call_group("skill","_on_start_recieved", position)
+>>>>>>> Stashed changes

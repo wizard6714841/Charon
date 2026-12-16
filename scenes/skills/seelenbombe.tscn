@@ -18,7 +18,11 @@ material = SubResource("StandardMaterial3D_5itin")
 radius = 2.0
 height = 4.0
 
+<<<<<<< Updated upstream
 [sub_resource type="ViewportTexture" id="ViewportTexture_48g4p"]
+=======
+[sub_resource type="ViewportTexture" id="ViewportTexture_5itin"]
+>>>>>>> Stashed changes
 viewport_path = NodePath("SubViewport")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_nojmi"]
@@ -27,10 +31,18 @@ viewport_path = NodePath("SubViewport")
 height = 0.25
 radius = 4.0
 
+<<<<<<< Updated upstream
 [node name="Seelenbombe" type="Node3D" unique_id=2021182281 node_paths=PackedStringArray("projektil", "explosion")]
 script = ExtResource("1_nojmi")
 projektil = NodePath("projektil")
 explosion = NodePath("explosion")
+=======
+[node name="Seelenbombe" type="Node3D" unique_id=2021182281 node_paths=PackedStringArray("projektil", "explosion", "collisionshape") groups=["skill"]]
+script = ExtResource("1_nojmi")
+projektil = NodePath("projektil")
+explosion = NodePath("explosion")
+collisionshape = NodePath("HealthComponent/HurtBox/CollisionShape3D")
+>>>>>>> Stashed changes
 
 [node name="explosion" type="Node3D" parent="." unique_id=1434415034]
 
@@ -71,6 +83,11 @@ transform = Transform3D(0.9999999, 0, 0, 0, 0.99999976, 0, 0, 0, 0.9999999, 0, 0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="HealthComponent/HurtBox" unique_id=722818553 groups=["weapon"]]
 shape = SubResource("CylinderShape3D_5itin")
+<<<<<<< Updated upstream
+=======
+disabled = true
+debug_fill = false
+>>>>>>> Stashed changes
 
 [connection signal="tree_entered" from="." to="." method="_on_tree_entered"]
 [connection signal="body_entered" from="HealthComponent/HitBox" to="HealthComponent" method="_on_hit_box_body_entered"]
