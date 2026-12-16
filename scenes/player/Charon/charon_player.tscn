@@ -1,16 +1,16 @@
 [gd_scene format=4 uid="uid://5j7ehjoto00t"]
 
 [ext_resource type="Script" uid="uid://ft4xtenin6ie" path="res://scenes/player/player_controller.gd" id="1_akn2t"]
-[ext_resource type="Texture2D" uid="uid://ccxjaevy2j6lo" path="res://assets/character/charon/textures/Charon_Texture_Color.png" id="2_0ls08"]
+[ext_resource type="Texture2D" uid="uid://bo0myc3u8w2nq" path="res://assets/character/charon/textures/Charon_Texture_Color.png" id="2_0ls08"]
 [ext_resource type="Animation" uid="uid://bvg5iuyf0fdd0" path="res://assets/character/charon/animations/charon_dodge_01.res" id="2_hb2ia"]
-[ext_resource type="Texture2D" uid="uid://bshphxvykdqj8" path="res://assets/character/charon/textures/Charon_Textur_Emission.png" id="3_gvodq"]
+[ext_resource type="Texture2D" uid="uid://ie0hb032mbdu" path="res://assets/character/charon/textures/Charon_Textur_Emission.png" id="3_gvodq"]
 [ext_resource type="Animation" uid="uid://bdwvt8n11m5iq" path="res://assets/character/charon/animations/charon_laufen_01.res" id="3_lisbd"]
 [ext_resource type="Animation" uid="uid://dy2v6fqnptoyc" path="res://assets/character/charon/animations/charon_death_01.res" id="3_pglhs"]
-[ext_resource type="Texture2D" uid="uid://dohx8183yu4q5" path="res://assets/character/charon/textures/Charon_Textur_Metallic.png" id="4_0dn2s"]
+[ext_resource type="Texture2D" uid="uid://5sslqp04fhs3" path="res://assets/character/charon/textures/Charon_Textur_Metallic.png" id="4_0dn2s"]
 [ext_resource type="Animation" uid="uid://mfxbx7gknqi3" path="res://assets/character/charon/animations/charon_schwert_angriff_02.res" id="5_0pd3v"]
 [ext_resource type="Animation" uid="uid://chgmh0r5b2us5" path="res://assets/character/charon/animations/charon_hit_01.res" id="5_68ap4"]
 [ext_resource type="Script" uid="uid://couw105c3bde4" path="res://addons/godot_state_charts/state_chart.gd" id="6_68ap4"]
-[ext_resource type="Texture2D" uid="uid://cnhmsfem7ftme" path="res://assets/character/charon/textures/Charon_Textur_Roughtness.png" id="6_dmy1h"]
+[ext_resource type="Texture2D" uid="uid://slmbx2b5pi3y" path="res://assets/character/charon/textures/Charon_Textur_Roughtness.png" id="6_dmy1h"]
 [ext_resource type="Animation" uid="uid://2ebfxoxwoqf6" path="res://assets/character/charon/animations/charon_stehen_idle_01.res" id="6_pglhs"]
 [ext_resource type="Script" uid="uid://jk2jm1g6q853" path="res://addons/godot_state_charts/compound_state.gd" id="7_hje7m"]
 [ext_resource type="Texture2D" uid="uid://dqdw8egtuaa6x" path="res://assets/character/charon/lamp/mesh/Lampe_Lampe_Color.png" id="7_m1cme"]
@@ -22,7 +22,7 @@
 [ext_resource type="Texture2D" uid="uid://bb7ldtbtlsmbg" path="res://assets/character/charon/lamp/mesh/Lampe_Lampe_Metallic-Lampe_Roughtness.png" id="9_o3rxn"]
 [ext_resource type="Script" uid="uid://dd6t1q0cns7dj" path="res://CustomNodes/health_component.gd" id="10_1s31w"]
 [ext_resource type="Texture2D" uid="uid://mv5ydnntdpuo" path="res://assets/character/charon/lamp/mesh/Lampe_Lampe_Normals.png" id="10_gmflc"]
-[ext_resource type="Animation" uid="uid://dqno6npq76gnv" path="res://assets/character/charon/animations/Cha_Schwert_01_Hit.res" id="11_0ls08"]
+[ext_resource type="Animation" uid="uid://sp7mvpvbuumx" path="res://assets/character/charon/animations/Cha_Schwert_01_Hit.res" id="11_0ls08"]
 [ext_resource type="Animation" uid="uid://cnwrlggkcnvp4" path="res://assets/character/charon/animations/abilities/charon_boomerang.res" id="11_jwsps"]
 [ext_resource type="Animation" uid="uid://c4iub4r2b46a1" path="res://assets/character/charon/animations/Cha_Schwert_01_Hold.res" id="12_2pr8u"]
 [ext_resource type="Animation" uid="uid://bt47opotrha55" path="res://assets/character/charon/animations/Cha_Schwert_01_RTIdle.res" id="13_61o76"]
@@ -335,8 +335,6 @@ advance_mode = 2
 switch_mode = 2
 advance_mode = 2
 
-[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_b1ip6"]
-
 [sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_43vcs"]
 switch_mode = 2
 advance_mode = 2
@@ -349,13 +347,15 @@ advance_mode = 2
 switch_mode = 2
 advance_mode = 2
 
-[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_la3hf"]
-
-[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_36x28"]
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_5n02v"]
 switch_mode = 2
 advance_mode = 2
 
-[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_5n02v"]
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_la3hf"]
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_b1ip6"]
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_36x28"]
 switch_mode = 2
 advance_mode = 2
 
@@ -373,9 +373,9 @@ states/Angriff_02_Hold/position = Vector2(483.40002, 428)
 states/Angriff_02_RTIdle/node = SubResource("AnimationNodeBlendTree_3qykv")
 states/Angriff_02_RTIdle/position = Vector2(286.57617, 428)
 states/Angriff_03_Hit/node = SubResource("AnimationNodeBlendTree_63uw5")
-states/Angriff_03_Hit/position = Vector2(483.40002, 559)
+states/Angriff_03_Hit/position = Vector2(483.40002, 559.448)
 states/Angriff_03_RTIdle/node = SubResource("AnimationNodeBlendTree_gfsua")
-states/Angriff_03_RTIdle/position = Vector2(288.45605, 559)
+states/Angriff_03_RTIdle/position = Vector2(285.0834, 559.16003)
 states/Boomerang/node = SubResource("AnimationNodeBlendTree_ig6gq")
 states/Boomerang/position = Vector2(282.80807, -47.59999)
 states/Druckwelle/node = SubResource("AnimationNodeBlendTree_m2dnl")
@@ -384,8 +384,8 @@ states/End/position = Vector2(-18.720032, 25.024017)
 states/Seelenbombe/node = SubResource("AnimationNodeBlendTree_htxgf")
 states/Seelenbombe/position = Vector2(288.45605, 104.420166)
 states/Start/position = Vector2(483.40002, 10)
-transitions = ["Start", "Boomerang", SubResource("AnimationNodeStateMachineTransition_af48h"), "Start", "Druckwelle", SubResource("AnimationNodeStateMachineTransition_63uw5"), "Start", "Seelenbombe", SubResource("AnimationNodeStateMachineTransition_3a77x"), "Boomerang", "End", SubResource("AnimationNodeStateMachineTransition_jwsps"), "Druckwelle", "End", SubResource("AnimationNodeStateMachineTransition_0ls08"), "Seelenbombe", "End", SubResource("AnimationNodeStateMachineTransition_gvodq"), "Start", "Angriff_01_Hit", SubResource("AnimationNodeStateMachineTransition_hv1xe"), "Angriff_01_Hit", "Angriff_01_Hold", SubResource("AnimationNodeStateMachineTransition_uspbn"), "Angriff_01_Hold", "Angriff_01_RTIdle", SubResource("AnimationNodeStateMachineTransition_doavh"), "Angriff_01_RTIdle", "End", SubResource("AnimationNodeStateMachineTransition_xqkyx"), "Angriff_01_Hold", "Angriff_02_Hit", SubResource("AnimationNodeStateMachineTransition_b1ip6"), "Angriff_02_Hit", "Angriff_02_Hold", SubResource("AnimationNodeStateMachineTransition_43vcs"), "Angriff_02_Hold", "Angriff_02_RTIdle", SubResource("AnimationNodeStateMachineTransition_av4ht"), "Angriff_02_RTIdle", "End", SubResource("AnimationNodeStateMachineTransition_oblol"), "Angriff_02_Hold", "Angriff_03_Hit", SubResource("AnimationNodeStateMachineTransition_la3hf"), "Angriff_03_Hit", "Angriff_03_RTIdle", SubResource("AnimationNodeStateMachineTransition_36x28"), "Angriff_03_RTIdle", "End", SubResource("AnimationNodeStateMachineTransition_5n02v")]
-graph_offset = Vector2(-462, 147)
+transitions = ["Start", "Boomerang", SubResource("AnimationNodeStateMachineTransition_af48h"), "Start", "Druckwelle", SubResource("AnimationNodeStateMachineTransition_63uw5"), "Start", "Seelenbombe", SubResource("AnimationNodeStateMachineTransition_3a77x"), "Boomerang", "End", SubResource("AnimationNodeStateMachineTransition_jwsps"), "Druckwelle", "End", SubResource("AnimationNodeStateMachineTransition_0ls08"), "Seelenbombe", "End", SubResource("AnimationNodeStateMachineTransition_gvodq"), "Start", "Angriff_01_Hit", SubResource("AnimationNodeStateMachineTransition_hv1xe"), "Angriff_01_Hit", "Angriff_01_Hold", SubResource("AnimationNodeStateMachineTransition_uspbn"), "Angriff_01_Hold", "Angriff_01_RTIdle", SubResource("AnimationNodeStateMachineTransition_doavh"), "Angriff_01_RTIdle", "End", SubResource("AnimationNodeStateMachineTransition_xqkyx"), "Angriff_02_Hit", "Angriff_02_Hold", SubResource("AnimationNodeStateMachineTransition_43vcs"), "Angriff_02_Hold", "Angriff_02_RTIdle", SubResource("AnimationNodeStateMachineTransition_av4ht"), "Angriff_02_RTIdle", "End", SubResource("AnimationNodeStateMachineTransition_oblol"), "Angriff_03_RTIdle", "End", SubResource("AnimationNodeStateMachineTransition_5n02v"), "Angriff_02_Hold", "Angriff_03_Hit", SubResource("AnimationNodeStateMachineTransition_la3hf"), "Angriff_01_Hold", "Angriff_02_Hit", SubResource("AnimationNodeStateMachineTransition_b1ip6"), "Angriff_03_Hit", "Angriff_03_RTIdle", SubResource("AnimationNodeStateMachineTransition_36x28")]
+graph_offset = Vector2(71, 273)
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_0ls08"]
 animation = &"charon_dodge_01"
@@ -499,7 +499,7 @@ advance_mode = 2
 
 [sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_vcchk"]
 states/Attack_Animations/node = SubResource("AnimationNodeStateMachine_8x865")
-states/Attack_Animations/position = Vector2(117.4, 365.87997)
+states/Attack_Animations/position = Vector2(116.742294, 365.87997)
 states/Dodge/node = SubResource("AnimationNodeBlendTree_0ls08")
 states/Dodge/position = Vector2(116.71489, 64.4)
 states/Health_Animations/node = SubResource("AnimationNodeStateMachine_xdokn")
@@ -510,7 +510,7 @@ states/Start/position = Vector2(-22.400002, 202.56)
 states/Walk/node = SubResource("AnimationNodeBlendTree_dmy1h")
 states/Walk/position = Vector2(369.84766, 88.56)
 transitions = ["Start", "Idle", SubResource("AnimationNodeStateMachineTransition_2pr8u"), "Idle", "Walk", SubResource("AnimationNodeStateMachineTransition_jnu1q"), "Walk", "Idle", SubResource("AnimationNodeStateMachineTransition_glnpu"), "Idle", "Attack_Animations", SubResource("AnimationNodeStateMachineTransition_a6dgm"), "Idle", "Dodge", SubResource("AnimationNodeStateMachineTransition_htxgf"), "Dodge", "Idle", SubResource("AnimationNodeStateMachineTransition_8x865"), "Idle", "Health_Animations", SubResource("AnimationNodeStateMachineTransition_crmgy"), "Health_Animations", "Idle", SubResource("AnimationNodeStateMachineTransition_3qykv"), "Walk", "Health_Animations", SubResource("AnimationNodeStateMachineTransition_p1adf"), "Walk", "Attack_Animations", SubResource("AnimationNodeStateMachineTransition_ilnkf"), "Walk", "Dodge", SubResource("AnimationNodeStateMachineTransition_y0ats"), "Dodge", "Walk", SubResource("AnimationNodeStateMachineTransition_3rwjf"), "Attack_Animations", "Idle", SubResource("AnimationNodeStateMachineTransition_dmy1h")]
-graph_offset = Vector2(-301, 6)
+graph_offset = Vector2(-218, 125)
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vcchk"]
 radius = 0.225
@@ -627,7 +627,7 @@ bones/11/parent = 10
 bones/11/rest = Transform3D(1, 0, 0, 0, 1, -1.8626451e-08, 0, 1.8626451e-08, 1, 0, 0.15918621, 7.450581e-09)
 bones/11/enabled = true
 bones/11/position = Vector3(0, 0.15918621, 7.450581e-09)
-bones/11/rotation = Quaternion(-0.04173295, -0.06990202, 0.009822435, 0.9966322)
+bones/11/rotation = Quaternion(-0.00035534173, -0.06996634, 8.363625e-05, 0.99754936)
 bones/11/scale = Vector3(1, 1, 1)
 bones/11/skin_scale = Vector3(1, 1, 1)
 bones/12/name = "mixamorig_Spine2"
@@ -651,7 +651,7 @@ bones/14/parent = 13
 bones/14/rest = Transform3D(0.90861756, 0.25961816, 0.32712728, -1.788139e-07, 0.78329676, -0.6216478, -0.41762882, 0.56484, 0.7117174, 1.0593794e-08, 0.16589347, 1.7089769e-07)
 bones/14/enabled = true
 bones/14/position = Vector3(1.0593794e-08, 0.16589347, 1.7089769e-07)
-bones/14/rotation = Quaternion(0.4637709, 0.22402065, -0.032576527, 0.85654545)
+bones/14/rotation = Quaternion(0.4481603, 0.21505816, -0.02066006, 0.86745346)
 bones/14/scale = Vector3(0.9999998, 0.9999998, 0.99999994)
 bones/14/skin_scale = Vector3(1, 1, 1)
 bones/15/name = "mixamorig_LeftForeArm"
@@ -675,7 +675,7 @@ bones/17/parent = 12
 bones/17/rest = Transform3D(1, 0, 0, 0, 0.9994748, -0.032404326, 0, 0.032404326, 0.9994748, 0, 0.20466816, 7.450581e-09)
 bones/17/enabled = true
 bones/17/position = Vector3(0, 0.20466816, 7.450581e-09)
-bones/17/rotation = Quaternion(0.070100315, -0.00044375833, -0.027381698, 0.9971641)
+bones/17/rotation = Quaternion(0.016204292, -7.472337e-09, -1.210998e-10, 0.9998688)
 bones/17/scale = Vector3(1, 1, 1)
 bones/17/skin_scale = Vector3(1, 1, 1)
 bones/18/name = "mixamorig_Head"
@@ -683,7 +683,7 @@ bones/18/parent = 17
 bones/18/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.11611247, 0.07542558)
 bones/18/enabled = true
 bones/18/position = Vector3(0, 0.11611247, 0.07542558)
-bones/18/rotation = Quaternion(0.020363329, 0.26172823, -0.0042223507, 0.9649176)
+bones/18/rotation = Quaternion(8.2934387e-10, 0.26207936, 7.049423e-10, 0.9650463)
 bones/18/scale = Vector3(1, 1, 1)
 bones/18/skin_scale = Vector3(1, 1, 1)
 bones/19/name = "mixamorig_RightShoulder"
@@ -699,7 +699,7 @@ bones/20/parent = 19
 bones/20/rest = Transform3D(0.933362, -0.21841477, -0.28483358, -2.2351738e-08, 0.79354954, -0.6085058, 0.35893616, 0.5679563, 0.7406689, -2.3283064e-09, 0.16589344, 1.3969839e-08)
 bones/20/enabled = true
 bones/20/position = Vector3(-2.3283064e-09, 0.16589344, 1.3969839e-08)
-bones/20/rotation = Quaternion(0.34584424, -0.09638033, -0.21492249, 0.9082461)
+bones/20/rotation = Quaternion(0.3539558, -0.066085726, -0.2342185, 0.90304476)
 bones/20/scale = Vector3(0.9999999, 1.0000001, 0.99999994)
 bones/20/skin_scale = Vector3(1, 1, 1)
 bones/21/name = "mixamorig_RightForeArm"
@@ -749,7 +749,6 @@ mesh = SubResource("ArrayMesh_5g7a1")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1772244412]
 libraries/ = SubResource("AnimationLibrary_odqff")
-autoplay = &"charon_stehen_idle_01"
 
 [node name="AnimationTree" type="AnimationTree" parent="." unique_id=241282564]
 tree_root = SubResource("AnimationNodeStateMachine_vcchk")
