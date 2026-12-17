@@ -78,7 +78,7 @@ func update_animation_parameters() -> void:
 			playback_attack.travel("Angriff_02_Hit")
 		ATTACK_03:
 			playback_parameters.travel("Attack_Animations")
-			playback_attack.travel("Angriff_03_Hit")
+			playback_attack.travel("Angriff_03_WindUp")
 		BOOMERANG:
 			playback_parameters.travel("Attack_Animations")
 			playback_attack.travel("Boomerang")
@@ -144,7 +144,8 @@ func _physics_process(delta):
 							playback_attack.get_current_play_position() > 0.1
 							and playback_attack.get_current_play_position() < 0.4
 							and playback_attack.get_current_node() == "Angriff_01_Hit"
-							or playback_attack.get_current_node() == "Angriff_02_Hit")
+							or playback_attack.get_current_node() == "Angriff_02_Hit"
+							or playback_attack.get_current_node() == "Angriff_02_WindUp")
 		if valide_anim_pos:
 			hurt_box.disabled = false
 			var attack_direction = transform.basis.z.normalized()
