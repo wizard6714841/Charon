@@ -41,6 +41,8 @@ var attack_entered : bool = false
 var health_entered : bool = false
 var applied_anim : int = -1
 
+var skill_1_scene : PackedScene = preload("uid://02cv2ru28njq")
+
 func _ready() -> void:
 	current_Anim = IDLE
 	hurt_box.disabled = true
@@ -148,6 +150,9 @@ func _physics_process(delta):
 	if Input.is_action_just_pressed("dodge_roll") and can_dodge:
 		state_chart.send_event("toDodge")
 	
+	if Input.is_action_just_pressed("skill_1"):
+		get_tree().root.add_child(skill_1_scene.instantiate())
+	
 	# Movement (relativ zur Kamera, nicht zum Charakter)
 	var input_dir := Input.get_vector("left", "right", "forward", "backward")
 	var direction := Vector3(input_dir.x, 0, input_dir.y)
@@ -248,3 +253,6 @@ func _on_attack_state_state_entered() -> void:
 func _on_hit_state_state_entered() -> void:
 	current_Anim = HIT
 	await playback_health.state_finished
+
+func _on_start_asked() -> void:
+	get_tree().call_group("skill","_on_start_recieved", position)
