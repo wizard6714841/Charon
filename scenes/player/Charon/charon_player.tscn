@@ -398,7 +398,7 @@ states/Seelenbombe/node = SubResource("AnimationNodeBlendTree_htxgf")
 states/Seelenbombe/position = Vector2(288.45605, 104.420166)
 states/Start/position = Vector2(483.40002, 10)
 transitions = ["Start", "Boomerang", SubResource("AnimationNodeStateMachineTransition_af48h"), "Start", "Druckwelle", SubResource("AnimationNodeStateMachineTransition_63uw5"), "Start", "Seelenbombe", SubResource("AnimationNodeStateMachineTransition_3a77x"), "Boomerang", "End", SubResource("AnimationNodeStateMachineTransition_jwsps"), "Druckwelle", "End", SubResource("AnimationNodeStateMachineTransition_0ls08"), "Seelenbombe", "End", SubResource("AnimationNodeStateMachineTransition_gvodq"), "Start", "Angriff_01_Hit", SubResource("AnimationNodeStateMachineTransition_hv1xe"), "Angriff_01_Hit", "Angriff_01_Hold", SubResource("AnimationNodeStateMachineTransition_uspbn"), "Angriff_01_Hold", "Angriff_01_RTIdle", SubResource("AnimationNodeStateMachineTransition_doavh"), "Angriff_01_RTIdle", "End", SubResource("AnimationNodeStateMachineTransition_xqkyx"), "Angriff_02_Hit", "Angriff_02_Hold", SubResource("AnimationNodeStateMachineTransition_43vcs"), "Angriff_02_Hold", "Angriff_02_RTIdle", SubResource("AnimationNodeStateMachineTransition_av4ht"), "Angriff_02_RTIdle", "End", SubResource("AnimationNodeStateMachineTransition_oblol"), "Angriff_03_RTIdle", "End", SubResource("AnimationNodeStateMachineTransition_5n02v"), "Angriff_01_Hold", "Angriff_02_Hit", SubResource("AnimationNodeStateMachineTransition_b1ip6"), "Angriff_03_Hit", "Angriff_03_RTIdle", SubResource("AnimationNodeStateMachineTransition_36x28"), "Angriff_02_Hold", "Angriff_03_WindUp", SubResource("AnimationNodeStateMachineTransition_la3hf"), "Angriff_03_WindUp", "Angriff_03_Hit", SubResource("AnimationNodeStateMachineTransition_ydba2")]
-graph_offset = Vector2(95, 464)
+graph_offset = Vector2(-394, -79)
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_0ls08"]
 animation = &"charon_dodge_01"
@@ -523,7 +523,7 @@ states/Start/position = Vector2(-22.400002, 202.56)
 states/Walk/node = SubResource("AnimationNodeBlendTree_dmy1h")
 states/Walk/position = Vector2(369.84766, 88.56)
 transitions = ["Start", "Idle", SubResource("AnimationNodeStateMachineTransition_2pr8u"), "Idle", "Walk", SubResource("AnimationNodeStateMachineTransition_jnu1q"), "Walk", "Idle", SubResource("AnimationNodeStateMachineTransition_glnpu"), "Idle", "Attack_Animations", SubResource("AnimationNodeStateMachineTransition_a6dgm"), "Idle", "Dodge", SubResource("AnimationNodeStateMachineTransition_htxgf"), "Dodge", "Idle", SubResource("AnimationNodeStateMachineTransition_8x865"), "Idle", "Health_Animations", SubResource("AnimationNodeStateMachineTransition_crmgy"), "Health_Animations", "Idle", SubResource("AnimationNodeStateMachineTransition_3qykv"), "Walk", "Health_Animations", SubResource("AnimationNodeStateMachineTransition_p1adf"), "Walk", "Attack_Animations", SubResource("AnimationNodeStateMachineTransition_ilnkf"), "Walk", "Dodge", SubResource("AnimationNodeStateMachineTransition_y0ats"), "Dodge", "Walk", SubResource("AnimationNodeStateMachineTransition_3rwjf"), "Attack_Animations", "Idle", SubResource("AnimationNodeStateMachineTransition_dmy1h")]
-graph_offset = Vector2(-140, 170)
+graph_offset = Vector2(-325, 7)
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vcchk"]
 radius = 0.225
@@ -851,9 +851,11 @@ shape = SubResource("BoxShape3D_1s31w")
 debug_color = Color(0.98693067, 0, 0.32332838, 0.41960785)
 
 [node name="attack_speed_timer" type="Timer" parent="." unique_id=1762178548]
+process_callback = 0
 one_shot = true
 
 [node name="attack_reset_timer" type="Timer" parent="." unique_id=1334614016]
+process_callback = 0
 
 [connection signal="state_entered" from="StateChart/Root/IdleState" to="." method="_on_idle_state_state_entered"]
 [connection signal="state_physics_processing" from="StateChart/Root/IdleState" to="." method="_on_idle_state_state_physics_processing"]

@@ -57,7 +57,7 @@ func update_animation_parameters() -> void:
 	elif attack_entered:
 		attack_entered = false
 		second_attack = false
-		if current_Anim == ATTACK_01 or current_Anim == ATTACK_02:
+		if current_Anim == ATTACK_01 or current_Anim == ATTACK_02 or current_Anim == ATTACK_03:
 			current_Anim = IDLE
 	
 	var in_health : bool = playback_parameters.get_current_node() == &"Health_Animations"
@@ -122,28 +122,9 @@ func _physics_process(delta):
 		velocity += get_gravity() * delta
 	
 	if Input.is_action_just_pressed("attack"):
-		if attack_speed_timer.is_stopped():
-			var mouse_pos := get_viewport().get_mouse_position()
-			var ray_origin := camera.project_ray_origin(mouse_pos)
-			var ray_dir := camera.project_ray_normal(mouse_pos)
-			
-			var ground := Plane(Vector3.UP, global_position.y)
-			var hit = ground.intersects_ray(ray_origin, ray_dir)
-			
-			if hit != null:
-				var to_target: Vector3 = hit - global_position
-				to_target.y = 0
-				if to_target.length() > dead_zone:
-					var target_angle := atan2(to_target.x, to_target.z)
-					rotation.y = target_angle
 		state_chart.send_event("toAttack")
-	
-	if second_attack == true:
-		state_chart.send_event("toAttack")
-	
 	
 	if current_Anim == ATTACK_01 or current_Anim == ATTACK_02 or current_Anim == ATTACK_03:
-		
 		var valide_anim_pos : bool =(
 							playback_attack.get_current_play_position() > 0.1
 							and playback_attack.get_current_play_position() < 0.4
@@ -189,28 +170,15 @@ func _physics_process(delta):
 			#state_chart.send_event("toIdle")
 	
 	move_and_slide()
+	
 
 	if rotation_to_mouse:
-		# --- Rotation zur Maus ---
-		var mouse_pos := get_viewport().get_mouse_position()
-		var ray_origin := camera.project_ray_origin(mouse_pos)
-		var ray_dir := camera.project_ray_normal(mouse_pos)
-		
-		var ground := Plane(Vector3.UP, global_position.y)
-		var hit = ground.intersects_ray(ray_origin, ray_dir)
-		
-		if hit != null:
-			var to_target: Vector3 = hit - global_position
-			to_target.y = 0
-			if to_target.length() > dead_zone:
-				var target_angle := atan2(to_target.x, to_target.z)
-				rotation.y = lerp_angle(rotation.y, target_angle, smooth * delta)
+		_look_to_mouse()
 	else:
-		pass
-	# --- Rotation in Bewegungsrichtung ---
-	if velocity.x != 0 or velocity.z != 0:
-		var target_angle := atan2(velocity.x, velocity.z)
-		rotation.y = lerp_angle(rotation.y, target_angle, smooth * delta)   
+		# --- Rotation in Bewegungsrichtung ---
+		if velocity.x != 0 or velocity.z != 0:
+			var target_angle := atan2(velocity.x, velocity.z)
+			rotation.y = lerp_angle(rotation.y, target_angle, smooth * delta)   
 
 
 func _on_idle_state_state_entered() -> void:
@@ -248,18 +216,23 @@ func _on_run_state_state_physics_processing(_delta: float) -> void:
 func _on_attack_state_state_entered() -> void:
 	match current_Attack_counter:
 		ATTACK_COUNTER_01:
+			_look_to_mouse()
 			current_Anim = ATTACK_01
 			current_Attack_counter = ATTACK_COUNTER_02
-			attack_reset_timer.wait_time = 0.7
+			attack_reset_timer.wait_time = 0.9
 			attack_reset_timer.start()
 		ATTACK_COUNTER_02:
+			_look_to_mouse()
 			current_Anim = ATTACK_02
 			current_Attack_counter = ATTACK_COUNTER_03
-			attack_reset_timer.wait_time = 0.7
+			attack_reset_timer.wait_time = 0.9
 			attack_reset_timer.start()
 		ATTACK_COUNTER_03:
+			_look_to_mouse()
 			current_Anim = ATTACK_03
-			current_Attack_counter = ATTACK_COUNTER_01
+			attack_reset_timer.wait_time = 0.9
+			attack_reset_timer.start()
+			
 	if attack_speed_timer.is_stopped():
 		attack_speed_timer.start()
 
@@ -267,6 +240,21 @@ func _on_hit_state_state_entered() -> void:
 	current_Anim = HIT
 	await playback_health.state_finished
 
-
 func _on_timer_timeout() -> void:
 	current_Attack_counter = ATTACK_COUNTER_01
+	
+func _look_to_mouse()->void:
+	if attack_speed_timer.is_stopped():
+		var mouse_pos := get_viewport().get_mouse_position()
+		var ray_origin := camera.project_ray_origin(mouse_pos)
+		var ray_dir := camera.project_ray_normal(mouse_pos)
+		
+		var ground := Plane(Vector3.UP, global_position.y)
+		var hit = ground.intersects_ray(ray_origin, ray_dir)
+		
+		if hit != null:
+			var to_target: Vector3 = hit - global_position
+			to_target.y = 0
+			if to_target.length() > dead_zone:
+				var target_angle := atan2(to_target.x, to_target.z)
+				rotation.y = target_angle
