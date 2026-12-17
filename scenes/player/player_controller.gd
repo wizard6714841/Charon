@@ -30,7 +30,6 @@ const smooth := 10.0
 @onready var playback_attack: AnimationNodeStateMachinePlayback = animation_tree["parameters/Attack_Animations/playback"]
 @onready var playback_health: AnimationNodeStateMachinePlayback = animation_tree["parameters/Health_Animations/playback"]
 
-
 enum {ATTACK_01, ATTACK_02, ATTACK_03, BOOMERANG, DRUCKWELLE, SEELENBOMBE,
 	DODGE, DEATH, HEAL, HIT, IDLE, WALK}
 	

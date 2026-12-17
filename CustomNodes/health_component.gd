@@ -110,6 +110,7 @@ func _deal_damage() -> float:
 func _receive_damage(value : float) -> void:
 	_set_health(get_health() - value)
 	get_parent().current_Anim = get_parent().HIT
+	#if get_parent().is_in_group("player")
 
 
 func _death() -> void:
