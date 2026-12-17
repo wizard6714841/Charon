@@ -134,6 +134,14 @@ func _on_hurt_box_body_entered(body: Node3D) -> void:
 	if not (body.is_in_group("player") or body.is_in_group("enemy")):
 		return
 	else:
+		if body.is_in_group("player")and get_parent().is_in_group("player"):
+			return
+		if body.is_in_group("enemy")and get_parent().is_in_group("enemy"):
+			return
+		if body.is_in_group("player"):
+			if body.is_imortal:
+				return
+		
 		if not body.find_child("HitBox").get_child(0).is_in_group("hitbox"):
 			return
 		else:

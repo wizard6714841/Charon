@@ -30,6 +30,10 @@ window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 window/vsync/vsync_mode=2
 
+[editor]
+
+import/use_multiple_threads=false
+
 [file_customization]
 
 folder_colors={
