@@ -23,14 +23,19 @@ const smooth := 10.0
 #@onready var anim_player : AnimationPlayer = $AnimationPlayer
 @onready var state_chart : StateChart = $StateChart
 @onready var attack_speed_timer: Timer = $attack_speed_timer
+@onready var attack_reset_timer: Timer = $attack_reset_timer
 @onready var animation_tree: AnimationTree = $AnimationTree
 
 @onready var playback_parameters: AnimationNodeStateMachinePlayback = animation_tree["parameters/playback"]
 @onready var playback_attack: AnimationNodeStateMachinePlayback = animation_tree["parameters/Attack_Animations/playback"]
 @onready var playback_health: AnimationNodeStateMachinePlayback = animation_tree["parameters/Health_Animations/playback"]
 
+
 enum {ATTACK_01, ATTACK_02, ATTACK_03, BOOMERANG, DRUCKWELLE, SEELENBOMBE,
 	DODGE, DEATH, HEAL, HIT, IDLE, WALK}
+	
+enum {ATTACK_COUNTER_01, ATTACK_COUNTER_02, ATTACK_COUNTER_03}
+var current_Attack_counter : int
 
 var current_Anim : int
 
@@ -138,14 +143,14 @@ func _physics_process(delta):
 		state_chart.send_event("toAttack")
 	
 	
-	if current_Anim == ATTACK_01 or current_Anim == ATTACK_02:
+	if current_Anim == ATTACK_01 or current_Anim == ATTACK_02 or current_Anim == ATTACK_03:
 		
 		var valide_anim_pos : bool =(
 							playback_attack.get_current_play_position() > 0.1
 							and playback_attack.get_current_play_position() < 0.4
-							and playback_attack.get_current_node() == "Angriff_01_Hit"
+							and (playback_attack.get_current_node() == "Angriff_01_Hit"
 							or playback_attack.get_current_node() == "Angriff_02_Hit"
-							or playback_attack.get_current_node() == "Angriff_02_WindUp")
+							or playback_attack.get_current_node() == "Angriff_03_Hit"))
 		if valide_anim_pos:
 			hurt_box.disabled = false
 			var attack_direction = transform.basis.z.normalized()
@@ -242,17 +247,27 @@ func _on_run_state_state_physics_processing(_delta: float) -> void:
 	pass
 
 func _on_attack_state_state_entered() -> void:
-	var valid_anim_state : bool = current_Anim == ATTACK_01 and playback_attack.get_current_play_position() <= 0.4
-	if second_attack == true:
-		current_Anim = ATTACK_02
-		second_attack = false
-	elif valid_anim_state:
-		second_attack = true
-	else:
-		current_Anim = ATTACK_01
+	match current_Attack_counter:
+		ATTACK_COUNTER_01:
+			current_Anim = ATTACK_01
+			current_Attack_counter = ATTACK_COUNTER_02
+			attack_reset_timer.wait_time = 0.7
+			attack_reset_timer.start()
+		ATTACK_COUNTER_02:
+			current_Anim = ATTACK_02
+			current_Attack_counter = ATTACK_COUNTER_03
+			attack_reset_timer.wait_time = 0.7
+			attack_reset_timer.start()
+		ATTACK_COUNTER_03:
+			current_Anim = ATTACK_03
+			current_Attack_counter = ATTACK_COUNTER_01
 	if attack_speed_timer.is_stopped():
 		attack_speed_timer.start()
 
 func _on_hit_state_state_entered() -> void:
 	current_Anim = HIT
 	await playback_health.state_finished
+
+
+func _on_timer_timeout() -> void:
+	current_Attack_counter = ATTACK_COUNTER_01
