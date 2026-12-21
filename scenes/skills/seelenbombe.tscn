@@ -25,8 +25,8 @@ viewport_path = NodePath("SubViewport")
 [sub_resource type="BoxShape3D" id="BoxShape3D_nojmi"]
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_5itin"]
-height = 0.25
-radius = 4.0
+height = 0.5
+radius = 2.0
 
 [node name="Seelenbombe" type="Node3D" unique_id=2021182281 node_paths=PackedStringArray("projektil", "explosion", "collisionshape") groups=["skill"]]
 script = ExtResource("1_nojmi")

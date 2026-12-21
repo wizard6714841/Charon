@@ -160,7 +160,10 @@ func _physics_process(delta):
 		state_chart.send_event("toDodge")
 	
 	if Input.is_action_just_pressed("skill_1"):
+		current_Anim = SEELENBOMBE
+		
 		get_tree().root.add_child(skill_1_scene.instantiate())
+
 	
 	# Movement (relativ zur Kamera, nicht zum Charakter)
 	var input_dir := Input.get_vector("left", "right", "forward", "backward")
@@ -262,4 +265,4 @@ func _on_hit_state_state_entered() -> void:
 	await playback_health.state_finished
 
 func _on_start_asked() -> void:
-	get_tree().call_group("skill","_on_start_recieved", position)
+	get_tree().call_group("skill","_on_start_recieved", self)

@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://cb0bhqrsfbhsr"]
+
+[ext_resource type="Script" uid="uid://kcy41404030a" path="res://scenes/skills/skill_blueprint.gd" id="1_vl3e6"]
+[ext_resource type="PackedScene" uid="uid://ij2mfvkthse8" path="res://scenes/ui/health_bar.tscn" id="2_xb072"]
+[ext_resource type="Script" uid="uid://dd6t1q0cns7dj" path="res://CustomNodes/health_component.gd" id="3_rkolj"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_48g4p"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_xb072"]
+material = SubResource("StandardMaterial3D_48g4p")
+top_radius = 2.0
+bottom_radius = 2.0
+height = 0.5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5itin"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_rkolj"]
+material = SubResource("StandardMaterial3D_5itin")
+radius = 0.75
+height = 1.5
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_6kl4j"]
+viewport_path = NodePath("SubViewport")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0027g"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_srttn"]
+height = 0.5
+radius = 2.0
+
+[node name="SkillBlueprint" type="Node3D" unique_id=1739107949]
+script = ExtResource("1_vl3e6")
+
+[node name="explosion" type="Node3D" parent="." unique_id=409174672]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="explosion" unique_id=2009417582]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.99999976, 0, 0, 0, 0.9999999, 0, 0, 0)
+mesh = SubResource("CylinderMesh_xb072")
+
+[node name="projektil" type="Node3D" parent="." unique_id=45271053]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="projektil" unique_id=94231614]
+mesh = SubResource("SphereMesh_rkolj")
+
+[node name="health_bar" parent="." unique_id=1772255889 instance=ExtResource("2_xb072")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+texture = SubResource("ViewportTexture_6kl4j")
+
+[node name="HealthComponent" type="Node3D" parent="." unique_id=594330166 node_paths=PackedStringArray("hit_box", "hurt_box")]
+script = ExtResource("3_rkolj")
+hit_box = NodePath("HitBox")
+hurt_box = NodePath("HurtBox")
+damage = 50.0
+metadata/_custom_type_script = "uid://dd6t1q0cns7dj"
+
+[node name="HitBox" type="Area3D" parent="HealthComponent" unique_id=1397290155]
+visible = false
+monitoring = false
+monitorable = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HealthComponent/HitBox" unique_id=1800560271 groups=["weapon"]]
+transform = Transform3D(0.9999999, -1.686151e-15, 0, 0, 0.99999976, 0, 0, 0, 0.9999999, 0, 0, 0)
+visible = false
+shape = SubResource("BoxShape3D_0027g")
+disabled = true
+debug_color = Color(0.98693067, 0, 0.32332838, 0.41960785)
+
+[node name="HurtBox" type="Area3D" parent="HealthComponent" unique_id=1697309935]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.99999976, 0, 0, 0, 0.9999999, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HealthComponent/HurtBox" unique_id=1624035629 groups=["weapon"]]
+shape = SubResource("CylinderShape3D_srttn")
+disabled = true
+debug_fill = false
+
+[connection signal="body_entered" from="HealthComponent/HitBox" to="HealthComponent" method="_on_hit_box_body_entered"]
+[connection signal="body_entered" from="HealthComponent/HurtBox" to="HealthComponent" method="_on_hurt_box_body_entered"]
